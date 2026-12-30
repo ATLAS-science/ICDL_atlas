@@ -1,4 +1,4 @@
-# ICDL 2015
+# ICDL (ICDL-EpiRob) 2015
 # source: https://dblp.org/db/conf/icdl/ (dblp XML dump https://dblp.org/xml/, read 2026-12-30)
 @session Babybot Challenge | Anne S. Warlaumont {Anne S. Warlaumont Dblpacxjhhi}; Matthew Schlesinger {Matthew Schlesinger Dblpdbxfhfd}
 U-shaped motor development emerges from Goal Babbling with intrinsic motor noise | Kenichi Narioka {Kenichi Narioka Dblpchxbabh}; Jochen J. Steil {Jochen J. Steil Dblphaxbadc}

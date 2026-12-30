@@ -3,8 +3,8 @@
  "version": 1,
  "conference": {
   "id": "icdl",
-  "short": "ICDL",
-  "name": "IEEE International Conference on Development and Learning (ICDL)",
+  "short": "ICDL (ICDL-EpiRob)",
+  "name": "IEEE International Conference on Development and Learning (ICDL-EpiRob in 2011-2020)",
   "edition_word": "conference",
   "repo": "https://github.com/ATLAS-science/ICDL_atlas",
   "site": "https://atlas-science.github.io/ICDL_atlas/"

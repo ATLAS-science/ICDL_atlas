@@ -1,4 +1,4 @@
-# ICDL 2020
+# ICDL (ICDL-EpiRob) 2020
 # source: https://dblp.org/db/conf/icdl/ (dblp XML dump https://dblp.org/xml/, read 2026-12-30)
 # source: https://cdstc.gitlab.io/icdl-2020/program/schedule/ (the web site of the conference, read 2026-12-30)
 # 13 works that dblp lacks: data/sources/extra.tsv

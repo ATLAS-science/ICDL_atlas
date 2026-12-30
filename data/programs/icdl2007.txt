@@ -1,4 +1,4 @@
-# ICDL 2007
+# ICDL (ICDL-EpiRob) 2007
 # source: https://www.crossref.org/ (the publisher's records of the proceedings, read 2026-12-30)
 # 57 works that dblp lacks: data/sources/extra.tsv
 # GAP: no sessions (no programme with their names is open).

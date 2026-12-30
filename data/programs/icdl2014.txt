@@ -1,4 +1,4 @@
-# ICDL 2014
+# ICDL (ICDL-EpiRob) 2014
 # source: https://dblp.org/db/conf/icdl/ (dblp XML dump https://dblp.org/xml/, read 2026-12-30)
 @session Infant Development Studies | Yukie Nagai {Yukie Nagai Dblpacxgegf}; Mark Lee {Mark H. Lee Dblpcgxdagb}
 Children in a wonderland: How language and scale errors may be linked | Beata Joanna Grzyb {Beata Joanna Grzyb Dblpdgxfjci}; Allegra Cattani {Allegra Cattani Dblpbhbxfhea}; Angelo Cangelosi {Angelo Cangelosi Dblphjxeeea}; Caroline Floccia {Caroline Floccia Dblpbhgxefaj}

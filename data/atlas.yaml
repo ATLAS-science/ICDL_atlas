@@ -1,8 +1,8 @@
 # Settings of this atlas. The tools and the web page are the same in every conference atlas;
 # only this file and the data differ. See CONFERENCE-ATLAS.md for the shared format.
 id: icdl                       # short id, lower case; ids of papers start with it ("icdl2025:004")
-short: ICDL
-name: "IEEE International Conference on Development and Learning (ICDL)"
+short: ICDL (ICDL-EpiRob)
+name: "IEEE International Conference on Development and Learning (ICDL-EpiRob in 2011-2020)"
 edition_word: conference       # "workshop" or "symposium" or "conference"
 repo: https://github.com/ATLAS-science/ICDL_atlas
 site: https://atlas-science.github.io/ICDL_atlas/
