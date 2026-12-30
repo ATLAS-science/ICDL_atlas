@@ -1,4 +1,4 @@
-# ICDL 2018
+# ICDL (ICDL-EpiRob) 2018
 # source: https://dblp.org/db/conf/icdl/ (dblp XML dump https://dblp.org/xml/, read 2026-12-30)
 # source: http://icdl-epirob2018.ogata-lab.jp/program/ (the web site of the conference, read 2026-12-30)
 # 5 works that dblp lacks: data/sources/extra.tsv

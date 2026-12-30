@@ -1,4 +1,4 @@
-# ICDL 2019
+# ICDL (ICDL-EpiRob) 2019
 # source: https://dblp.org/db/conf/icdl/ (dblp XML dump https://dblp.org/xml/, read 2026-12-30)
 # source: https://icdl-epirob2019.org/program/ (the web site of the conference, read 2026-12-30)
 # GAP: no sessions (no programme with their names is open).

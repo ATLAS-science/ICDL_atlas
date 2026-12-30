@@ -1,4 +1,4 @@
-# ICDL 2023
+# ICDL (ICDL-EpiRob) 2023
 # source: https://dblp.org/db/conf/icdl/ (dblp XML dump https://dblp.org/xml/, read 2026-12-30)
 # GAP: no session chairs.
 @session Multimodal Perception, Haptic and Tactile Perception |

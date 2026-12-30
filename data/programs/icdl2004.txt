@@ -1,4 +1,4 @@
-# ICDL 2004
+# ICDL (ICDL-EpiRob) 2004
 # source: https://www.crossref.org/ (the publisher's records of the proceedings, read 2026-12-30)
 # 70 works that dblp lacks: data/sources/extra.tsv
 @session Attention and Learning in Social Systems | Michael Arbib {Michael Arbib Dblpbexgihi}

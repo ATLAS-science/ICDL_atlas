@@ -1,4 +1,4 @@
-# ICDL 2021
+# ICDL (ICDL-EpiRob) 2021
 # source: https://dblp.org/db/conf/icdl/ (dblp XML dump https://dblp.org/xml/, read 2026-12-30)
 # GAP: no sessions (no programme with their names is open).
 # GAP: no session chairs.

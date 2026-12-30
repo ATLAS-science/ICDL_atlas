@@ -1,4 +1,4 @@
-# ICDL 2013
+# ICDL (ICDL-EpiRob) 2013
 # source: https://dblp.org/db/conf/icdl/ (dblp XML dump https://dblp.org/xml/, read 2026-12-30)
 # source: http://www.er.ams.eng.osaka-u.ac.jp/icdl-epirob-2013/program.html (the web site of the conference, read 2026-12-30)
 # 12 works that dblp lacks: data/sources/extra.tsv

@@ -1,4 +1,4 @@
-# ICDL 2026
+# ICDL (ICDL-EpiRob) 2026
 # source: https://dblp.org/db/conf/icdl/ (dblp XML dump https://dblp.org/xml/, read 2026-12-30)
 # source: https://attend.ieee.org/icdl-2026/program/detailed-program/ (the web site of the conference, read 2026-12-30)
 @session Oral Session 3: World Models, Agency & Theory of Mind | Lorenzo Jamone {Lorenzo Jamone Dblpgexhjja}

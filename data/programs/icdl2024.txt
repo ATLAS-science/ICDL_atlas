@@ -1,4 +1,4 @@
-# ICDL 2024
+# ICDL (ICDL-EpiRob) 2024
 # source: https://dblp.org/db/conf/icdl/ (dblp XML dump https://dblp.org/xml/, read 2026-12-30)
 # source: https://la.utexas.edu/users/dil/ICDL_Austin_2024/ (the web site of the conference, read 2026-12-30)
 # 95 works that dblp lacks: data/sources/extra.tsv
