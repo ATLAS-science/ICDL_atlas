@@ -1,0 +1,13 @@
+# WLL 2017, held with ICDL 2017
+# source: https://icdlepirob2017.wordpress.com/ (read 2026-12-30)
+# GAP: the page of the workshop names no papers.
+@session Talks and panels |
+@invited Curiosity-Driven Exploration in Language Development | Pierre-Yves Oudeyer {Pierre-Yves Oudeyer Dblpddxffbd}
+@invited Non-Verbal Behavior and Adaptivity in Language Tutoring Using Embodied Agents | Kirsten Bergmann {Kirsten Bergmann Dblpafxbdj}
+@invited Tuning into Language: Infants' Emerging Participation in Everyday Routines | Iris Nomikou {Iris Nomikou Dblpbcxjiib}
+@invited Cross-Linguistic Approach to the Universals and Particulars of Language Acquisition | Junko Kanero {Junko Kanero Dblpcbcxfbgc}
+@invited Simulating Word Learning and High-Frequency Brain Responses to Speech Items | Max Garagnani {Max Garagnani Dblphaxfhfh}
+@invited Active Learning and Embodiment in Robot Language | Angelo Cangelosi {Angelo Cangelosi Dblphjxeeea}
+@invited Symbol Emergence in Robotics for Future Human-Robot Communication and Collaboration | Takayuki Nagai {Takayuki Nagai Dblpajxbgeg}
+@session Organizers |
+@talk Organizing committee | Chen Yu {Chen Yu Dblpjixeidjyb} [organizer]; Katharina J. Rohlfing {Katharina J. Rohlfing Dblphjxgaej} [organizer]; Malte Schilling {Malte Schilling Dblpjdxdbhi} [organizer]; Michael Spranger {Michael Spranger Dblpdbxfidg} [organizer]; Paul Vogt {Paul Vogt Dblpebxiba} [organizer]; Tadahiro Taniguchi {Tadahiro Taniguchi Dblpcfxeghe} [organizer]

@@ -1,0 +1,12 @@
+# WLL 2016, held with ICDL 2016
+# source: http://www.icdl-epirob.org/ (read 2026-12-30)
+# GAP: the page of the workshop names no papers.
+@session Talks and panels |
+@invited Contexts for Word Learning at Scale | Linda B. Smith {Linda B. Smith Dblpicxgdbc}
+@invited Language Learning across Tasks | Katharina J. Rohlfing {Katharina J. Rohlfing Dblphjxgaej}
+@invited Sensory-Motor Behaviors during Child-Parent Toy Play Predict Word Learning | Chen Yu {Chen Yu Dblpjixeidjyb}
+@invited Language Socialization in Three Radically Different Cultures | Paul Vogt {Paul Vogt Dblpebxiba}
+@invited Language Acquisition by Robots: How Realistic Should It Be? | Thierry Poibeau {Thierry Poibeau Dblpajxehae}; Isabelle Tellier {Isabelle Tellier Dblpibxgecj}
+@invited Reverse Engineering Infant Language Acquisition | Emmanuel Dupoux {Emmanuel Dupoux Dblpebxibga}
+@session Organizers |
+@talk Organizing committee | Chen Yu {Chen Yu Dblpjixeidjyb} [organizer]; Katharina J. Rohlfing {Katharina J. Rohlfing Dblphjxgaej} [organizer]; Malte Schilling {Malte Schilling Dblpjdxdbhi} [organizer]; Michael Spranger {Michael Spranger Dblpdbxfidg} [organizer]; Paul Vogt {Paul Vogt Dblpebxiba} [organizer]

@@ -1,0 +1,10 @@
+# SMRD 2017, held with ICDL 2017
+# source: https://smrd2017.weebly.com/program.html (read 2026-12-30)
+# GAP: the page of the workshop names no papers.
+@session Talks and panels |
+@invited Humans and Robots Together: Designing Social Robots to Act in Groups of Humans and Robots | Ana Paiva {Ana Paiva Dblpjcxfibj}
+@invited When Eyes Say More than Words: Gaze Signals from the Early Evolution of Human Sociality to Human-Robot Interaction | Hagen Lehmann {Hagen Lehmann Dblpbhxbafhb}
+@invited Body Representation in Robotics and Animation | Isabelle Cossin {Isabelle Cossin Dblpcaixeecg}
+@invited Interaction as Communication Method between AI/Robot Systems and Human Beings | Minoru Asada {Minoru Asada Dblpabxbdja}
+@session Organizers |
+@talk Organizing committee | Luisa Damiano {Luisa Damiano Dblpdjxbaejf} [organizer]; Ioana Ocnarescu {Ioana Ocnarescu Dblpbbgxcchf} [organizer]

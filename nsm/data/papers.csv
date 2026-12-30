@@ -1,0 +1,15 @@
+edition,year,kind,title,people,session,track,programme
+1,2019,paper,Adaptive Difficulty Adjustment for Task Assignment in Online Learning Environments and Adjustment of Remembering Methods,Anis Yazidi; Morten Goodwin; Hugo Lewi Hammer; Asieh Abolpour Mofrad; Erik Arntzen,,,nsm2019.txt
+1,2019,paper,Classification of Mental Workload Levels Using EEG and Hybrid Model of Stacked Denoising Autoencoder,Zhong Yin; Jianhua Zhang,,,nsm2019.txt
+1,2019,paper,Theory for Autonomous Functional Learning,Jochen Mau,,,nsm2019.txt
+1,2019,paper,Instantaneous Mental Workload Assessment Using Wavelet-Packet Analysis and Semi-Supervised Learning Classifier,Jianhua Zhang; Jianrong Li; Rubin Wang,,,nsm2019.txt
+1,2019,paper,Computing with Magnetic Field in Carbon Nanotube Tissue,Dragana Laketic; Gunnar Tufte,,,nsm2019.txt
+1,2019,paper,Exploration and Exploitation of Computational Capabilities in In-Vitro Biological Neural Networks,Peter Aaser; Ola Huse Ramstad; Gunnar Tufte,,,nsm2019.txt
+1,2019,paper,A General Representation of Dynamical Systems for Reservoir Computing,Sidney Pontes-Filho; Anis Yazidi; Jianhua Zhang; Hugo Lewi Hammer; Gustavo B. M. Mello; Ioanna Sandvig; Gunnar Tufte; Stefano Nichele,,,nsm2019.txt
+1,2019,paper,Evaluation of the Criticality of In Vitro Neuronal Networks: Toward an Assessment of Computational Capacity,Kristine Heiney; Vibeke Devold Valderhaug; Ioanna Sandvig; Axel Sandvig; Gunnar Tufte; Hugo Lewi Hammer; Stefano Nichele,,,nsm2019.txt
+1,2019,paper,DeepTEGINN: Deep Learning Based Tools to Extract Graphs from Images of Neural Networks,Gustavo B. M. Mello; Vibeke Devold Valderhaug; Sidney Pontes-Filho; Evi Zouganeli; Ioanna Sandvig; Stefano Nichele,,,nsm2019.txt
+1,2019,session,Talks and panels,,,,nsm2019.txt
+1,2019,invited,Developmental Approaches to Artificial Neural Network Models,Julian Francis Miller,Talks and panels,,nsm2019.txt
+1,2019,invited,Evolvable Neural Networks and Attractor Dynamics,Alessandro E. P. Villa,Talks and panels,,nsm2019.txt
+1,2019,session,Organizers,,,,nsm2019.txt
+1,2019,talk,Organizing committee,Stefano Nichele (organizer); Jianhua Zhang (organizer),Organizers,,nsm2019.txt

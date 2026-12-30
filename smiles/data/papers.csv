@@ -1,0 +1,43 @@
+edition,year,kind,title,people,session,track,programme
+1,2020,session,Talks and panels,,,,smiles2020.txt
+1,2020,invited,Invited talk by Luc Steels,Luc Steels,Talks and panels,,smiles2020.txt
+1,2020,invited,Invited talk by Jun Tani,Jun Tani,Talks and panels,,smiles2020.txt
+1,2020,invited,Invited talk by Rahma Chaabouni,Rahma Chaabouni,Talks and panels,,smiles2020.txt
+1,2020,invited,Invited talk by Leila Wehbe,Leila Wehbe,Talks and panels,,smiles2020.txt
+1,2020,invited,Invited talk by Emre Ugur,Emre Ugur,Talks and panels,,smiles2020.txt
+1,2020,invited,Invited talk by Jean-Rémi King,Jean-Rémi King,Talks and panels,,smiles2020.txt
+1,2020,invited,Talk by Alexandre Pitti,Alexandre Pitti,Talks and panels,,smiles2020.txt
+1,2020,invited,Talk by Xueyang Yao,Xueyang Yao,Talks and panels,,smiles2020.txt
+1,2020,invited,Talk by Valentin Villecroze,Valentin Villecroze,Talks and panels,,smiles2020.txt
+1,2020,invited,Talk by Wei Hong Chin,Wei Hong Chin,Talks and panels,,smiles2020.txt
+1,2020,invited,Talk by Martin Takác,Martin Takác,Talks and panels,,smiles2020.txt
+1,2020,invited,Talk by Alistair Knott,Alistair Knott,Talks and panels,,smiles2020.txt
+1,2020,session,Organizers,,,,smiles2020.txt
+1,2020,talk,Organizing committee,Xavier Hinaut (organizer); Clément Moulin-Frier (organizer); Silvia Pagliarini (organizer); Chu Kiong Loo (organizer); Michael Spranger (organizer); Tadahiro Taniguchi (organizer); Junpei Zhong (organizer),Organizers,,smiles2020.txt
+2,2021,session,Talks and panels,,,,smiles2021.txt
+2,2021,invited,Invited talk by Morten H. Christiansen,Morten H. Christiansen,Talks and panels,,smiles2021.txt
+2,2021,invited,Invited talk by Kaya de Barbaro,Kaya de Barbaro,Talks and panels,,smiles2021.txt
+2,2021,invited,Invited talk by Cynthia Matuszek,Cynthia Matuszek,Talks and panels,,smiles2021.txt
+2,2021,invited,Invited talk by Yair Lakretz,Yair Lakretz,Talks and panels,,smiles2021.txt
+2,2021,invited,Invited talk by Harm Brouwer,Harm Brouwer,Talks and panels,,smiles2021.txt
+2,2021,invited,Invited talk by Jean-Luc Schwartz,Jean-Luc Schwartz,Talks and panels,,smiles2021.txt
+2,2021,invited,Invited talk by Daniel Dor,Daniel Dor,Talks and panels,,smiles2021.txt
+2,2021,invited,Invited talk by Lauren L. Emberson,Lauren L. Emberson,Talks and panels,,smiles2021.txt
+2,2021,session,Organizers,,,,smiles2021.txt
+2,2021,talk,Organizing committee,Xavier Hinaut (organizer); Clément Moulin-Frier (organizer); Silvia Pagliarini (organizer); Michael Spranger (organizer); Tadahiro Taniguchi (organizer); Anne S. Warlaumont (organizer); Junpei Zhong (organizer),Organizers,,smiles2021.txt
+3,2022,session,Talks and panels,,,,smiles2022.txt
+3,2022,invited,Invited talk by Joanna Rączaszek-Leonardi,Joanna Rączaszek-Leonardi,Talks and panels,,smiles2022.txt
+3,2022,invited,Invited talk by Joel Z. Leibo,Joel Z. Leibo,Talks and panels,,smiles2022.txt
+3,2022,invited,Invited talk by Lorijn Zaadnoordijk,Lorijn Zaadnoordijk,Talks and panels,,smiles2022.txt
+3,2022,invited,Invited talk by Martin V. Butz,Martin V. Butz,Talks and panels,,smiles2022.txt
+3,2022,invited,Invited talk by Christian Gumbsch,Christian Gumbsch,Talks and panels,,smiles2022.txt
+3,2022,invited,Invited talk by Ida Momennejad,Ida Momennejad,Talks and panels,,smiles2022.txt
+3,2022,session,Organizers,,,,smiles2022.txt
+3,2022,talk,Organizing committee,Xavier Hinaut (organizer); Clément Moulin-Frier (organizer); Silvia Pagliarini (organizer); Michael Spranger (organizer); Tadahiro Taniguchi (organizer); Anne S. Warlaumont (organizer); Junpei Zhong (organizer),Organizers,,smiles2022.txt
+4,2025,session,Talks and panels,,,,smiles2025.txt
+4,2025,invited,Humans Learn Language from Situated Communicative Interactions. What about Machines?,Paul Van Eecke,Talks and panels,,smiles2025.txt
+4,2025,invited,Gestures as an Evolutionary and Developmental Link to Mechanistic Models of Language,Shreejata Gupta,Talks and panels,,smiles2025.txt
+4,2025,invited,Path toward Compositional World Learning,Emmanuel Daucé,Talks and panels,,smiles2025.txt
+4,2025,invited,Grounding LLMs through Interactions: A Curiosity-Driven Reinforcement Learning Approach to Functional Competence,Clément Romac,Talks and panels,,smiles2025.txt
+4,2025,session,Organizers,,,,smiles2025.txt
+4,2025,talk,Organizing committee,Xavier Hinaut (organizer); Laura Cohen (organizer); Alexandre Pitti (organizer),Organizers,,smiles2025.txt

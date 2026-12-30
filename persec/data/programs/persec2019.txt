@@ -1,0 +1,24 @@
+# Personal Robotics 2019, held with ICDL 2019
+# source: https://icdl-epirob2019.org/program/ (read 2026-12-30)
+Design of a Robotic Hand Using the Push-Pull Cable Technology | Alexis Billier {Alexis Billier Dblpcfbxehej}
+Automatic Discovery of Priors for Robotic Learning | Oksana Hagen {Oksana Hagen Dblpcchxceji}
+Spoken Emotion Recognition with Deep Neural Networks for Human-Robot Interaction | Egor Lakomkin {Egor Lakomkin Dblpcbxbabfe}
+Can Human Physiological Data Be Used to Safely Adapt Robot Behaviour | Gregorios Skaltsas
+Safer Human-Robot Interaction: Spoken Language-Modulated Actions Using Deep Reinforcement Learning | Mohammad Ali Zamani
+Multimodal Human Intent Recognition System for Collaborative Human-Machine Interaction | Asta Danauskiene; Mauricio Machado; Pinar Boyraz {Pinar Boyraz Dblpegxjhij}
+People Use Interaction Patterns to Teach Robots | Lukas Hindemith {Lukas Hindemith Dblpcahxcaji}; Anna-Lisa Vollmer {Anna-Lisa Vollmer Dblpagxedeb}; Britta Wrede {Britta Wrede Dblpcfxgaie}; Frank Joublin {Frank Joublin Dblpjhxdeef}
+@session Talks and panels |
+@invited Learning to IMAGINE and Condition the Action Consequences in Robotic Manipulation | Emre Ugur {Emre Ugur Dblpcfxgfjg}
+@invited Autonomous Meaning Creation | Michael Spranger {Michael Spranger Dblpdbxfidg}
+@invited Language Learning for Safety during Human-Robot Interaction | Chandrakant Bothe {Chandrakant Bothe Dblpcafxjecc}
+@invited Investigating Human Perceptions of Trust in Robots for Safe HRI in Home Environments | Alessandra Rossi {Alessandra Rossi Dblpbfbxgbedyb}
+@invited Toward Robots with Peripersonal Space Representation for Adaptive Behaviors | Phuong D. H. Nguyen {Phuong D. H. Nguyen Dblpbjaxigca}
+@invited On Improving the Coping Capacities of Whole-Body Controllers for Humanoid Robots | Marie Charbonneau {Marie Charbonneau Dblpbifxaieh}
+@invited Investigation on the Neuronal Mechanisms Involved in Accessing Learned Information in the Human Brain | Francois R. Foerster {Francois R. Foerster Dblpdecxfeab}
+@invited Sample-Efficient Deep Reinforcement Learning with Imaginary Rollouts for Human-Robot Interaction | Mohammad Thabet {Mohammad Thabet Dblpbibxdjaf}
+@invited Fast Online Model Learning for Controlling Complex Real-World Robots | Pontus Loviken {Pontus Loviken Dblpcbhxdiba}
+@invited Robotic Emotional Body Language Generation with Variational Autoencoders | Mina Marmpena {Mina Marmpena Dblpbiixcjhg}
+@invited Multi-Modal Personalisation in Long-Term Human-Robot Interaction | Bahar Irfan {Bahar Irfan Dblpbjfxgiid}
+@invited Hierarchical Recurrent Neural Networks for Action and Language Grounding | Alexandre Antunes {Alexandre Antunes Dblpbhfxbadj}
+@session Organizers |
+@talk Organizing committee | Angelo Cangelosi {Angelo Cangelosi Dblphjxeeea} [organizer]; Stefan Wermter {Stefan Wermter Dblpadxdjbe} [organizer]; Alban Laflaquière {Alban Laflaquière Dblpbcdxgjaa} [organizer]; Sven Magg {Sven Magg Dblpdhxbaij} [organizer]

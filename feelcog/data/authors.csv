@@ -1,0 +1,7 @@
+person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
+name:l-carminatti,L. Carminatti,,1,0,0,0,0,0,0,2022,2022,2022,0,0,high,one spelling of the name
+name:till-kastendieck,Till Kastendieck,,1,0,0,0,0,0,0,2022,2022,2022,0,1,high,one spelling of the name
+name:ana-tanevska-dblpcbfxiidj,Ana Tanevska,,0,0,0,0,0,1,0,2022,2022,2022,0,-1,medium,"speaker or session chair only, known by name"
+name:lola-canamero-dblpjixijh,Lola Cañamero,,0,0,0,0,0,1,0,2022,2022,2022,0,-1,medium,"speaker or session chair only, known by name"
+name:lorenzo-cominelli-dblpbeixejjd,Lorenzo Cominelli,,0,0,0,0,0,1,0,2022,2022,2022,0,-1,medium,"speaker or session chair only, known by name"
+name:pablo-v-a-barros-dblpbcjxccig,Pablo V. A. Barros,,0,0,0,0,0,1,0,2022,2022,2022,0,-1,medium,"speaker or session chair only, known by name"

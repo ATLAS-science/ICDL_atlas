@@ -1,0 +1,10 @@
+# SMILES 2025, held with ICDL 2025
+# source: https://sites.google.com/view/smiles-workshop/ (read 2026-12-30)
+# GAP: the page of the workshop names no papers.
+@session Talks and panels |
+@invited Humans Learn Language from Situated Communicative Interactions. What about Machines? | Paul Van Eecke {Paul Van Eecke Dblpbgixbgid}
+@invited Gestures as an Evolutionary and Developmental Link to Mechanistic Models of Language | Shreejata Gupta {Shreejata Gupta Dblpdhfxgihf}
+@invited Path toward Compositional World Learning | Emmanuel Daucé {Emmanuel Daucé Dblpeaxgfc}
+@invited Grounding LLMs through Interactions: A Curiosity-Driven Reinforcement Learning Approach to Functional Competence | Clément Romac {Clément Romac Dblpcdhxjhfd}
+@session Organizers |
+@talk Organizing committee | Xavier Hinaut {Xavier Hinaut Dblpbbixiccc} [organizer]; Laura Cohen {Laura Cohen Dblpbiaxjjgf} [organizer]; Alexandre Pitti {Alexandre Pitti Dblpdcxfdff} [organizer]

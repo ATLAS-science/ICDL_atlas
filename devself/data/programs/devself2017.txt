@@ -1,0 +1,24 @@
+# Development of the Self 2017, held with ICDL 2017
+# source: https://icdlepirob2017.wordpress.com/ (read 2026-12-30)
+Learning Body-Affordances to Simplify Action Spaces | Nicholas Guttenberg {Nicholas Guttenberg Dblpbfhxibec}; Martin Biehl {Martin Biehl Dblpbdhxgjhfyb}; Ryota Kanai {Ryota Kanai Dblpgaxigjj}
+Touch Prediction and Development of the Self | Felix Stiehler
+From Oneself to Oneself as "Another": Challenges in Exoskeletons' Use for Patients with Spinal Cord Injury | Denisa Butnaru {Denisa Butnaru Dblpdiaxfcja}
+Context-Based Generation of Continuous Actions to Reproduce Effects on Objects | Carlos Maestre {Carlos Maestre Dblpbibxaahd}; Ghanim Mukhtar {Ghanim Mukhtar Dblpcaaxaehh}; Christophe Gonzales {Christophe Gonzales Dblpecxfidj}; Stéphane Doncieux {Stéphane Doncieux Dblpcixbfge}
+Key Features for an Enactive Minimal Self | Justin D. Brody {Justin D. Brody Dblpdhxbbdch}
+DeepEfference for Self-Aware Robotics | Jared Shamwell {Jared Shamwell Dblpbcexacdf}
+@session Talks and panels |
+@invited Introduction to the Development of the Self | Pablo Lanillos {Pablo Lanillos Dblpdhxbaeed}
+@invited Self in Development | Philippe Rochat {Philippe Rochat Dblpeadxijfj}
+@invited The Enactive Approach to Self | Miriam Kyselo
+@invited Neurobehavioral Evidence of Interoceptive Sensitivity in Early Infancy Using a Novel Infant Heartbeat Task | Lara Maister; Teresa Tang; Manos Tsakiris {Manos Tsakiris Dblpbcfxefdd}
+@invited The Bodily Self: Insights from Clinical Studies | Louise P. Kirsch; Aikaterini Fotopoulou {Aikaterini Fotopoulou Dblpcdhxeejj}
+@invited The Touched Self, Proximal Intersubjectivity and the Self: A Developmental Perspective | Anna Ciaunica {Anna Ciaunica Dblpdihxifja}; Aikaterini Fotopoulou {Aikaterini Fotopoulou Dblpcdhxeejj}
+@invited Self-Exploration for Body Representation | Verena V. Hafner {Verena V. Hafner Dblpddxfdef}
+@invited Self-Modelling | Justin W. Hart {Justin W. Hart Dblpcjxfhce}
+@invited How a Body Schema Can Support Self-Perception and Goal-Oriented Actions in Robots | Lorenzo Jamone {Lorenzo Jamone Dblpgexhjja}
+@invited Incremental Active Perception | Serena Ivaldi {Serena Ivaldi Dblpfaxhjja}
+@invited The Role of Self-Touch Experience in the Formation of the Self | Matej Hoffmann {Matej Hoffmann Dblpdcxiccj}
+@invited The Alignment Paradigm for Modeling the Self | Alexandre Pitti {Alexandre Pitti Dblpdcxfdff}
+@invited The Social Self through Self-Other within Predictive Learning | Yukie Nagai {Yukie Nagai Dblpacxgegf}
+@session Organizers |
+@talk Organizing committee | Pablo Lanillos {Pablo Lanillos Dblpdhxbaeed} [organizer]; Miriam Kyselo [organizer]; Lorenzo Jamone {Lorenzo Jamone Dblpgexhjja} [organizer]

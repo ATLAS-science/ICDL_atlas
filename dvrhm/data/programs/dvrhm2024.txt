@@ -1,0 +1,10 @@
+# Visual Representations 2024, held with ICDL 2024
+# source: https://la.utexas.edu/users/dil/ICDL_Austin_2024/ (read 2026-12-30)
+# GAP: the page of the workshop names no papers.
+@session Talks and panels |
+@invited Mini-Evolutions as the Origins of Intelligence | Justin N. Wood {Justin N. Wood Dblpfaxjigj}
+@invited Towards Computational Models of Visual Development: An Interim Report | Daniel L. K. Yamins {Daniel L. K. Yamins Dblpegxdcgg}
+@invited Learning Visual Representations from First-Person Video | Kristen Grauman {Kristen Grauman Dblpfhxeffd}
+@invited Good Enough: Approximate Object Representations in Development, Tracking, and Imagination | Tomer D. Ullman {Tomer D. Ullman Dblpgexbaedc}
+@session Organizers |
+@talk Organizing committee | Arthur Aubret {Arthur Aubret Dblpcehxgddg} [organizer]; Bhavin Choksi {Bhavin Choksi Dblpciexiaea} [organizer]; Colin Conwell {Colin Conwell Dblpdajxgbch} [organizer]; Alexandre Devillers {Alexandre Devillers Dblpdcgxbebh} [organizer]

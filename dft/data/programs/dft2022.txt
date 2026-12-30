@@ -1,0 +1,5 @@
+# Dynamic Field Theory 2022, held with ICDL 2022
+# source: https://dynamicfieldtheory.org/events/dft-icdl/ (read 2026-12-30)
+# GAP: the page of the workshop names no papers.
+@session Organizers |
+@talk Organizing committee | John P. Spencer {John P. Spencer Dblpbcexiccj} [organizer]; Larissa K. Samuelson {Larissa K. Samuelson Dblpbfjxjfjc} [organizer]; Iliyana V. Trifonova [organizer]

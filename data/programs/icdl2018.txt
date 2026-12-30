@@ -1,0 +1,67 @@
+# ICDL 2018
+# source: https://dblp.org/db/conf/icdl/ (dblp XML dump https://dblp.org/xml/, read 2026-12-30)
+# source: http://icdl-epirob2018.ogata-lab.jp/program/ (the web site of the conference, read 2026-12-30)
+# 5 works that dblp lacks: data/sources/extra.tsv
+@session Language Learning | Michael Spranger {Michael Spranger Dblpdbxfidg}
+Bayesian Noisy Word Clustering through Sampling Prototypical Words | Tadahiro Taniguchi {Tadahiro Taniguchi Dblpcfxeghe}; Yuta Fukusako {Yuta Fukusako Dblpcefxbcdi}; Toshiaki Takano {Toshiaki Takano Dblpiixjbad}
+Ungrounding symbols in language development: implications for modeling emergent symbolic communication in artificial systems | Joanna Raczaszek-Leonardi {Joanna Raczaszek-Leonardi Dblpjhxbacga}; Terrence W. Deacon {Terrence W. Deacon Dblpicxbeae}
+Accelerated Nonparametric Bayesian Double Articulation Analyzer for Unsupervised Word Discovery | Ryo Ozaki {Ryo Ozaki Dblpbggxiijb}; Tadahiro Taniguchi {Tadahiro Taniguchi Dblpcfxeghe}
+@session Poster Session 1 | Emre Ugur {Emre Ugur Dblpcfxgfjg}
+A Novel Pneumatic Artificial Muscle -driven Robot for Multi-joint Progressive Rehabilitation | Xingxing Guo {Xingxing Guo Dblpcddxibcg}; Quan Liu {Quan Liu Dblpghxgjbhyb}; Jie Zuo {Jie Zuo Dblpajxcggc}; Wei Meng {Wei Meng Dblpafxdjcayd}; Qingsong Ai {Qingsong Ai Dblpbdexhffd}; Zude Zhou {Zude Zhou Dblpdgxeaic}; Wenjun Xu {Wenjun Xu Dblpbexcagcyc}
+Toward Empathic Communication: Emotion Differentiation via Face-to-Face Interaction in Generative Model of Emotion | Chie Hieida {Chie Hieida Dblpbfdxhhej}; Takato Horii {Takato Horii Dblpbdaxiadc}; Takayuki Nagai {Takayuki Nagai Dblpajxbgeg}
+Detecting Features of Tools, Objects, and Actions from Effects in a Robot using Deep Learning | Namiko Saito {Namiko Saito Dblpcchxdaeg}; Kitae Kim {Kitae Kim Dblpcbxjhc}; Shingo Murata {Shingo Murata Dblpbchxaiag}; Tetsuya Ogata {Tetsuya Ogata Dblpdixbgfi}; Shigeki Sugano {Shigeki Sugano Dblpdgxdbgf}
+Transfer Learning of Complex Motor Skills on the Humanoid Robot Affetto | Alexander Schulz {Alexander Schulz Dblpedxffghyb}; Jeffrey Frederic Queißer {Jeffrey Frederic Queißer Dblpbffxhjaa}; Hisashi Ishihara {Hisashi Ishihara Dblpgbxjfgh}; Minoru Asada {Minoru Asada Dblpabxbdja}
+Understanding the cognitive mechanisms underlying autistic behavior: a recurrent neural network study | Anja Philippsen {Anja Philippsen Dblpcedxgbdi}; Yukie Nagai {Yukie Nagai Dblpacxgegf}
+Action-outcome contingencies as the engine of open-ended learning: computational models and developmental experiments | Gianluca Baldassarre {Gianluca Baldassarre Dblpfixdifb}; Francesco Mannella {Francesco Mannella Dblpagxbgg}; Vieri Giuliano Santucci {Vieri Giuliano Santucci Dblpbcexaccj}; Eszter Somogyi {Eszter Somogyi Dblpcbhxdhgd}; Lisa Jacquey {Lisa Jacquey Dblpcccxbeaa}; Mollie Hamilton {Mollie Hamilton Dblpcefxbcde}; J. Kevin O'Regan {J. Kevin O'Regan Dblphgxdefg}
+Partitioning Sensorimotor Space by Predictability Principle in Intrinsic Motivation Systems | Melisa Idil Sener {Melisa Idil Sener Dblpcefxbcfc}; Emre Ugur {Emre Ugur Dblpcfxgfjg}
+A Sensorimotor Perspective on Grounding the Semantic of Simple Visual Features | Alban Laflaquière {Alban Laflaquière Dblpbcdxgjaa}
+@session Poster Session 3 | Emre Ugur {Emre Ugur Dblpcfxgfjg}
+A bio-inspired model towards vocal gesture learning in songbird | Silvia Pagliarini {Silvia Pagliarini Dblpcefxbcej}; Xavier Hinaut {Xavier Hinaut Dblpbbixiccc}; Arthur Leblois {Arthur Leblois Dblpbffxdiha}
+Autonomous learning of cyclovergence control based on Active Efficient Coding | Qingpeng Zhu {Qingpeng Zhu Dblpcbfxdcge}; Chong Zhang {Chong Zhang Dblphexdbciyc}; Jochen Triesch {Jochen Triesch Dblpcexcjbi}; Bertram E. Shi {Bertram E. Shi Dblpdhxfgca}
+Multimodal Sensory Representation for Object Classification via Neocortically-inspired Algorithm | Murat Kirtay {Murat Kirtay Dblpafxiheb}; Lorenzo Vannucci {Lorenzo Vannucci Dblpbfixjcch}; Ugo Albanese {Ugo Albanese Dblpbhdxhihj}; Egidio Falotico {Egidio Falotico Dblpefxbadde}; Cecilia Laschi {Cecilia Laschi Dblpecxdadg}
+A Deep Convolutional Neural Network Model for Sense of Agency and Object Permanence in Robots | Claus Lang {Claus Lang Dblpcbfxjaae}; Guido Schillaci {Guido Schillaci Dblpfixhjea}; Verena V. Hafner {Verena V. Hafner Dblpddxfdef}
+Which Input Abstraction is Better for a Robot Syntax Acquisition Model? Phonemes, Words or Grammatical Constructions? | Xavier Hinaut {Xavier Hinaut Dblpbbixiccc}
+Critical Brain Hypotheses on the Emergence of Cognitive Functions in Simple Circuits for Backward Time Perception | Miki Hirabayashi {Miki Hirabayashi Dblpiexdcfc}; Hirotada Ohashi {Hirotada Ohashi Dblphjxcche}
+Predictive Models for Robot Ego-Noise Learning and Imitation | Antonio Pico Villalpando {Antonio Pico Villalpando Dblpbjexjfbd}; Guido Schillaci {Guido Schillaci Dblpfixhjea}; Verena V. Hafner {Verena V. Hafner Dblpddxfdef}
+@session Social Learning | Yukie Nagai {Yukie Nagai Dblpacxgegf}
+From social interaction to ethical AI: a developmental roadmap | Matthias Rolf {Matthias Rolf Dblpgbxiffg}; Nigel T. Crook {Nigel T. Crook Dblpecxdajc}; Jochen J. Steil {Jochen J. Steil Dblphaxbadc}
+Who Can Benefit from Robots? Effects of Individual Differences in Robot-Assisted Language Learning | Junko Kanero {Junko Kanero Dblpcbcxfbgc}; Idil Franko {Idil Franko Dblpcefxbcei}; Cansu Oranç {Cansu Oranç Dblpccbxedef}; Orhun Ulusahin {Orhun Ulusahin Dblpcefxbceh}; Sümeyye Koskulu {Sümeyye Koskulu Dblpcefxbcfb}; Zeynep Adigüzel {Zeynep Adigüzel Dblpcefxbcfd}; Aylin C. Küntay {Aylin C. Küntay Dblpccbxechh}; Tilbe Göksun {Tilbe Göksun Dblpbbixabcb}
+Novelty-based cognitive processes in unstructured music-making settings in early childhood | Vicky Charisi {Vicky Charisi Dblpbhdxgead}; Cynthia C. S. Liem {Cynthia C. S. Liem Dblpdgxjjfe}; Emilia Gómez {Emilia Gómez Dblpjgxhe}
+@session Body Schema | Tetsunari Inamura {Tetsunari Inamura Dblpibxgiab}
+Drifting perceptual patterns suggest prediction errors fusion rather than hypothesis selection: replicating the rubber-hand illusion on a robot | Nina-Alisa Hinz {Nina-Alisa Hinz Dblpcefxbcec}; Pablo Lanillos {Pablo Lanillos Dblpdhxbaeed}; Hermann Mueller {Hermann Mueller Dblpcefxbceg}; Gordon Cheng {Gordon Cheng Dblpadxciaa}
+Proprioceptive Feedback Plays a Key Role in Self-Other Differentiation | Yihan Zhang {Yihan Zhang Dblpbbjxjjij}; Yukie Nagai {Yukie Nagai Dblpacxgegf}
+Incremental adaptation of a robot body schema based on touch events | Rodrigo Zenha {Rodrigo Zenha Dblpcefxbcdg}; Pedro Vicente {Pedro Vicente Dblpdjxgjad}; Lorenzo Jamone {Lorenzo Jamone Dblpgexhjja}; Alexandre Bernardino {Alexandre Bernardino Dblpfdxfdag}
+@session Neural Networks | Xavier Hinaut {Xavier Hinaut Dblpbbixiccc}
+Learning Representations of Spatial Displacement through Sensorimotor Prediction | Michaël Garcia Ortiz {Michaël Garcia Ortiz Dblpajxieif}; Alban Laflaquière {Alban Laflaquière Dblpbcdxgjaa}
+Solving Bidirectional Tasks using MTRNN | Alexandre Antunes {Alexandre Antunes Dblpbhfxbadj}; Alban Laflaquière {Alban Laflaquière Dblpbcdxgjaa}; Angelo Cangelosi {Angelo Cangelosi Dblphjxeeea}
+Adaptive and Variational Continuous Time Recurrent Neural Networks | Stefan Heinrich {Stefan Heinrich Dblpdaxcbda}; Tayfun Alpay {Tayfun Alpay Dblpbiexhibg}; Stefan Wermter {Stefan Wermter Dblpadxdjbe}
+@session Poster Session 2 | Emre Ugur {Emre Ugur Dblpcfxgfjg}
+Dynamic Motion Generation by Flexible-Joint Robot based on Deep Learning using Images | Yuheng Wu {Yuheng Wu Dblphdxjgig}; Kuniyuki Takahashi {Kuniyuki Takahashi Dblpjaxbbbif}; Hiroki Yamada {Hiroki Yamada Dblpijxfha}; Kitae Kim {Kitae Kim Dblpcbxjhc}; Shingo Murata {Shingo Murata Dblpbchxaiag}; Shigeki Sugano {Shigeki Sugano Dblpdgxdbgf}; Tetsuya Ogata {Tetsuya Ogata Dblpdixbgfi}
+Modeling the Development of Infant Imitation using Inverse Reinforcement Learning | Ahmet Ercan Tekden {Ahmet Ercan Tekden Dblpdfexgddf}; Emre Ugur {Emre Ugur Dblpcfxgfjg}; Yukie Nagai {Yukie Nagai Dblpacxgegf}; Erhan Öztop {Erhan Öztop Dblpfhxbaea}
+Deep Reinforcement Learning by Parallelizing Reward and Punishment using the MaxPain Architecture | Jiexin Wang {Jiexin Wang Dblpbeaxdifcyb}; Stefan Elfwing {Stefan Elfwing Dblpcbxgiac}; Eiji Uchibe {Eiji Uchibe Dblpdhxgfbd}
+Microsaccades for asynchronous feature extraction with spiking networks | Jacques Kaiser {Jacques Kaiser Dblpbicxjbgj}; Gerd Lindner {Gerd Lindner Dblpeaxjjb}; Juan Camilo Vasquez Tieck {Juan Camilo Vasquez Tieck Dblpbjfxddaa}; Martin Schulze {Martin Schulze Dblpiixfac}; Michael Hoff {Michael Hoff Dblpbhhxidjfyb}; Arne Roennau {Arne Roennau Dblpjcxihci}; Rüdiger Dillmann {Rudiger Dillmann Dblpdxrudigerdillmann}
+Developing Robot Reaching Skill with Relative-Location based Approximating | Dingsheng Luo {Dingsheng Luo Dblpgexfjfd}; Mengxi Nie {Mengxi Nie Dblpcdbxeajc}; Tao Zhang {Tao Zhang Dblpbfxehhh}; Xihong Wu {Xihong Wu Dblpejxgaei}
+Cooperative Control of An Ankle Rehabilitation Robot Based on Human Intention | Qingsong Ai {Qingsong Ai Dblpbdexhffd}; Lei Wang {Lei Wang Dblpbibxcibh}; Kun Chen {Kun Chen Dblpbbxdchayd}; Anqi Chen {Anqi Chen Dblpcbaxbeag}; Jiwei Hu {Jiwei Hu Dblpbhxiejg}; Yilin Fang {Yilin Fang Dblpdcxjhgb}; Quan Liu {Quan Liu Dblpghxgjbhyb}; Zude Zhou {Zude Zhou Dblpdgxeaic}
+Developmental Bayesian Optimization of Black-Box with Visual Similarity-Based Transfer Learning | Maxime Petit {Maxime Petit Dblpbcixaije}; Amaury Depierre {Amaury Depierre Dblpcbhxdcgh}; Xiaofang Wang {Xiaofang Wang Dblpfixcdja}; Emmanuel Dellandréa {Emmanuel Dellandréa Dblphjxfbea}; Liming Chen {Liming Chen Dblpdcxhacjyc}
+@session Architectures | Takato Horii {Takato Horii Dblpbdaxiadc}
+Intrinsically Motivated Agent Behavior in a Swarm | Md Mohiuddin Khan {Md Mohiuddin Khan Dblpcdcxjcjc}; Kathryn Kasmarik {Kathryn Elizabeth Merrick Dblpiexhjd}; Michael Barlow {Michael Barlow Dblpafxffciyb}
+Modular Continuous Learning Framework | Paresh Dhakan {Paresh Dhakan Dblpajxgbfe}; Kathryn Elizabeth Merrick {Kathryn Elizabeth Merrick Dblpiexhjd}; Iñaki Rañó {Iñaki Rañó Dblpjexdgga}; Mia Nazmul Haque Siddique {Mia Nazmul Haque Siddique Dblpejxgcie}
+Object detection and localization with Artificial Foveal Visual Attention | Cristina Melício {Cristina Melício Dblpcefxbcee}; Rui Figueiredo {Rui Figueiredo Dblpbdaxbheh}; Ana Filipa Almeida {Ana Filipa Almeida Dblpcbhxedeg}; Alexandre Bernardino {Alexandre Bernardino Dblpfdxfdag}; José Santos-Victor {José Santos-Victor Dblpbbxbcgf}
+@session Action Selection and Learning | Yuji Kawai {Yuji Kawai Dblpcfxgbae}
+Autonomous table-cleaning from kinesthetic demonstrations using Deep Learning | Nino Cauli {Nino Cauli Dblpebxbaddf}; Pedro Vicente {Pedro Vicente Dblpdjxgjad}; Jaeseok Kim {Jaeseok Kim Dblpagxbihh}; Bruno D. Damas {Bruno D. Damas Dblphcxcjdc}; Alexandre Bernardino {Alexandre Bernardino Dblpfdxfdag}; Filippo Cavallo {Filippo Cavallo Dblpjixcab}; José Santos-Victor {José Santos-Victor Dblpbbxbcgf}
+Skill Memories for Parameterized Dynamic Action Primitives on the Pneumatically Driven Humanoid Robot Child Affetto | Jeffrey Frederic Queißer {Jeffrey Frederic Queißer Dblpbffxhjaa}; Barbara Hammer {Barbara Hammer Dblphxbarbarahammer}; Hisashi Ishihara {Hisashi Ishihara Dblpgbxjfgh}; Minoru Asada {Minoru Asada Dblpabxbdja}; Jochen Jakob Steil {Jochen J. Steil Dblphaxbadc}
+Developmental Reinforcement Learning through Sensorimotor Space Enlargement | Matthieu Zimmer {Matthieu Zimmer Dblpcbgxggge}; Yann Boniface {Yann Boniface Dblpdgxcgjh}; Alain Dutech {Alain Dutech Dblpcexfccj}
+@session Babybot Challenge | Erhan Öztop {Erhan Öztop Dblpfhxbaea}
+Efficient Reward-Based Learning through Body Representation in a Spiking Neural Network | Yuji Kawai {Yuji Kawai Dblpcfxgbae}; Tomohiro Takimoto {Tomohiro Takimoto Dblpcbhxdhic}; Jihoon Park {Jihoon Park Dblpcjxfaae}; Minoru Asada {Minoru Asada Dblpabxbdja}
+Visual Learning for Reaching and Body-Schema with Gain-Field Networks | Julien Abrossimoff {Julien Abrossimoff Dblpcefxbcdh}; Alexandre Pitti {Alexandre Pitti Dblpdcxfdff}; Philippe Gaussier {Philippe Gaussier Dblpgjxbijg}
+@session Short Posters |
+Semiotic Relations As Controls of Interactions | Arkadiusz Bialek {Arkadiusz Bialek Dblpedfxjjhg}; Joanna Rączaszek-Leonardi {Joanna Raczaszek-Leonardi Dblpjhxbacga}
+Spontaneous Communication Based on the Understanding of Others' Epistemic States in 1.5-Year-Old Human Infants | Xianwei Meng; Kazuhide Hashiya {Kazuhide Hashiya Dblpdhdxibff}
+Effect of Resource Limitation on Robotic Imitation: Predictions for Infant Imitation Learning | Semih Korkmaz {Semih Korkmaz Dblpbfixagfj}; Erhan Oztop {Erhan Öztop Dblpfhxbaea}
+The Development of Peer Interaction and Understanding False Beliefs in Young Children | Masanori Yamaguchi
+Cooperative and Competitive Reinforcement and Imitation Learning | Eiji Uchibe {Eiji Uchibe Dblpdhxgfbd}
+@session Keynotes | Emre Ugur {Emre Ugur Dblpcfxgfjg}; Tadahiro Taniguchi {Tadahiro Taniguchi Dblpcfxeghe}; Angelo Cangelosi {Angelo Cangelosi Dblphjxeeea}; Tetsuya Ogata {Tetsuya Ogata Dblpdixbgfi}
+@keynote Developmental Theories of AI | Oliver Brock {Oliver Brock Dblpbxoliverbrock}
+@keynote What Can We Further Learn from the Brain for AI and Robotics? | Kenji Doya {Kenji Doya Dblpaaxbaa}
+@keynote Embodiment and Human Development | Peter J. Marshall {Peter Marshall Dblpgfxihjh}
+@keynote AI x Robotics in Sony | Masahiro Fujita {Masahiro Fujita Dblpfgxbhgiyc}

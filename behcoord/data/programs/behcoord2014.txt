@@ -1,0 +1,6 @@
+# Behavior Coordination 2014, held with ICDL 2014
+# source: https://dblp.org/db/conf/icdl-epirob/icdl-epirob2014.html (read 2026-12-30)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-30)
+Behavior coordination between animals, humans and robots | Luisa Damiano {Luisa Damiano Dblpdjxbaejf}; Hagen Lehmann {Hagen Lehmann Dblpbhxbafhb}
+@session Organizers |
+@talk Organizing committee | Luisa Damiano {Luisa Damiano Dblpdjxbaejf} [organizer]; Hagen Lehmann {Hagen Lehmann Dblpbhxbafhb} [organizer]

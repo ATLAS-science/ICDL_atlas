@@ -1,0 +1,9 @@
+# Vision & Social Cognition 2016, held with ICDL 2016
+# source: http://www.icdl-epirob.org/ (read 2026-12-30)
+# GAP: the page of the workshop names no papers.
+@session Talks and panels |
+@invited Keynote by Giulio Sandini | Giulio Sandini {Giulio Sandini Dblpfexghc}
+@invited Keynote by Mohamed Chetouani | Mohamed Chetouani {Mohamed Chetouani Dblphaxcfai}
+@invited Keynote by Jacqueline Nadel | Jacqueline Nadel {Jacqueline Nadel Dblpddxggeg}
+@session Organizers |
+@talk Organizing committee | Alessandra Sciutti {Alessandra Sciutti Dblphjxfbd} [organizer]; Nicoletta Noceti {Nicoletta Noceti Dblpbdxdfif} [organizer]

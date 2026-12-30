@@ -1,0 +1,20 @@
+# Body Image 2022, held with ICDL 2022
+# source: https://icdl2022.qmul.ac.uk/ (read 2026-12-30)
+Changes in Object-Directed Visual Attention during the Transition to Reaching | Asante Knowles; Daniela Corbetta {Daniela Corbetta Dblpdfdxidij}
+Visual-Tactile Expectations and Peripersonal Space Representations in Infancy | Giulia Orioli; Irene Parisi; José L. van Velzen; Andrew J. Bremner
+Exploring the Range of Early, Spontaneous Self-Touch Behavior | Abigail DiMercurio {Abigail DiMercurio Dblpddfxcabb}; John P. Connell; Daniela Corbetta {Daniela Corbetta Dblpdfdxidij}
+Developing an Online Mirror Rouge Test of Self-Recognition in Infants | Alice Cousins
+Changes in Infants' Arm Activity Occurring before and after the Emergence of Goal-Directed Reaching | John P. Connell; Allison Tenorio; Avery Peffer; Daniela Corbetta {Daniela Corbetta Dblpdfdxidij}
+@session Talks and panels |
+@invited Invited talk by Eszter Somogyi | Eszter Somogyi {Eszter Somogyi Dblpcbhxdhgd}
+@invited Invited talk by Maria Laura Filippetti | Maria Laura Filippetti {Maria Laura Filippetti Dblpchdxhjfb}
+@invited Invited talk by Daniela Corbetta | Daniela Corbetta {Daniela Corbetta Dblpdfdxidij}
+@invited Invited talk by Jeffrey J. Lockman | Jeffrey J. Lockman {Jeffrey J. Lockman Dblpcbhxdhhg}
+@invited Invited talk by Bahia Guellai | Bahia Guellai {Bahia Guellai Dblpbecxhcdf}
+@invited Invited talk by Sergiu T. Popescu | Sergiu T. Popescu {Sergiu T. Popescu Dblpbhgxecie}
+@invited Invited talk by Andrew J. Bremner | Andrew J. Bremner
+@invited Invited talk by Matej Hoffmann | Matej Hoffmann {Matej Hoffmann Dblpdcxiccj}
+@invited Invited talk by Alexandre Pitti | Alexandre Pitti {Alexandre Pitti Dblpdcxfdff}
+@invited Invited talk by Gowrishankar Ganesh | Gowrishankar Ganesh {Gowrishankar Ganesh Dblpdbxhhi}
+@session Organizers |
+@talk Organizing committee | Alexandre Pitti {Alexandre Pitti Dblpdcxfdff} [organizer]; Daniela Corbetta {Daniela Corbetta Dblpdfdxidij} [organizer]; Sofiane Boucenna {Sofiane Boucenna Dblpfcxhjja} [organizer]; Lorenzo Jamone {Lorenzo Jamone Dblpgexhjja} [organizer]; Bahia Guellai {Bahia Guellai Dblpbecxhcdf} [organizer]

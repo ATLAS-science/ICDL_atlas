@@ -1,0 +1,18 @@
+# SMILES 2020, held with ICDL 2020
+# source: https://sites.google.com/view/smiles-workshop/ (read 2026-12-30)
+# GAP: the page of the workshop names no papers.
+@session Talks and panels |
+@invited Invited talk by Luc Steels | Luc Steels {Luc Steels Dblpffxfdfh}
+@invited Invited talk by Jun Tani | Jun Tani {Jun Tani Dblpfjxffji}
+@invited Invited talk by Rahma Chaabouni | Rahma Chaabouni {Rahma Chaabouni Dblpbdjxgjhiyb}
+@invited Invited talk by Leila Wehbe | Leila Wehbe {Leila Wehbe Dblpbcfxedfj}
+@invited Invited talk by Emre Ugur | Emre Ugur {Emre Ugur Dblpcfxgfjg}
+@invited Invited talk by Jean-Rémi King | Jean-Rémi King {Jean-Rémi King Dblpbbixichg}
+@invited Talk by Alexandre Pitti | Alexandre Pitti {Alexandre Pitti Dblpdcxfdff}
+@invited Talk by Xueyang Yao | Xueyang Yao {Xueyang Yao Dblpcgdxjdjc}
+@invited Talk by Valentin Villecroze | Valentin Villecroze {Valentin Villecroze Dblpdbdxjcfj}
+@invited Talk by Wei Hong Chin | Wei Hong Chin {Wei Hong Chin Dblpbdjxfhij}
+@invited Talk by Martin Takác | Martin Takác {Martin Takác Dblpecxdhfjyc}
+@invited Talk by Alistair Knott | Alistair Knott {Alistair Knott Dblpfjxdjbf}
+@session Organizers |
+@talk Organizing committee | Xavier Hinaut {Xavier Hinaut Dblpbbixiccc} [organizer]; Clément Moulin-Frier {Clément Moulin-Frier Dblpbcexacca} [organizer]; Silvia Pagliarini {Silvia Pagliarini Dblpcefxbcej} [organizer]; Chu Kiong Loo {Chu Kiong Loo Dblphbxcahh} [organizer]; Michael Spranger {Michael Spranger Dblpdbxfidg} [organizer]; Tadahiro Taniguchi {Tadahiro Taniguchi Dblpcfxeghe} [organizer]; Junpei Zhong {Junpei Zhong Dblphixjhdg} [organizer]

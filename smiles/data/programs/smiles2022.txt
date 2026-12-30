@@ -1,0 +1,12 @@
+# SMILES 2022, held with ICDL 2022
+# source: https://sites.google.com/view/smiles-workshop/ (read 2026-12-30)
+# GAP: the page of the workshop names no papers.
+@session Talks and panels |
+@invited Invited talk by Joanna Rączaszek-Leonardi | Joanna Rączaszek-Leonardi {Joanna Rączaszek-Leonardi Dblpjhxbacga}
+@invited Invited talk by Joel Z. Leibo | Joel Z. Leibo {Joel Z. Leibo Dblpddxbbbah}
+@invited Invited talk by Lorijn Zaadnoordijk | Lorijn Zaadnoordijk {Lorijn Zaadnoordijk Dblpbhgxadba}
+@invited Invited talk by Martin V. Butz | Martin V. Butz {Martin V. Butz Dblpbxmartinvbutz}
+@invited Invited talk by Christian Gumbsch | Christian Gumbsch {Christian Gumbsch Dblpcbcxecbh}
+@invited Invited talk by Ida Momennejad | Ida Momennejad {Ida Momennejad Dblpcgxbbcdc}
+@session Organizers |
+@talk Organizing committee | Xavier Hinaut {Xavier Hinaut Dblpbbixiccc} [organizer]; Clément Moulin-Frier {Clément Moulin-Frier Dblpbcexacca} [organizer]; Silvia Pagliarini {Silvia Pagliarini Dblpcefxbcej} [organizer]; Michael Spranger {Michael Spranger Dblpdbxfidg} [organizer]; Tadahiro Taniguchi {Tadahiro Taniguchi Dblpcfxeghe} [organizer]; Anne S. Warlaumont {Anne S. Warlaumont Dblpacxjhhi} [organizer]; Junpei Zhong {Junpei Zhong Dblphixjhdg} [organizer]

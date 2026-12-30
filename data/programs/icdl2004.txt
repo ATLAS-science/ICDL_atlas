@@ -1,0 +1,93 @@
+# ICDL 2004
+# source: https://www.crossref.org/ (the publisher's records of the proceedings, read 2026-12-30)
+# 70 works that dblp lacks: data/sources/extra.tsv
+@session Attention and Learning in Social Systems | Michael Arbib {Michael Arbib Dblpbexgihi}
+Explaining Eye Movements During Learning as an Active Sampling Process | Jonathan Nelson {Jonathan Nelson Dblpbhxdegd}; Gary Cottrell {Garrison W. Cottrell Dblpcxgwcottrell}; Javier R. Movellan {Javier R. Movellan Dblpebxeefi}
+Neural correlates of social referencing | Leslie J. Carver
+Cumulative Learning of Hierarchical Skills | Pat Langley {Pat Langley Dblplxpatlangley}; Seth Rogers {Seth Rogers Dblpegxdace}
+To Care or Not to Care: Analyzing the Caregiver in a Computational Gaze Following Framework | Christof Teuscher {Christof Teuscher Dblptxchristofteuscher}; Jochen Triesch {Jochen Triesch Dblpcexcjbi}
+Joint attention between a humanoid robot and users in imitation game | Masato Ito {Masato Ito Dblphgxdgic}; Jun Tani {Jun Tani Dblpfjxffji}
+Learning to manipulate objects: A quantitative evaluation of Motionese | Katharina J. Rohlfing {Katharina J. Rohlfing Dblphjxgaej}; Jannik Fritsch {Jannik Fritsch Dblpdbxgfbb}; Britta Wrede {Britta Wrede Dblpcfxgaie}
+@session Reinforcement and Neuromodulation | Kenji Doya {Kenji Doya Dblpaaxbaa}
+Learning by Imitation, Reinforcement and Verbal Rules in Problem Solving Tasks | Frederic Dandurand {Frederic Dandurand Dblpgjxcji}; Melissa Bowen; Thomas R. Shultz {Thomas R. Shultz Dblphdxbdhh}
+Caregivers and the Education of the Mirror System | Patricia Zukow-Goldring {Patricia Zukow-Goldring Dblpchxddhc}; Michael Arbib {Michael Arbib Dblpbexgihi}
+An Emergent Framework for Self-Motivation in Developmental Robotics | James B. Marshall {James B. Marshall Dblpdcxfjef}; Douglas Blank {Douglas Blank Dblpfcxeedh}; Lisa Meeden {Lisa Meeden Dblpabxccgb}
+Intrinsically Motivated Learning of Hierarchical Collections of Skills | Andrew G. Barto {Andrew G. Barto Dblpaxandrewgbarto}; Satinder Singh {Satinder Singh Dblpajxdafi}; Nuttapong Chentanez {Nuttapong Chentanez Dblpfixeba}
+An imaging study on human action selection using hierarchical rules | Hidefumi Funakoshi {Hidefumi Funakoshi Dblpbbgxcffd}; Wako Yoshida {Wako Yoshida Dblpdgxecdg}; Shin Ishii {Shin Ishii Dblpchxdcfd}
+MESO: Perceptual Memory to Support Online Learning in Adaptive Software | Eric P. Kasten {Eric P. Kasten Dblpajxdig}; Philip K. McKinley {Philip K. McKinley Dblpmxphilipkmckinley}
+Neuromodulation and open-ended development | Frédéric Kaplan {Frédéric Kaplan Dblpggxddef}; Pierre-Yves Oudeyer {Pierre-Yves Oudeyer Dblpddxffbd}
+@session Development of Language | Howard Poizner {Howard Poizner Dblpijxdabh}
+A Model of Frame and Verb Compliance in Language Acquisition | Rutvik Desai {Rutvik Desai Dblpacxgaj}
+On-Line Cumulative Learning of Hierarchical Sparse n-grams | Karl Pfleger {Karl Pfleger Dblpgjxfcih}
+A Unified Model of Early Word Learning: Integrating Statistical and Social Cues | Chen Yu {Chen Yu Dblpjixeidjyb}; Dana H. Ballard {Dana H. Ballard Dblpgixgecj}
+On Language and Age of Acquisition | Arturo E. Hernandez {Arturo E. Hernandez Dblpbcfxiadj}
+Developmental Stages of Perception and Language Acquisition in a Physically Grounded Robot | Peter Ford Dominey {Peter Ford Dominey Dblphgxcbi}; Jean-David Boucher {Jean-David Boucher Dblpfgxddac}
+@session Brain, Emotion, and Social Dynamics | Shoji Itakura {Shoji Itakura Dblpcaxedjh}
+Small-world Network Properties and the Emergence of Social Cognition: Evidence from Functional Studies of Autism | Matthew K Belmonte {Matthew K Belmonte Dblpbjbxhjje}; Simon Baron-Cohen {Simon Baron-Cohen Dblpdhxicfh}
+Social Dynamics: The Voice of Power and Influence | Alex Pentland {Alex Pentland Dblppxalexpentland}
+The emotional brain in autism : cerebral correlates of abnormal explicit processing of emotional information | Bruno Wicker {Bruno Wicker Dblpbbhxbbja}; B. Hubert; B. Gepner; C. Deruelle
+Pathological brain growth patterns in Autism, and catastrophic interference in establishing long-distance connectivity | John D. Lewis {John D. Lewis Dblpbjdxggac}; Jeffrey L. Elman {Jeffrey L. Elman Dblpgjxgcde}
+@session Perceptual Learning and Development | Joan Stiles {Joan Stiles Dblpcgixifhe}
+Project PRAKASH: Development of object perception following long-term Visual deprivation | Pawan Sinha {Pawan Sinha Dblpfbxgfjj}
+Four Blobs: "Y" or Face? | Lingyun Zhang {Lingyun Zhang Dblpbjxedfd}; Garrison W. Cottrell {Garrison W. Cottrell Dblpcxgwcottrell}
+Using a Robot to Reexamine Looking Time Experiments | Andrew Lovett {Andrew Lovett Dblpgaxfhcj}; Brian Scassellati {Brian Scassellati Dblpdcxibi}
+Color perception in sensorimotor theory, or what do we really perceive? | David Philipona {David Philipona Dblpcaxeedh}; Kevin J. O'Regan {J. Kevin O'Regan Dblphgxdefg}; Olivier J. -M. D. Coenen {Olivier J. -M. D. Coenen Dblpeexdfij}
+@session Binding and Modularity | Douglas Nitz {Douglas A. Nitz Dblpacxebgb}
+Cross-anchoring for binding tactile and visual sensations via unique association through self-perception | Yuichiro Yoshikawa {Yuichiro Yoshikawa Dblpjfxfbg}; Koh Hosoda {Koh Hosoda Dblpbcxefbg}; Minoru Asada {Minoru Asada Dblpabxbdja}
+Object recognition, Adaptive Behavior and Learning in Brain-Based Devices | Jeffrey L. Krichmar {Jeffrey L. Krichmar Dblpdexgacj}; Douglas A. Nitz {Douglas A. Nitz Dblpacxebgb}; Gerald M. Edelman {Gerald M. Edelman Dblpjdxjhd}
+Modularity and Specialized Learning: Reexamining Behavior-Based Artificial Intelligence | Joanna J. Bryson {Joanna J. Bryson Dblpbxjbryson}
+@session Poster Session A |
+Communicative behavior to the android robot in human infants | Shoji Itakura {Shoji Itakura Dblpcaxedjh}; N. Kanaya; Michihiro Shimada {Michihiro Shimada Dblpaixdaah}; Takashi Minato {Takashi Minato Dblpigxdjib}; Hiroshi Ishiguro {Hiroshi Ishiguro Dblpjcxdgee}
+Attention detection and manipulation between autonomous four-legged robots | Frédéric Kaplan {Frédéric Kaplan Dblpggxddef}; Verena V. Hafner {Verena V. Hafner Dblpddxfdef}; A. Whyte
+Can Robotic Brains be Social? Scientists Caught Back-peddling | Colin T. Schmidt {Colin T. Schmidt Dblpbcxhaef}
+Facial Expression in Social Interactions: Automatic Evaluation of Human-Robot Interaction | Gwen Littlewort {Gwen Littlewort Dblpabxgjaj}; Marian Stewart Bartlett {Marian Stewart Bartlett Dblpfexecie}; Ian R. Fasel {Ian R. Fasel Dblpbjxcegd}; Joel Chenu {Joel Chenu Dblpcbxceia}; Takayuki Kanda {Takayuki Kanda Dblpdixddgb}; Hiroshi Ishiguro {Hiroshi Ishiguro Dblpjcxdgee}; Javier R. Movellan {Javier R. Movellan Dblpebxeefi}
+RUBI: A Robotic Platform for Real-time Social Interaction | Bret Fortenberry {Bret Fortenberry Dblpcexdcaa}; Joel Chenu {Joel Chenu Dblpcbxceia}; Javier R. Movellan {Javier R. Movellan Dblpebxeefi}
+A Development Approach for Socially Interactive Humanoid Robot | Takayuki Kanda {Takayuki Kanda Dblpdixddgb}; Hiroshi Ishiguro {Hiroshi Ishiguro Dblpjcxdgee}
+Valerie the Roboceptionist: Designing Robots for Long-Term Social Interaction | Marek P. Michalowski {Marek P. Michalowski Dblpedxfaie}; Allison Bruce {Allison Bruce Dblpidxfccj}; Jodi Forlizzi {Jodi Forlizzi Dblpegxecch}; Rachel Gockley {Rachel Gockley Dblpjbxggce}; Anne Mundell {Anne Mundell Dblpgbxbbecb}; Stephanie Rosenthal {Stephanie Rosenthal Dblpccxebij}; Alan C. Schultz {Alan C. Schultz Dblphixcda}; Brennan Sellner {Brennan Sellner Dblpbgxfcjb}; Reid G. Simmons {Reid G. Simmons Dblpsxreidgsimmons}; Kevin Snipes {Kevin Snipes Dblpffxbbecc}; Jue Wang {Jue Wang Dblpgjxdjd}
+Detecting Contingency Between Self and Other Triggers Social Behavior | Yukie Nagai {Yukie Nagai Dblpacxgegf}; Minoru Asada {Minoru Asada Dblpabxbdja}; Koh Hosoda {Koh Hosoda Dblpbcxefbg}
+Cognitive foundations of conventions in social interaction | Dale J. Barr {Dale J. Barr Dblpjcxbadf}
+How children understand other's belief before they develop attentional flexibility? | Yusuke Moriguchi {Yusuke Moriguchi Dblpbegxcebf}; Shoji Itakura {Shoji Itakura Dblpcaxedjh}
+Young children's understanding of perception and false belief: Hiding objects from others | Manuel Sprung {Manuel Sprung Dblpbfbxigeb}; Martin Doherty
+Are you synching what I'm synching? Modeling infants' real-time detection of audiovisual contingencies between face and voice | George Hollich {George Hollich Dblpfixjbge}; Eric J. Mislivec; Nathan A. Helder; Christopher G. Prince {Christopher G. Prince Dblphcxjbgc}
+Attention-sharing in human infants from 5 to 10 months of age in naturalistic conditions | Gedeon Deák {Gedeon O. Deák Dblpbexeiff}; Yuri Wakabayashi; Hector Jasso {Hector Jasso Dblpcdxcjjj}
+Kinesthetic-visual matching and consciousness of self and other: How social minds are possible | Robert W. Mitchell
+Learning gaze following in space: a computational model | Boris Lau {Boris Lau Dblpfcxhhde}; Jochen Triesch {Jochen Triesch Dblpcexcjbi}
+Motion Recognition and Generation for Humanoid based on Visual-Somatic Field Mapping | Masaki Ogino {Masaki Ogino Dblpdfxecbf}; Shigeo Matsuyama {Shigeo Matsuyama Dblpgfxejih}; Jun'ichiro Ooga {Jun'ichiro Ooga Dblpdjxgddi}; Minoru Asada {Minoru Asada Dblpabxbdja}
+EEG dynamics during self-produced emotion feeling-states | Julie Onton {Julie Onton Dblpghxideb}; Scott Makeig {Scott Makeig Dblpdixceje}
+Learning to Recognize and Reproduce Abstract Actions from Proprioception | Karl F. MacDorman {Karl F. MacDorman Dblpmxkarlfmacdorman}; Rawichote Chalodhorn {Rawichote Chalodhorn Dblpajxejee}; Hiroshi Ishiguro {Hiroshi Ishiguro Dblpjcxdgee}
+Mu rhythm modulation during intentional and unintentional human and robot actions | L.M. Shenk; B.P. Jacoby; Joseph P. McCleery {Joseph P. McCleery Dblpeaxgjje}; Vilayanur S. Ramachandran {Vilayanur S. Ramachandran Dblpfexfbfd}; Jaime A. Pineda {Jaime A. Pineda Dblpggxegdb}
+The perception of direct gaze in human infants | Teresa Farroni; Mark H. Johnson {Mark H. Johnson Dblpffxcjfj}; Gergely Csibra {Gergely Csibra Dblpaaxgjbj}
+@session Poster Session B |
+Development of emotional facial processing: Event-related brain potentials to happy and angry facial expressions in 7-month-old infants and adults | Tobias Grossmann {Tobias Grossmann Dblpbfxicga}; Tricia Striano {Tricia Striano Dblpbgfxdcga}
+An explanation of complex cell development by information separation | Akira Date {Akira Date Dblpjixejeb}; Koji Kurata {Koji Kurata Dblpgaxbc}
+Information maximization in face processing | Marian Stewart Bartlett {Marian Stewart Bartlett Dblpfexecie}; Javier R. Movellan {Javier R. Movellan Dblpebxeefi}
+Finding People by Contingency: An Infomax Controller Approach | Javier R. Movellan {Javier R. Movellan Dblpebxeefi}
+Texture Segmentation in 2D vs. 3D: Did 3D Developmentally Precede 2D? | Sejong Oh {Sejong Oh Dblpcdxeaii}; Yoonsuck Choe {Yoonsuck Choe Dblpibxeddb}
+Development of face processing in autism: A look into spatial frequencies and the inversion effect | C. Deruelle; C. Rondan; Bruno Wicker {Bruno Wicker Dblpbbhxbbja}
+A toy-like robot in the playroom for children with developmental disorder | Hideki Kozima {Hideki Kozima Dblpjfxgbig}; Cocoro Nakagawa {Cocoro Nakagawa Dblpifxhbgd}; Yuri Yasuda; Daisuke Kosugi {Daisuke Kosugi Dblpgbxbbdff}
+Comparing emotional expressions using eyes or mouths: a perceptual advantage in autism? | Andrew Hendriks {Andrew Hendriks Dblpiixdjff}; P J Benson; M Jonkers; S Rietberg
+Cognitive Development in Context: Learning to Pay Attention | Petra Bjorne {Petra Bjorne Dblpadxjbgf}; Christian Balkenius {Christian Balkenius Dblphcxdeeh}
+Developmental Connectivity Schemes and Their Performance Implications | Andrew Felch {Andrew Felch Dblpfjxdcef}; Richard Granger {Richard Granger Dblpgxrichardgranger}
+Modeling Cognitive Development in the Human Brain | L. Andrew Coward {L. Andrew Coward Dblpjgxchgi}
+Solving Complex Problems Using Hierarchically Stacked Neural Networks Modeled on Behavioral Developmental | Michael Lamport Commons; Myra Sturgeon White
+Simulating Development in a Real Robot | Gabriel Gomez {Gabriel Gomez Dblpejxcbcb}; Max Lungarella {Max Lungarella Dblpdixffbf}; Peter Eggenberger Hotz {Peter Eggenberger Hotz Dblpexpetereggenberger}; Kojiro Matsushita {Kojiro Matsushita Dblpaaxcbba}; Rolf Pfeifer {Rolf Pfeifer Dblppxrolfpfeifer}
+A Theory of Developmental Architecture | Juyang Weng {Juyang Weng Dblpwxjuyangweng}
+Exact Inference in Robots Using Topographical Uncertainty Maps | Josh Susskind {Josh Susskind Dblpbdcxhhjh}; John Hershey {John Hershey Dblpgaxehje}; Javier Movellan {Javier R. Movellan Dblpebxeefi}
+A Virtual Reality Platform for Studying Cognitive Development | Hector Jasso {Hector Jasso Dblpcdxcjjj}; Jochen Triesch {Jochen Triesch Dblpcexcjbi}
+Sparse Regression via the Winner-Take-All Networks | Nan Zhang; Shuqing Zeng {Shuqing Zeng Dblpbgxdfhj}; Juyang Weng {Juyang Weng Dblpwxjuyangweng}
+RobotCub: An Open Research Initiative in Embodied Cognition | Giulio Sandini {Giulio Sandini Dblpfexghc}; Giorgio Metta {Giorgio Metta Dblpddxfdec}; David Vernon {David Vernon Dblpgjxfdjd}
+Machine Emotional Intelligence: A Novel Method for Analysis of Spoken Affect | Irina Gorodnitsky {Irina Gorodnitsky Dblpejxbbee}; Claudia Lainscsek {Claudia Lainscsek Dblpfcxfeee}
+Cross-Task Learning by a Developmental Robot | Xiao Huang {Xiao Huang Dblpcfxgjc}; Juyang Weng {Juyang Weng Dblpwxjuyangweng}
+Why do animals make their play more difficult? | Stan Kuczaj
+@session Invited Talks |
+@invited Learning from the Birds and Bees | Terrence J. Sejnowski {Terrence J. Sejnowski Dblpcgxcbjh}
+@invited On Learning in Embodied Systems | Dana H. Ballard {Dana H. Ballard Dblpgixgecj}
+@invited A Complementary Learning Systems View of the Development of Causal and Conceptual Abilities | James L. McClelland {James L. McClelland Dblpejxfidb}
+@invited Inside the Autistic Frontal Lobe | Eric Courchesne {Eric Courchesne Dblpigxdegg}
+@invited The Incredibly Plastic Brain: Most Cell Types Are Involved in Developmental Adaptation and Learning | William T. Greenough
+@invited Enhanced Red/Green Color Input to Motion Processing in Infancy: Evidence for Increasing Dissociation of Color and Motion Information during Development | Karen Dobkins {Karen Dobkins Dblpjexichd}
+@session Tutorials |
+@talk Developmental Psychology | Leslie J. Carver; Gedeon Deák {Gedeon O. Deák Dblpbexeiff}
+@talk Machine Learning | Sanjoy Dasgupta {Sanjoy Dasgupta Dblpdexfjgh}
+@talk Neuroscience | Irene Merzlyak
+@talk Autonomous Mental Development | Juyang Weng {Juyang Weng Dblpwxjuyangweng}

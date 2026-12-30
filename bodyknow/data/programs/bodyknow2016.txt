@@ -1,0 +1,16 @@
+# Body Knowledge 2016, held with ICDL 2016
+# source: https://bodyschemaworkshop.blogspot.com/ (read 2026-12-30)
+Emergence of Stages for the Development of Body Schemas | Patricia Shaw {Patricia Shaw Dblpgjxbbadb}; Mark H. Lee {Mark H. Lee Dblpcgxdagb}
+Learning and Imitating Robot Ego-Noise | Antonio Pico Villalpando {Antonio Pico Villalpando Dblpbjexjfbd}; Guido Schillaci {Guido Schillaci Dblpfixhjea}; Verena V. Hafner {Verena V. Hafner Dblpddxfdef}; Bruno Lara {Bruno Lara Dblpfjxjbi}
+High Five! Towards the Development of Reaching with CNNs on a Soft Robot Arm | Brice Denoun; Massimiliano Patacchiola {Massimiliano Patacchiola Dblpbhhxigda}; Martin F. Stoelen {Martin F. Stoelen Dblpegxihca}; Angelo Cangelosi {Angelo Cangelosi Dblphjxeeea}
+Development of a Self-Model and Its Implications for a Dynamic Body Schema | Verena V. Hafner {Verena V. Hafner Dblpddxfdef}; Miriam Kyselo
+Online Adaptation of a Robot Body Schema Based on Internal Simulation and Multisensory Feedback | Pedro Vicente {Pedro Vicente Dblpdjxgjad}; Lorenzo Jamone {Lorenzo Jamone Dblpgexhjja}; Alexandre Bernardino {Alexandre Bernardino Dblpfdxfdag}
+@session Talks and panels |
+@invited The Development of Sensorimotor Body Maps in Infancy | Jeffrey J. Lockman {Jeffrey J. Lockman Dblpcbhxdhhg}
+@invited The Origins of Body Representations in Perception and Action in Human Infancy | Andrew J. Bremner
+@invited The Development of Body Knowledge in Infants during the First Months of Life | J. Kevin O'Regan {J. Kevin O'Regan Dblphgxdefg}
+@invited Modeling the Mechanisms of Body Representations Using Machines: Exploring the "Self-Touch" Scenario in a Humanoid Robot with Artificial Skin | Matej Hoffmann {Matej Hoffmann Dblpdcxiccj}
+@invited A Computational Model of Infant Sensorimotor Development Based on Contingency Detection and Hierarchical Abstract Goals | Gianluca Baldassarre {Gianluca Baldassarre Dblpfixdifb}
+@invited Child-Like Physical Body Implementation | Minoru Asada {Minoru Asada Dblpabxbdja}
+@session Organizers |
+@talk Organizing committee | Eszter Somogyi {Eszter Somogyi Dblpcbhxdhgd} [organizer]; Matej Hoffmann {Matej Hoffmann Dblpdcxiccj} [organizer]; Lorenzo Jamone {Lorenzo Jamone Dblpgexhjja} [organizer]

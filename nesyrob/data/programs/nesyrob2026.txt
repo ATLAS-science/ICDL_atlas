@@ -1,0 +1,5 @@
+# Neuro-Symbolic Robotics 2026, held with ICDL 2026
+# source: https://colors-lab.github.io/icdl2026-workshop/ (read 2026-12-30)
+# GAP: the page of the workshop names no papers.
+@session Organizers |
+@talk Organizing committee | Emre Ugur {Emre Ugur Dblpcfxgfjg} [organizer]; Sara Bernardini {Sara Bernardini Dblpiixfjci} [organizer]; Riccardo Caccavale {Riccardo Caccavale Dblpbecxdbfa} [organizer]; Fulvio Mastrogiovanni {Fulvio Mastrogiovanni Dblpghxdjff} [organizer]; Yukie Nagai {Yukie Nagai Dblpacxgegf} [organizer]; Sao Mai Nguyen {Sao Mai Nguyen Dblpecxbafeg} [organizer]

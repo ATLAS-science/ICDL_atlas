@@ -1,0 +1,67 @@
+# ICDL 2007
+# source: https://www.crossref.org/ (the publisher's records of the proceedings, read 2026-12-30)
+# 57 works that dblp lacks: data/sources/extra.tsv
+# GAP: no sessions (no programme with their names is open).
+# GAP: no session chairs.
+Haptic discrimination of material properties by a robotic hand | Shinya Takamuku {Shinya Takamuku Dblpiexddie}; Gabriel Gomez {Gabriel Gomez Dblpejxcbcb}; Koh Hosoda {Koh Hosoda Dblpbcxefbg}; Rolf Pfeifer {Rolf Pfeifer Dblppxrolfpfeifer}
+Learning to select targets within targets in reaching tasks | Oliver Herbort {Oliver Herbort Dblpicxefdj}; Dimitri Ognibene {Dimitri Ognibene Dblpajxggjb}; Martin V. Butz {Martin V. Butz Dblpbxmartinvbutz}; Gianluca Baldassarre {Gianluca Baldassarre Dblpfixdifb}
+Curiosity-driven learning of traversability affordance on a mobile robot | Emre Ugur {Emre Ugur Dblpcfxgfjg}; Mehmet R. Dogar {Mehmet R. Dogar Dblpifxefhf}; Maya Cakmak {Maya Cakmak Dblpgfxgajc}; Erol Sahin {Erol Sahin Dblpjhxciga}
+Learning and generalization of behavior-grounded tool affordances | Jivko Sinapov {Jivko Sinapov Dblpafxgjhd}; Alexander Stoytchev {Alexander Stoytchev Dblpcgxdief}
+Learning grounded semantics with word trees: Prepositions and pronouns | Kevin Gold {Kevin Gold Dblpdjxgjja}; Marek Doniec {Marek Doniec Dblpiexidgh}; Brian Scassellati {Brian Scassellati Dblpdcxibi}
+Emergence of disparity tuning during the development of vergence eye movements | Arthur Franz {Arthur Franz Dblpbgexfjcd}; Jochen Triesch {Jochen Triesch Dblpcexcjbi}
+Robustness of VOR and OKR adaptation under kinematics and dynamics transformations | Adrian Haith {Adrian Haith Dblphaxdagf}; Sethu Vijayakumar {Sethu Vijayakumar Dblpgixbdeh}
+Can developmental disorders provide evidence for two systems of number computation in humans? | Jo Van Herwegen {Jo Van Herwegen Dblpcbcxebge}; Daniel Ansari {Daniel Ansari Dblpfbxdfbb}; Fei Xu {Fei Xu Dblpecxfagf}; Annette Karmiloff-Smith {Annette Karmiloff-Smith Dblpcixichc}
+Semantic knowledge in williams syndrome: Insights from comparing behavioural and brain processes in false memory tasks | Ching-Fen Hsu; Annette Karmiloff-Smith {Annette Karmiloff-Smith Dblpcixichc}; Ovid Tzeng {Ovid Tzeng Dblpfdxefd}; Rung-Tai Chin; Hua-Chen Wang
+What influences human computer interaction in autism? | Ouriel Grynszpan {Ouriel Grynszpan Dblpbcxejaj}; Jean-Claude Martin {Jean-Claude Martin Dblpfdxgbid}; Jacqueline Nadel {Jacqueline Nadel Dblpddxggeg}
+Facilitating communication, teaching and learning in children with an ASD: Project spectrum | Andree Woodcock {Andree Woodcock Dblpcdxdbjg}; Alex Woolner {Alex Woolner Dblpbicxfbee}
+Creating a software to promote understanding about narrative in children with autism: Reflecting on the design of feedback and opportunities to reason | Megan Davis {Megan Davis Dblpcdxeijb}; Nuno Otero {Nuno Otero Dblpafxdghc}; Kerstin Dautenhahn {Kerstin Dautenhahn Dblpeexebah}; Chrystopher L. Nehaniv {Chrystopher L. Nehaniv Dblpfcxfgih}; Stuart D. Powell {Stuart D. Powell Dblpadxcge}
+Measuring context: The gaze patterns of children with autism evaluated from the bottom-up | Frederick Shic {Frederick Shic Dblpahxbbfb}; Brian Scassellati {Brian Scassellati Dblpdcxibi}; David Lin; Katarzyna Chawarska {Katarzyna Chawarska Dblpdfxdaee}
+Fusing robot behaviors for human-level tasks | Monica Nicolescu {Monica N. Nicolescu Dblpdixehig}; Odest Chadwicke Jenkins {Odest Chadwicke Jenkins Dblpjjxeeej}; Austin Stanhope
+Robot learning via socially guided exploration | Andrea L. Thomaz {Andrea Lockerd Thomaz Dblplxandrealockerd}; Cynthia Breazeal {Cynthia Breazeal Dblpgfxfgda}
+Towards life-long learning in household robots: The Piagetian approach | Michael Pardowitz {Michael Pardowitz Dblpecxebei}; Rudiger Dillmann {Rudiger Dillmann Dblpdxrudigerdillmann}
+Toward real-time human detection and tracking in diverse environments | Nathan Koenig {Nathan Koenig Dblpjbxchbh}
+Infant perception and categorization of object-context relations | Marc H. Bornstein {Marc H. Bornstein Dblpfixbbccd}; Martha E. Arterberry {Martha E. Arterberry Dblpdggxbbfd}; Clay Mash {Clay Mash Dblpdggxaihc}
+Continuous versus discrete quantity in infant multiple object tracking | Marian L. Chen; Alan M. Leslie {Alan M. Leslie Dblpbexgfbe}
+Learning to perceive affordances in a framework of developmental embodied cognition | Lucas Paletta {Lucas Paletta Dblpfhxdhbi}; Gerald Fritz {Gerald Fritz Dblpibxgbbi}; Florian Kintzler {Florian Kintzler Dblpiexfdgc}; Jorg Irran {Jorg Irran Dblpgdxbheb}; Georg Dorffner {Georg Dorffner Dblpibxgccj}
+Acquiring peekaboo communication: Early communication model based on reward prediction | Masaki Ogino {Masaki Ogino Dblpdfxecbf}; Tomomi Ooide; Ayako Watanabe {Ayako Watanabe Dblpedxdgig}; Minoru Asada {Minoru Asada Dblpabxbdja}
+The iCub cognitive architecture: Interactive development in a humanoid robot | David Vernon {David Vernon Dblpgjxfdjd}; Giorgio Metta {Giorgio Metta Dblpddxfdec}; Giulio Sandini {Giulio Sandini Dblpfexghc}
+Interpretation of human demonstrations using Mirror Neuron System principles | Boyko Iliev {Boyko Iliev Dblpjaxcgej}; Bourhane Kadmiry {Bourhane Kadmiry Dblpcgxfjff}; Rainer Palm {Rainer Palm Dblpbjxfcfg}
+Who is IT? Inferring role and intent from agent motion | Christopher Crick {Christopher Crick Dblpcexbadb}; Marek Doniec {Marek Doniec Dblpiexidgh}; Brian Scassellati {Brian Scassellati Dblpdcxibi}
+On the development of intention understanding for joint action tasks | Wolfram Erlhagen {Wolfram Erlhagen Dblpaixeaae}; Albert Mukovskiy {Albert Mukovskiy Dblpgbxgfgi}; Fabian Chersi {Fabian Chersi Dblpaexjhhi}; Estela Bicho {Estela Bicho Dblpfixbbgd}
+Do android’s actions affect young children’s actions? | Yusuke Moriguchi {Yusuke Moriguchi Dblpbegxcebf}; Takashi Minato {Takashi Minato Dblpigxdjib}; Hiroshi Ishiguro {Hiroshi Ishiguro Dblpjcxdgee}; Shoji Itakura {Shoji Itakura Dblpcaxedjh}
+Learning to learn | Nicholas J. Butko {Nicholas J. Butko Dblpgexdejf}; Javier R. Movellan {Javier R. Movellan Dblpebxeefi}
+Complex problem solving with reinforcement learning | Frederic Dandurand {Frederic Dandurand Dblpgjxcji}; Thomas R. Shultz {Thomas R. Shultz Dblphdxbdhh}; Francois Rivest {Francois Rivest Dblpgfxcce}
+Constrained reinforcement learning from intrinsic and extrinsic rewards | Eiji Uchibe {Eiji Uchibe Dblpdhxgfbd}; Kenji Doya {Kenji Doya Dblpaaxbaa}
+An ART neural network model of discrimination learning | Arjan Berkeljon; Maartje E.J. Raijmakers {Maartje E.J. Raijmakers Dblpaaxfeei}
+A system for epigenetic concept development through autonomous associative learning | Laura M. Grabowski {Laura M. Grabowski Dblphixgdib}; Matthew D. Luciw {Matthew D. Luciw Dblpdgxeceg}; Juyang Weng {Juyang Weng Dblpwxjuyangweng}
+Striking deficiency in top-down perceptual reorganization of two-tone images in preschool children | Jennifer M. D. Yoon {Jennifer M. D. Yoon Dblpbhgxjdif}; Jonathan Winawer {Jonathan Winawer Dblpbcfxhdid}; Nathan Witthoft {Nathan Witthoft Dblpbhgxjfgg}; Ellen M. Markman {Ellen M. Markman Dblpghxchjc}
+Basis iteration for reward based dimensionality reduction | Nathan Sprague {Nathan Sprague Dblpfbxcidd}
+Multi-robot belief propagation for distributed robot allocation | Jonas Nathan Schwertfeger {Jonas Nathan Schwertfeger Dblpdcxhcjh}; Odest Chadwicke Jenkins {Odest Chadwicke Jenkins Dblpjjxeeej}
+Development of reversal shift learning. An individual differences analysis | Verena D. Schmittmann {Verena D. Schmittmann Dblpbgaxjeif}; Maartje E.J. Raijmakers {Maartje E.J. Raijmakers Dblpaaxfeei}
+Learning to refine behavior using prosodic feedback | Elizabeth S. Kim {Elizabeth S. Kim Dblpbexghch}; Brian Scassellati {Brian Scassellati Dblpdcxibi}
+A mathematical model of receptive field reorganization following stroke | H. Einarsdottir; Fernando Montani {Fernando Montani Dblpjgxfdeb}; Simon R. Schultz {Simon R. Schultz Dblpdcxgdbi}
+Pupil dilation and infant cognition | Sylvain Sirois {Sylvain Sirois Dblpdjfxcgdj}; Iain Jackson {Iain Jackson Dblpbdfxfach}
+Multilayer in-place learning networks: Multitask invariance and adaptive lateral connections | Juyang Weng {Juyang Weng Dblpwxjuyangweng}; Tianyu Luwang {Tianyu Luwang Dblpgexebbg}; Weiya Shi {Weiya Shi Dblpidxccch}; Hong Lu {Hong Lu Dblpehxcdebyb}; Mingmin Chi {Mingmin Chi Dblpadxcahj}; Xiangyang Xue {Xiangyang Xue Dblpiexdhjb}
+Rethinking piaget for a developmental robotics of object permanence | Jun Luo
+Toward an integrated biomimetic model of reaching | Daniele Caligiore {Daniele Caligiore Dblpjcxbhhh}; Domenico Parisi {Domenico Parisi Dblpdbxhgj}; Gianluca Baldassarre {Gianluca Baldassarre Dblpfixdifb}
+AMIA: A knowledge representation model for computational autobiographic agents | Wan Ching Ho {Wan Ching Ho Dblpabxchfh}; Scott Watson {Scott Watson Dblpdexchfj}; Kerstin Dautenhahn {Kerstin Dautenhahn Dblpeexebah}
+Learning to predict the effects of actions: Synergy between rules and landmarks | Jonathan Mugan {Jonathan Mugan Dblpjixheeb}; Benjamin Kuipers {Benjamin Kuipers Dblpkxbenjaminkuipers}
+What is the age of mental rotation? | Chris Lange-Kuttner {Chris Lange-Kuttner Dblpcefxbcaf}; Hannah Green
+Causality detected by transfer entropy leads acquisition of joint attention | Hidenobu Sumioka {Hidenobu Sumioka Dblpggxbhie}; Yuichiro Yoshikawa {Yuichiro Yoshikawa Dblpjfxfbg}; Minoru Asada {Minoru Asada Dblpabxbdja}
+Affordances, development and imitation | Luis Montesano {Luis Montesano Dblpjbxdeaj}; Manuel Lopes {Manuel Lopes Dblpcdxdiab}; Alexandre Bernardino {Alexandre Bernardino Dblpfdxfdag}; Jose Santos-Victor {José Santos-Victor Dblpbbxbcgf}
+Learning robot soccer skills from demonstration | Daniel H. Grollman {Daniel H. Grollman Dblpgdxghfe}; Odest Chadwicke Jenkins {Odest Chadwicke Jenkins Dblpjjxeeej}
+Evolving internal reinforcers for an intrinsically motivated reinforcement-learning robot | Massimiliano Schembri {Massimiliano Schembri Dblpjfxffif}; Marco Mirolli {Marco Mirolli Dblpicxcgji}; Gianluca Baldassarre {Gianluca Baldassarre Dblpfixdifb}
+Towards a model for tool-body assimilation and adaptive tool-use | Cota Nabeshima {Cota Nabeshima Dblpgcxdefa}; Yasuo Kuniyoshi {Yasuo Kuniyoshi Dblpecxeddh}; Max Lungarella {Max Lungarella Dblpdixffbf}
+Language development among co-learning agents | Viktor Gyenes {Viktor Gyenes Dblpgjxccfj}; Andras Lorincz {Andras Lorincz Dblpibxccga}
+Artificial learners of objects and names | Alessio Plebe {Alessio Plebe Dblpjdxedah}; Vivian De la Cruz {Vivian De la Cruz Dblpbbixejij}; Marco Mazzone {Marco Mazzone Dblpgfxiijh}
+RIPTIDE: Segmenting data using multiple resolutions | Tom Armstrong {Tom Armstrong Dblpfaxfae}; Tim Oates {Tim Oates Dblpdexdice}
+Neural and behavioral substrates of emotions as actions to reduce embodied dissonance | Shogo Yonekura {Shogo Yonekura Dblpfdxggfh}; Yasuo Kuniyoshi {Yasuo Kuniyoshi Dblpecxeddh}; Yoichiro Kawaguchi {Yoichiro Kawaguchi Dblpbjxecji}
+Developmental learning for avoiding dynamic obstacles using attention | Hanqing Zhao; Zhengping Ji {Zhengping Ji Dblpcexhcd}; Matthew D. Luciw {Matthew D. Luciw Dblpdgxeceg}; Juyang Weng {Juyang Weng Dblpwxjuyangweng}
+Learning precise 3D reaching in a humanoid robot | Lorenzo Natale {Lorenzo Natale Dblpbhxeggh}; Francesco Nori {Francesco Nori Dblpcbxdcja}; Giulio Sandini {Giulio Sandini Dblpfexghc}; Giorgio Metta {Giorgio Metta Dblpddxfdec}
+Learning in Wubble World | Wesley Kerr {Wesley Kerr Dblpcaxcigi}; Shane Hoversten {Shane Hoversten Dblpbfxehad}; Daniel Hewlett {Daniel Hewlett Dblpaixbace}; Paul Cohen {Paul R. Cohen Dblpfjxiea}; Yu-Han Chang {Yu-Han Chang Dblpdcxddfe}
+Development of fluency control and the speech-language interface: The EXPLAN model of fluency control | Peter Howell {Peter Howell Dblpdfxhbge}
+@session Keynotes |
+@keynote Keynote by Kerstin Dautenhahn | Kerstin Dautenhahn {Kerstin Dautenhahn Dblpeexebah}
+@keynote Keynote by Atsushi Iriki | Atsushi Iriki {Atsushi Iriki Dblpebxicfg}
+@keynote Keynote by Mark H. Johnson | Mark H. Johnson {Mark H. Johnson Dblpffxcjfj}
+@keynote Keynote by Thomas R. Shultz | Thomas R. Shultz {Thomas R. Shultz Dblphdxbdhh}

@@ -1,0 +1,14 @@
+# SMILES 2021, held with ICDL 2021
+# source: https://sites.google.com/view/smiles-workshop/ (read 2026-12-30)
+# GAP: the page of the workshop names no papers.
+@session Talks and panels |
+@invited Invited talk by Morten H. Christiansen | Morten H. Christiansen {Morten H. Christiansen Dblpbjxccej}
+@invited Invited talk by Kaya de Barbaro | Kaya de Barbaro {Kaya de Barbaro Dblpbcexacff}
+@invited Invited talk by Cynthia Matuszek | Cynthia Matuszek {Cynthia Matuszek Dblpcbxdbbd}
+@invited Invited talk by Yair Lakretz | Yair Lakretz {Yair Lakretz Dblpbggxfbjg}
+@invited Invited talk by Harm Brouwer | Harm Brouwer {Harm Brouwer Dblpbifxhhhc}
+@invited Invited talk by Jean-Luc Schwartz | Jean-Luc Schwartz {Jean-Luc Schwartz Dblpejxbaef}
+@invited Invited talk by Daniel Dor | Daniel Dor
+@invited Invited talk by Lauren L. Emberson | Lauren L. Emberson {Lauren L. Emberson Dblpbcbxjadd}
+@session Organizers |
+@talk Organizing committee | Xavier Hinaut {Xavier Hinaut Dblpbbixiccc} [organizer]; Clément Moulin-Frier {Clément Moulin-Frier Dblpbcexacca} [organizer]; Silvia Pagliarini {Silvia Pagliarini Dblpcefxbcej} [organizer]; Michael Spranger {Michael Spranger Dblpdbxfidg} [organizer]; Tadahiro Taniguchi {Tadahiro Taniguchi Dblpcfxeghe} [organizer]; Anne S. Warlaumont {Anne S. Warlaumont Dblpacxjhhi} [organizer]; Junpei Zhong {Junpei Zhong Dblphixjhdg} [organizer]

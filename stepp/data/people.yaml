@@ -1,0 +1,40 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:ahmadreza-ahmadi-dblpbecxiicg, dblp: "142/8826"}
+  - {id: name:alessandra-sciutti-dblphjxfbd, dblp: "79/513"}
+  - {id: name:anna-deichler-dblpcgfxgcja, dblp: "265/6290"}
+  - {id: name:carlo-mazzola-dblpcgaxbdie, dblp: "260/1384"}
+  - {id: name:christopher-peters-dblpigxfhgg, dblp: "86/5766"}
+  - {id: name:giulia-belgiovine-dblpcfaxihcj, dblp: "250/8729"}
+  - {id: name:hayato-idei-dblpcbhxdiaa, dblp: "217/3800"}
+  - {id: name:jaerock-kwon-dblpejxdhje, dblp: "49/3794"}
+  - {id: name:jaewook-yoo-dblpbdbxeice, dblp: "131/4824"}
+  - {id: name:jonas-beskow-dblphjxgbej, dblp: "79/6149"}
+  - {id: name:jun-tani-dblpfjxffji, dblp: "59/5598"}
+  - {id: name:kiran-chhatre-dblpdcexccbf, dblp: "324/2215"}
+  - {id: name:manabu-honda-dblpfexfdga, dblp: "54/5360"}
+  - {id: name:marcel-van-gerven-dblpbcxgfgf, dblp: "12/6565"}
+  - {id: name:martin-v-butz-dblpbxmartinvbutz, dblp: "b/MartinVButz"}
+  - {id: name:maura-casadio-dblpjbxgihh, dblp: "91/6877"}
+  - {id: name:sarah-fabi-dblpcgdxccag, dblp: "263/2206"}
+  - {id: name:sebastian-otte-dblpjfxbabfb, dblp: "95/10151"}
+  - {id: name:shingo-murata-dblpbchxaiag, dblp: "127/0806"}
+  - {id: name:stefan-heinrich-dblpdaxcbda, dblp: "30/2130"}
+  - {id: name:takamitsu-watanabe-dblpghxjaec, dblp: "67/9042"}
+  - {id: name:takashi-hanakawa-dblpgbxefie, dblp: "61/4584"}
+  - {id: name:takuya-isomura-dblpbgbxbhhh, dblp: "161/1777"}
+  - {id: name:tetsuya-ogata-dblpdixbgfi, dblp: "38/1658"}
+  - {id: name:wataru-ohata-dblpcfixaiga, dblp: "258/0860"}
+  - {id: name:yoonsuck-choe-dblpibxeddb, dblp: "81/4331"}
+  - {id: name:yuichi-yamashita-dblpacxgcbj, dblp: "02/6219"}
+  - {id: name:yukie-nagai-dblpacxgegf, dblp: "02/6465"}

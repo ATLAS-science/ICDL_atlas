@@ -1,0 +1,58 @@
+# ICDL 2005
+# source: https://www.crossref.org/ (the publisher's records of the proceedings, read 2026-12-30)
+# 53 works that dblp lacks: data/sources/extra.tsv
+# GAP: no sessions (no programme with their names is open).
+# GAP: no session chairs.
+From Unknown Sensors and Actuators to Visually Guided Movement | Lars Olsson {Lars Olsson Dblphexecec}; Chrystopher L. Nehaniv {Chrystopher L. Nehaniv Dblpfcxfgih}; Daniel Polani {Daniel Polani Dblphgxfjae}
+Timing-Based Model of Body Schema Adaptation and its Role in Perception and Tool Use: A Robot Case Study | Cota Nabeshima {Cota Nabeshima Dblpgcxdefa}; Max Lungarella {Max Lungarella Dblpdixffbf}; Yasuo Kuniyoshi {Yasuo Kuniyoshi Dblpecxeddh}
+Spontaneous facial mimicry in response to dynamic facial expressions | Wataru Sato {Wataru Sato Dblphhxegeh}; Sakiko Yoshikawa {Sakiko Yoshikawa Dblpgexicff}
+An Infomax Controller for Real Time Detection of Social Contingency | Javier R. Movellan {Javier R. Movellan Dblpebxeefi}
+Information Self-Structuring: Key Principle for Learning and Development | Max Lungarella {Max Lungarella Dblpdixffbf}; Olaf Sporns {Olaf Sporns Dblpaexdejb}
+Fear-like response induced by intentional gap between neural and body-environment dynamics | Shogo Yonekura {Shogo Yonekura Dblpfdxggfh}; Max Lungarella {Max Lungarella Dblpdixffbf}; Yasuo Kuniyoshi {Yasuo Kuniyoshi Dblpecxeddh}
+How to Behave in the Social World: Behavioral Analysis and Modeling for Development of Cognitive Processes | Satoru Ishikawa {Satoru Ishikawa Dblpjixfghg}; Takashi Omori {Takashi Omori Dblpcbxeaif}
+Interneurons: their cognitive roles - A perspective from dynamical systems view | Hiroshi Fujii {Hiroshi Fujii Dblpfcxejdg}; Ichiro Tsuda {Ichiro Tsuda Dblpfexcgfc}
+Dynamic Hierarchical Firing within a Single Layered Network: A Model of the PFC | Masataka Watanabe {Masataka Watanabe Dblpfhxccgh}; Kazuyuki Aihara {Kazuyuki Aihara Dblpcfxghhd}
+Cooperative Behavior of Agents That Model the Other and the Self in Noisy Iterated Prisoners' Dilemma Simulation | Takaki Makino {Takaki Makino Dblpibxfjid}; Kazuyuki Aihara {Kazuyuki Aihara Dblpcfxghhd}
+Impaired Visual Working Memory Capacity in Case of Motion Direction and Color-Shape Feature Binding | M. Kawasaki; Masataka Watanabe {Masataka Watanabe Dblpfhxccgh}; Kazuyuki Aihara {Kazuyuki Aihara Dblpcfxghhd}
+An articulatory model with developmental constraints: Some evidence from child speech data | M. Ijiri; Toshio Inui {Toshio Inui Dblpacxf}; Shigeaki Amano {Shigeaki Amano Dblphexdgii}; Tadahisa Kondo {Tadahisa Kondo Dblpjaxehcj}
+Dynamic Evolution of Language Games between two Autonomous Robots | Jean-Christophe Baillie {Jean-Christophe Baillie Dblpigxcifh}; Matthieu Nottale {Matthieu Nottale Dblpbgxchci}
+Lexicon Acquisition based on Behavior Learning | Shinya Takamuku {Shinya Takamuku Dblpiexddie}; Yasutake Takahashi {Yasutake Takahashi Dblpddxgbed}; Minoru Asada {Minoru Asada Dblpabxbdja}
+The RUBI/QRIO Project: Origins, Principles, and First Steps | Javier R. Movellan {Javier R. Movellan Dblpebxeefi}; Fumihide Tanaka {Fumihide Tanaka Dblpjgxeebi}; Bret Fortenberry {Bret Fortenberry Dblpcexdcaa}; Kazuki Aisaka {Kazuki Aisaka Dblpbjxbeaf}
+Reinforcement Learning with Multiple Heterogeneous Modules: A Framework for Developmental Robot Learning | Eiji Uchibe {Eiji Uchibe Dblpdhxgfbd}; Kenji Doya {Kenji Doya Dblpaaxbaa}
+Infants' Preference for Infants and Adults | W. Sanefuji; H. Ohgami; Kazuhide Hashiya {Kazuhide Hashiya Dblpdhdxibff}
+Motor interference between Humans and Humanoid Robots: Effect of Biological and Artificial Motion | Thierry Chaminade {Thierry Chaminade Dblpjfxhdij}; David W. Franklin {David W. Franklin Dblpidxebgh}; Erhan Öztop {Erhan Öztop Dblpfhxbaea}; Gordon Cheng {Gordon Cheng Dblpadxciaa}
+Does Pointing Comprehension Disturb Controlling Action? :Evidence from 2-year-old children | Yusuke Moriguchi {Yusuke Moriguchi Dblpbegxcebf}; Shoji Itakura {Shoji Itakura Dblpcaxedjh}
+Does Gaze Reveal the Human Likeness of an Android? | Takashi Minato {Takashi Minato Dblpigxdjib}; Michihiro Shimada {Michihiro Shimada Dblpaixdaah}; Shoji Itakura {Shoji Itakura Dblpcaxedjh}; Kang Lee {Kang Lee Dblpfgxjff}; Hiroshi Ishiguro {Hiroshi Ishiguro Dblpjcxdgee}
+Color Tone Perception and Naming: Development in Acquisition of Color Modifiers | Dishna R. Wanasinghe {Dishna R. Wanasinghe Dblpbchxaiic}; Charith N. W. Giragama {Charith N. W. Giragama Dblpbchxaiaj}; Nadia Bianchi-Berthouze {Nadia Bianchi-Berthouze Dblpbxnadiabianchiberthouze}
+Cognitive Substrates: What They Are and What They Learn | A.I. Kovacs; H. Ueno
+Self-development of motor abilities resulting from the growth of a neural network reinforced by pleasure and tensions | Juan Liu {Juan Liu Dblpbgxdgcb}; Andrzej Buller {Andrzej Buller Dblpiaxedij}
+Visio-tactile binding through double-touching by a robot with an anthropomorphic tactile sensor | Yuichiro Yoshikawa {Yuichiro Yoshikawa Dblpjfxfbg}; M. Yoshimura; Koh Hosoda {Koh Hosoda Dblpbcxefbg}; Minoru Asada {Minoru Asada Dblpabxbdja}
+Self-Other Motion Equivalence Learning for Head Movement Imitation | Yukie Nagai {Yukie Nagai Dblpacxgegf}
+Evolutionary Robotics: Incremental Learning of Sequential Behavior | Nicolas Bredèche {Nicolas Bredèche Dblpggxgigb}; Louis Hugues {Louis Hugues Dblpedxcjbi}
+Mapping the space of skills: An approach for comparing embodied sensorimotor organizations | Frédéric Kaplan {Frédéric Kaplan Dblpggxddef}; Verena V. Hafner {Verena V. Hafner Dblpddxfdef}
+Real-Time Multi-View Face Tracking for Human-Robot Interaction | Kwang Ho An {Kwang Ho An Dblpjjxdafc}; Dong Hyun Yoo {Dong Hyun Yoo Dblpdexgibg}; Sung Uk Jung {Sung Uk Jung Dblpabxfafa}; Myung Jin Chung {Myung Jin Chung Dblpfixgjid}
+Six-month-old infants' expectations for interactive-humanoid robots | A. Arita; Kazuo Hiraki {Kazuo Hiraki Dblpbfxgjc}; Takayuki Kanda {Takayuki Kanda Dblpdixddgb}; Hiroshi Ishiguro {Hiroshi Ishiguro Dblpjcxdgee}
+Plans for Developing Real-time Dance Interaction between QRIO and Toddlers in a Classroom Environment | Fumihide Tanaka {Fumihide Tanaka Dblpjgxeebi}; Bret Fortenberry {Bret Fortenberry Dblpcexdcaa}; Kazuki Aisaka {Kazuki Aisaka Dblpbjxbeaf}; Javier R. Movellan {Javier R. Movellan Dblpebxeefi}
+Imitation faculty based on a simple visuo-motor mapping towards interaction rule learning with a human partner | Masaki Ogino {Masaki Ogino Dblpdfxecbf}; Hideki Toichi {Hideki Toichi Dblpccxfghi}; Minoru Asada {Minoru Asada Dblpabxbdja}; Yuichiro Yoshikawa {Yuichiro Yoshikawa Dblpjfxfbg}
+Familiar Behaviors Evaluation for a Robotic Interface of Practicality and Familiarity | Daisuke Yamamoto {Daisuke Yamamoto Dblpabxghce}; Miwako Doi {Miwako Doi Dblpdexfae}; Nobuto Matsuhira {Nobuto Matsuhira Dblpdcxbbbd}; Hirotada Ueda {Hirotada Ueda Dblpgaxgdf}; Masatsugu Kidode {Masatsugu Kidode Dblpccxcfhj}
+Longitudinal Observations of Structural Changes in the Mother-Infant Interaction: A New Perspectives Based on Infants' Locomotion Development | A. Funabashi
+Online Injection of Teacher's Abstract Concepts into a Real-Time Developmental Robot with Autonomous Navigation as Example | Shuqing Zeng {Shuqing Zeng Dblpbgxdfhj}; Nan Zhang; Juyang Weng {Juyang Weng Dblpwxjuyangweng}
+Towards Robot Soccer Team Behaviours Through Approximate Simulation | S.R. Young; Stephan K. Chalup {Stephan K. Chalup Dblpahxejha}
+How can prosody help to learn actions? | Britta Wrede {Britta Wrede Dblpcfxgaie}; Jannik Fritsch {Jannik Fritsch Dblpdbxgfbb}; Katharina J. Rohlfing {Katharina J. Rohlfing Dblphjxgaej}
+It's a Child's Game: Investigating Cognitive Development with Playing Robots | Birger Johansson {Birger Johansson Dblpgdxfcgf}; Christian Balkenius {Christian Balkenius Dblphcxdeeh}
+Young Infants' Sensitivity to Social Contingency from Mother and Stranger: Developmental Changes | M. Okanda; Shoji Itakura {Shoji Itakura Dblpcaxedjh}
+Distinguishing Intentional Actions from Accidental Actions | K. Harui; Natsuki Oka {Natsuki Oka Dblpcfxcfed}; Yasunori Yamada {Yasunori Yamada Dblpeaxbaddb}
+Emotional elicitation by dynamic facial expressions | Wataru Sato {Wataru Sato Dblphhxegeh}; Sakiko Yoshikawa {Sakiko Yoshikawa Dblpgexicff}
+Competition between Spatial and Temporal Factors in Simple Apparent Motion is Modulated by Laterality | Kazuhiro Sakamoto {Kazuhiro Sakamoto Dblpgexgjha}; T. Onizawa; Masafumi Yano {Masafumi Yano Dblpbaxdeec}
+Studies on the mode of tangential migration of developing GABAergic neurons, with special reference to their birthdate | S. Tada; F. Murakami
+The Developmental Change of Infants' Gaze Shift | K. Misa
+Memory for Faces in Infants: A Comparison to the Memory for Objects | Richard I. Morimoto {Richard I. Morimoto Dblphixjdjc}; Kazuhide Hashiya {Kazuhide Hashiya Dblpdhdxibff}
+Inhibition in Cognitive Development: Contextual Impairments in Autism | Petra Björne {Petra Bjorne Dblpadxjbgf}; Birger Johansson {Birger Johansson Dblpgdxfcgf}; Christian Balkenius {Christian Balkenius Dblphcxdeeh}
+Reinforcement Learning of Informative Attention Patterns for Object Recognition | Lucas Paletta {Lucas Paletta Dblpfhxdhbi}; Gerald Fritz {Gerald Fritz Dblpibxgbbi}; Christin Seifert {Christin Seifert Dblpehxfaei}
+Motion-triggered human-robot synchronization for autonomous acquisition of joint attention | Hidenobu Sumioka {Hidenobu Sumioka Dblpggxbhie}; Koh Hosoda {Koh Hosoda Dblpbcxefbg}; Yuichiro Yoshikawa {Yuichiro Yoshikawa Dblpjfxfbg}; Minoru Asada {Minoru Asada Dblpabxbdja}
+A Computational Model which Learns to Selectively Attend in Category Learning | Lingyun Zhang {Lingyun Zhang Dblpbjxedfd}; Garrison W. Cottrell {Garrison W. Cottrell Dblpcxgwcottrell}
+Prototype-specific learning for children's vocabulary | Shohei Hidaka {Shohei Hidaka Dblpdaxgjdh}; Jun Saiki {Jun Saiki Dblpidxbcdc}
+Learning the Correspondence between Continuous Speeches and Motions | Natsuki Oka {Natsuki Oka Dblpcfxcfed}; A. Nakafushiki; Y. Itoh
+Statistical Characteristics of Velocity of Movements of Limbs in Young Infants during the Conjugate Reinforcement Mobile Task | R. Saji; Hama Watanabe {Hama Watanabe Dblpjexbbdic}; Gentaro Taga {Gentaro Taga Dblpdhxhifb}
+Transient Synchrony and Dynamical Representation of Behavioral Goals of the Prefrontal Cortex | Kazuhiro Sakamoto {Kazuhiro Sakamoto Dblpgexgjha}; Hajime Mushiake {Hajime Mushiake Dblpeixbajjc}; Naohiro Saito {Naohiro Saito Dblpafxbajjc}; Jun Tanji {Jun Tanji Dblpbixcdhj}
+Kernel Isomap on Noisy Manifold | Heeyoul Choi {Heeyoul Choi Dblphixcfbe}; Seungjin Choi {Seungjin Choi Dblpfgxeigeyb}

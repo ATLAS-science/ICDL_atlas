@@ -1,0 +1,59 @@
+# ICDL 2002
+# source: https://www.crossref.org/ (the publisher's records of the proceedings, read 2026-12-30)
+# 42 works that dblp lacks: data/sources/extra.tsv
+# GAP: no session chairs.
+@session Invited Talks |
+@invited Cortical Plasticity Contributing to Variations in Human Performance Ability | Michael M. Merzenich {Michael M. Merzenich Dblpdfaxjabd}
+@invited Prediction-Error Driven Learning: The Engine of Change in Cognitive Development | James L. McClelland {James L. McClelland Dblpejxfidb}
+@invited How Do Features of Sensory Representations Develop? | Jon H. Kaas {Jon H. Kaas Dblpdgxieec}
+@invited "One Thing Follows Another": Initial State, Task, and Developmental Change in Human Infants | Esther Thelen
+@invited Learning in Content-Based Image Retrieval | Thomas S. Huang {Thomas S. Huang Dblphxthomasshuang}; Xiang Sean Zhou {Xiang Sean Zhou Dblpzxxiangseanzhou}; Munehiro Nakazato {Munehiro Nakazato Dblpfcxdeif}; Ying Wu {Ying Wu Dblpgexfieayb}; Ira Cohen {Ira Cohen Dblpjbxfaab}
+@invited Humanoid Robot Models of Child Development | Rodney Brooks {Rodney Brooks Dblpbxrodneyabrooks}
+@invited Rewiring Cortex: Rules of Cortical Network Development | Mriganka Sur {Mriganka Sur Dblpgbxcdbf}
+@invited Learning Your Life: Wearables and Familiars | Brian Clarkson {Brian Clarkson Dblpegxefbe}; Sumit Basu {Sumit Basu Dblpgaxdjhh}; Nathan Eagle {Nathan Eagle Dblphexceff}; Tanzeem Choudhury {Tanzeem Choudhury Dblpigxef}; Alex Pentland {Alex Pentland Dblppxalexpentland}
+@invited Development as a Source of Complexity | Jeffrey L. Elman {Jeffrey L. Elman Dblpgjxgcde}
+@session Cortex, Attention and Local Processing |
+A Developing Sensory Mapping for Robots | Nan Zhang; John Weng {Juyang Weng Dblpwxjuyangweng}; Zhenyou Zhang
+Combining Embodied Models and Empirical Research for Understanding the Development of Shared Attention | Ian Fasel {Ian R. Fasel Dblpbjxcegd}; Jochen Triesch {Jochen Triesch Dblpcexcjbi}; Javier Movellan {Javier R. Movellan Dblpebxeefi}; Gedeon O. Deak {Gedeon O. Deák Dblpbexeiff}
+Learning to Recognize Human Action Sequences | Chen Yu {Chen Yu Dblpjixeidjyb}; Dana H. Ballard {Dana H. Ballard Dblpgixgecj}
+The Development of Gaze Following as a Bayesian Systems Identification Problem | Javier R. Movellan {Javier R. Movellan Dblpebxeefi}; John S. Watson
+@session Classical Conditioning, Expectance and Chaining |
+Combining Configural and TD Learning on a Robot | David S. Touretzky {David S. Touretzky Dblpefxeceg}; Nathaniel D. Daw {Nathaniel D. Daw Dblpdixjcj}; Ethan J. Tira-Thompson {Ethan J. Tira-Thompson Dblpgexedja}
+Action Chaining by a Developmental Robot with a Value System | Yilu Zhang {Yilu Zhang Dblpidxchch}; Juyang Weng {Juyang Weng Dblpwxjuyangweng}
+A Model of an Expectancy-Driven and Analogy-Making Actor | Andrea Kulakov {Andrea Kulakov Dblpdaxjjd}; Georgi Stojanov {Georgi Stojanov Dblpchxggeg}; Danco Davcev {Danco Davcev Dblpfdxida}
+@session Poster Session |
+Dav: A Humanoid Robot Platform for Autonomous Mental Development | Junwei Han {Junwei Han Dblpaaxdaad}; Shuqing Zeng {Shuqing Zeng Dblpbgxdfhj}; K. Y. Tham; M. Badgero; Juyang Weng {Juyang Weng Dblpwxjuyangweng}
+Extending the BDI Model to Accelerate the Mental Development of Autistic Patients | Boris Galitsky {Boris Galitsky Dblpbdhxdgbb}
+Cortical Software Re-Use: A Computational Principle for Cognitive Development in Robots | Ronan G. Reilly {Ronan G. Reilly Dblprxronangreilly}; Ioana D. Marian
+Learning Effects of Robot Actions Using Temporal Associations | Paul R. Cohen {Paul R. Cohen Dblpfjxiea}; Charles Sutton {Charles Sutton Dblpfjxfihj}; Brendan Burns {Brendan Burns Dblpdgxfgj}
+An Incremental Representation of Conceptual Symbols Using RCE Neural Network | M. L. Yuan; M. Xie
+A Developmental Principle for Robotic Hand-Eye Coordination Skill | M. Xie
+An Evolutional Network Architecture for Developmental Knowledge Bases | Ashraf Saad {Ashraf Saad Dblpgdxfcfe}; A. R. M. Zaghloul {A. R. M. Zaghloul Dblpfjxcab}
+Towards a Theory Grounded Theory of Language | Christopher G. Prince {Christopher G. Prince Dblphcxjbgc}; Eric J. Mislivec; Oleksandr V. Kosolapov; Troy R. Lykken
+@session Theory, Architecture and Performance Metric |
+A Theory for Mentally Developing Robots | Juyang Weng {Juyang Weng Dblpwxjuyangweng}
+Many-Layered Learning | Paul E. Utgoff {Paul E. Utgoff Dblpuxpauleutgoff}; David J. Stracuzzi {David J. Stracuzzi Dblpbixfedj}
+Beyond the Turing Test: Performance Metrics for Evaluating a Computer Simulation of the Human Mind | Nancy Alvarado {Nancy Alvarado Dblpgexfbif}; Sam S. Adams {Sam S. Adams Dblpccxbcah}; Steve Burbeck {Steve Burbeck Dblpejxfbcb}; Craig Latta
+@session Representation, Discrimination and Associative Memory |
+Developmental Learning of Memory-Based Perceptual Models | Yuri A. Ivanov {Yuri A. Ivanov Dblpfhxbeea}; Bruce Blumberg {Bruce Blumberg Dblpcexbgdb}
+Learning to Detect Multi-View Faces in Real-Time | Stan Z. Li {Stan Li Dblplxstanzli}; Long Zhu {Long Zhu Dblpzxlongzhu}; ZhenQiu Zhang {ZhenQiu Zhang Dblpbfxdgdc}; HongJiang Zhang {HongJiang Zhang Dblpzxhongjiangzhang}
+Local Non-Negative Matrix Factorization as a Visual Representation | Tao Feng; Stan Li {Stan Li Dblplxstanzli}; Heung-Yeung Shum {Heung-Yeung Shum Dblpsxharryshum}; HongJiang Zhang {HongJiang Zhang Dblpzxhongjiangzhang}
+@session Demonstration, Imitation and Interaction |
+Statistical Imitative Learning from Perceptual Data | Tony Jebara {Tony Jebara Dblpedxehde}; Alex Pentland {Alex Pentland Dblppxalexpentland}
+Learning Prospective Pick and Place Behavior | David S. Wheeler {David S. Wheeler Dblpdjxfccg}; Andrew H. Fagg {Andrew H. Fagg Dblpfhxecjf}; Roderic A. Grupen {Roderic A. Grupen Dblpgxrodericagrupen}
+Learning Movement Sequences from Demonstration | R. Amit {R. Amit Dblpgjxegga}; Maja J. Mataric {Maja J. Mataric Dblpdhxfcbg}
+@session Self-Organization, Timing and Scale |
+Interactions Between Development and Learning During the Acquisition of Binocular Disparity Sensitivities | Melissa Dominguez {Melissa Dominguez Dblpfaxeaic}; Robert A. Jacobs {Robert A. Jacobs Dblpdcxgdi}
+Dynamic Growth Modeling of Human Cognitive Microdevelopment | Zhen Yan; Kurt Fischer
+Marginal Self-Organization: A Model of the Role of Executive Processes in Learning | Roberto Viviani {Roberto Viviani Dblpfhxedeb}
+@session Confidence, Exploration and Maturation |
+On the Development of Visual Object Memory: The Stay/Go Decision Problem | Clayton T. Morrison {Clayton T. Morrison Dblpiexdgjj}; Paul R. Cohen {Paul R. Cohen Dblpfjxiea}; Paola Sebastiani {Paola Sebastiani Dblpsxpaolasebastiani}
+A Computer-Based Tutoring System for Visual-Spatial Skills: Dynamically Adapting to the User's Developmental Range | Michael W. Connell; David A. Stevens
+A Novel Optimal Discriminant Principle in High Dimensional Spaces | Yuifei Guo; Lide Wu {Lide Wu Dblphcxcajh}
+@session Rewards, Shaping and Value System |
+Dopamine, Reward Conditioning, and Robot Behavior | Olaf Sporns {Olaf Sporns Dblpaexdejb}; William H. Alexander {William H. Alexander Dblpgjxdhcb}
+Dopamine and Inference About Timing | Nathaniel Daw {Nathaniel D. Daw Dblpdixjcj}; Aaron C. Courville {Aaron C. Courville Dblpfgxbgii}; David S. Touretzky {David S. Touretzky Dblpefxeceg}
+A Developmental Approach Accelerates Learning of Joint Attention | Yukie Nagai {Yukie Nagai Dblpacxgegf}; Minoru Asada {Minoru Asada Dblpabxbdja}; Koh Hosoda {Koh Hosoda Dblpbcxefbg}
+@session Tutorials |
+@talk Cortical Development and Learning during Vision, Recognition, and Action | Stephen Grossberg {Stephen Grossberg Dblpcjxedf}
+@talk Mental Development for Robots | Juyang Weng {Juyang Weng Dblpwxjuyangweng}

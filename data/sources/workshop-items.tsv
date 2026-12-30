@@ -1,0 +1,305 @@
+# What was given at the workshops, one a line: papers, talks and organizers. Papers with a key come from dblp (the book of ICDL-EpiRob 2014),
+# the others from the page in the last column, or, where it is empty, from the workshop pages of the conference site. Authors: "Name#dblp id", the id is empty when it is not known.
+# conference	year	workshop	kind	title	authors	key	link
+icdl	2014	behcoord	paper	Behavior coordination between animals, humans and robots	Luisa Damiano#39/10495;Hagen Lehmann#17/10571	conf/icdl-epirob/DamianoL14	https://doi.org/10.1109/DEVLRN.2014.6982947
+icdl	2014	behcoord	organizer	Organizing committee	Luisa Damiano#39/10495;Hagen Lehmann#17/10571		https://dblp.org/db/conf/icdl-epirob/icdl-epirob2014.html
+icdl	2014	actword	paper	Dynamic interactions between visual experiences, actions and word learning	Beata J. Grzyb#36/5928;Allegra Cattani#171/5740;Angelo Cangelosi#79/4440;Caroline Floccia#176/4509;Hanako Yoshida#92/8703;Joseph M. Burling#175/9625;Anna M. Borghi#36/518;Swapnaa Jayaraman#92/3164;Linda B. Smith#82/6312;Alfredo F. Pereira#47/5393;Isabel C. Lisboa#181/0343;Emanuel Sousa#173/4315;Jorge A. Santos#07/6976;Wolfram Erlhagen#08/4004;Estela Bicho#58/1163	conf/icdl-epirob/GrzybCCFYBBJSPL14	https://doi.org/10.1109/DEVLRN.2014.6982944
+icdl	2014	actword	organizer	Organizing committee	Beata J. Grzyb#36/5928;Hanako Yoshida#92/8703;Anna M. Borghi#36/518;Swapnaa Jayaraman#92/3164;Alfredo F. Pereira#47/5393		https://dblp.org/db/conf/icdl-epirob/icdl-epirob2014.html
+icdl	2014	cogpath	paper	Pathways of cognitive development	Nikolas Hemion#181/0377;Jean-Christophe Baillie#86/2857;David Filliat#13/5289	conf/icdl-epirob/HemionBF14	https://doi.org/10.1109/DEVLRN.2014.6982945
+icdl	2014	cogpath	organizer	Organizing committee	Nikolas J. Hemion#181/0377;Jean-Christophe Baillie#86/2857;David Filliat#13/5289		https://dblp.org/db/conf/icdl-epirob/icdl-epirob2014.html
+icdl	2014	bodyrep	organizer	Organizing committee	Matej Hoffmann#32/8229;Alessandro Roncone#151/9736;Beata J. Grzyb#36/5928;Lorenzo Jamone#64/7990		https://doi.org/10.1109/DEVLRN.2014.6982946
+icdl	2015	soclearn	organizer	Organizing committee	Michael H. Goldstein#249/8691;Chen Yu#98/4839-1		http://www.icdl-epirob.org/
+icdl	2016	vdsc	invited	Keynote by Giulio Sandini	Giulio Sandini#54/672		http://www.icdl-epirob.org/
+icdl	2016	vdsc	invited	Keynote by Mohamed Chetouani	Mohamed Chetouani#70/2508		http://www.icdl-epirob.org/
+icdl	2016	vdsc	invited	Keynote by Jacqueline Nadel	Jacqueline Nadel#33/6646		http://www.icdl-epirob.org/
+icdl	2016	vdsc	organizer	Organizing committee	Alessandra Sciutti#79/513;Nicoletta Noceti#13/3585		http://www.icdl-epirob.org/
+icdl	2016	bodyknow	invited	The Development of Sensorimotor Body Maps in Infancy	Jeffrey J. Lockman#217/3776		https://bodyschemaworkshop.blogspot.com/
+icdl	2016	bodyknow	invited	The Origins of Body Representations in Perception and Action in Human Infancy	Andrew J. Bremner#		https://bodyschemaworkshop.blogspot.com/
+icdl	2016	bodyknow	invited	The Development of Body Knowledge in Infants during the First Months of Life	J. Kevin O'Regan#76/3456		https://bodyschemaworkshop.blogspot.com/
+icdl	2016	bodyknow	invited	Modeling the Mechanisms of Body Representations Using Machines: Exploring the "Self-Touch" Scenario in a Humanoid Robot with Artificial Skin	Matej Hoffmann#32/8229		https://bodyschemaworkshop.blogspot.com/
+icdl	2016	bodyknow	invited	A Computational Model of Infant Sensorimotor Development Based on Contingency Detection and Hierarchical Abstract Goals	Gianluca Baldassarre#58/3851		https://bodyschemaworkshop.blogspot.com/
+icdl	2016	bodyknow	invited	Child-Like Physical Body Implementation	Minoru Asada#01/1390		https://bodyschemaworkshop.blogspot.com/
+icdl	2016	bodyknow	paper	Emergence of Stages for the Development of Body Schemas	Patricia Shaw#69/11031;Mark H. Lee#26/3061		https://bodyschemaworkshop.blogspot.com/
+icdl	2016	bodyknow	paper	Learning and Imitating Robot Ego-Noise	Antonio Pico Villalpando#194/9513;Guido Schillaci#58/7940;Verena V. Hafner#33/5345;Bruno Lara#59/918		https://bodyschemaworkshop.blogspot.com/
+icdl	2016	bodyknow	paper	High Five! Towards the Development of Reaching with CNNs on a Soft Robot Arm	Brice Denoun#;Massimiliano Patacchiola#177/8630;Martin F. Stoelen#46/8720;Angelo Cangelosi#79/4440		https://bodyschemaworkshop.blogspot.com/
+icdl	2016	bodyknow	paper	Development of a Self-Model and Its Implications for a Dynamic Body Schema	Verena V. Hafner#33/5345;Miriam Kyselo#		https://bodyschemaworkshop.blogspot.com/
+icdl	2016	bodyknow	paper	Online Adaptation of a Robot Body Schema Based on Internal Simulation and Multisensory Feedback	Pedro Vicente#39/6903;Lorenzo Jamone#64/7990;Alexandre Bernardino#53/5306		https://bodyschemaworkshop.blogspot.com/
+icdl	2016	bodyknow	organizer	Organizing committee	Eszter Somogyi#217/3763;Matej Hoffmann#32/8229;Lorenzo Jamone#64/7990		https://bodyschemaworkshop.blogspot.com/
+icdl	2016	wll	invited	Contexts for Word Learning at Scale	Linda B. Smith#82/6312		http://www.icdl-epirob.org/
+icdl	2016	wll	invited	Language Learning across Tasks	Katharina J. Rohlfing#79/6049		http://www.icdl-epirob.org/
+icdl	2016	wll	invited	Sensory-Motor Behaviors during Child-Parent Toy Play Predict Word Learning	Chen Yu#98/4839-1		http://www.icdl-epirob.org/
+icdl	2016	wll	invited	Language Socialization in Three Radically Different Cultures	Paul Vogt#41/810		http://www.icdl-epirob.org/
+icdl	2016	wll	invited	Language Acquisition by Robots: How Realistic Should It Be?	Thierry Poibeau#09/4704;Isabelle Tellier#81/6429		http://www.icdl-epirob.org/
+icdl	2016	wll	invited	Reverse Engineering Infant Language Acquisition	Emmanuel Dupoux#41/8160		http://www.icdl-epirob.org/
+icdl	2016	wll	organizer	Organizing committee	Chen Yu#98/4839-1;Katharina J. Rohlfing#79/6049;Malte Schilling#93/3178;Michael Spranger#31/5836;Paul Vogt#41/810		http://www.icdl-epirob.org/
+icdl	2017	wll	invited	Curiosity-Driven Exploration in Language Development	Pierre-Yves Oudeyer#33/5513		https://icdlepirob2017.wordpress.com/
+icdl	2017	wll	invited	Non-Verbal Behavior and Adaptivity in Language Tutoring Using Embodied Agents	Kirsten Bergmann#05/139		https://icdlepirob2017.wordpress.com/
+icdl	2017	wll	invited	Tuning into Language: Infants' Emerging Participation in Everyday Routines	Iris Nomikou#12/9881		https://icdlepirob2017.wordpress.com/
+icdl	2017	wll	invited	Cross-Linguistic Approach to the Universals and Particulars of Language Acquisition	Junko Kanero#212/5162		https://icdlepirob2017.wordpress.com/
+icdl	2017	wll	invited	Simulating Word Learning and High-Frequency Brain Responses to Speech Items	Max Garagnani#70/5757		https://icdlepirob2017.wordpress.com/
+icdl	2017	wll	invited	Active Learning and Embodiment in Robot Language	Angelo Cangelosi#79/4440		https://icdlepirob2017.wordpress.com/
+icdl	2017	wll	invited	Symbol Emergence in Robotics for Future Human-Robot Communication and Collaboration	Takayuki Nagai#09/1646		https://icdlepirob2017.wordpress.com/
+icdl	2017	wll	organizer	Organizing committee	Chen Yu#98/4839-1;Katharina J. Rohlfing#79/6049;Malte Schilling#93/3178;Michael Spranger#31/5836;Paul Vogt#41/810;Tadahiro Taniguchi#25/4674		https://icdlepirob2017.wordpress.com/
+icdl	2019	wll	invited	Pragmatic Frames: Collaborative and Multimodal Endeavor of Language Learning	Katharina J. Rohlfing#79/6049		https://icdl-epirob2019.org/program/
+icdl	2019	wll	invited	Language as a Part of Action	Joanna Rączaszek-Leonardi#97/10260		https://icdl-epirob2019.org/program/
+icdl	2019	wll	invited	Language Grounding in Robot Behavior by Deep Learning	Tetsuya Ogata#38/1658		https://icdl-epirob2019.org/program/
+icdl	2019	wll	invited	How to Ground Sensorimotor Sequence of Symbols? From Robot Learning Languages to Songbirds	Xavier Hinaut#118/8222		https://icdl-epirob2019.org/program/
+icdl	2019	wll	invited	Individual Differences in the Multimodal Effects of Parent Speech in Parent-Infant Interactions	Sara E. Schroer#249/8681		https://icdl-epirob2019.org/program/
+icdl	2019	wll	organizer	Organizing committee	Chen Yu#98/4839-1;David J. Crandall#c/DavidCrandall;Kaya de Barbaro#124/0255;Malte Schilling#93/3178;Matthias Scheutz#00/2197;Michael Spranger#31/5836;Tadahiro Taniguchi#25/4674;Xavier Hinaut#118/8222		https://icdl-epirob2019.org/program/
+icdl	2017	devself	invited	Introduction to the Development of the Self	Pablo Lanillos#37/10443		https://icdlepirob2017.wordpress.com/
+icdl	2017	devself	invited	Self in Development	Philippe Rochat#403/8959		https://icdlepirob2017.wordpress.com/
+icdl	2017	devself	invited	The Enactive Approach to Self	Miriam Kyselo#		https://icdlepirob2017.wordpress.com/
+icdl	2017	devself	invited	Neurobehavioral Evidence of Interoceptive Sensitivity in Early Infancy Using a Novel Infant Heartbeat Task	Lara Maister#;Teresa Tang#;Manos Tsakiris#125/4533		https://icdlepirob2017.wordpress.com/
+icdl	2017	devself	invited	The Bodily Self: Insights from Clinical Studies	Louise P. Kirsch#;Aikaterini Fotopoulou#237/4499		https://icdlepirob2017.wordpress.com/
+icdl	2017	devself	invited	The Touched Self, Proximal Intersubjectivity and the Self: A Developmental Perspective	Anna Ciaunica#387/8590;Aikaterini Fotopoulou#237/4499		https://icdlepirob2017.wordpress.com/
+icdl	2017	devself	invited	Self-Exploration for Body Representation	Verena V. Hafner#33/5345		https://icdlepirob2017.wordpress.com/
+icdl	2017	devself	invited	Self-Modelling	Justin W. Hart#29/5724		https://icdlepirob2017.wordpress.com/
+icdl	2017	devself	invited	How a Body Schema Can Support Self-Perception and Goal-Oriented Actions in Robots	Lorenzo Jamone#64/7990		https://icdlepirob2017.wordpress.com/
+icdl	2017	devself	invited	Incremental Active Perception	Serena Ivaldi#50/7990		https://icdlepirob2017.wordpress.com/
+icdl	2017	devself	invited	The Role of Self-Touch Experience in the Formation of the Self	Matej Hoffmann#32/8229		https://icdlepirob2017.wordpress.com/
+icdl	2017	devself	invited	The Alignment Paradigm for Modeling the Self	Alexandre Pitti#32/5355		https://icdlepirob2017.wordpress.com/
+icdl	2017	devself	invited	The Social Self through Self-Other within Predictive Learning	Yukie Nagai#02/6465		https://icdlepirob2017.wordpress.com/
+icdl	2017	devself	paper	Learning Body-Affordances to Simplify Action Spaces	Nicholas Guttenberg#157/8142;Martin Biehl#137/6975-1;Ryota Kanai#60/8699		https://icdlepirob2017.wordpress.com/
+icdl	2017	devself	paper	Touch Prediction and Development of the Self	Felix Stiehler#		https://icdlepirob2017.wordpress.com/
+icdl	2017	devself	paper	From Oneself to Oneself as "Another": Challenges in Exoskeletons' Use for Patients with Spinal Cord Injury	Denisa Butnaru#380/5290		https://icdlepirob2017.wordpress.com/
+icdl	2017	devself	paper	Context-Based Generation of Continuous Actions to Reproduce Effects on Objects	Carlos Maestre#181/0073;Ghanim Mukhtar#200/0477;Christophe Gonzales#42/5839;Stéphane Doncieux#28/1564		https://icdlepirob2017.wordpress.com/
+icdl	2017	devself	paper	Key Features for an Enactive Minimal Self	Justin D. Brody#37/11327		https://icdlepirob2017.wordpress.com/
+icdl	2017	devself	paper	DeepEfference for Self-Aware Robotics	Jared Shamwell#124/0235		https://icdlepirob2017.wordpress.com/
+icdl	2017	devself	organizer	Organizing committee	Pablo Lanillos#37/10443;Miriam Kyselo#;Lorenzo Jamone#64/7990		https://icdlepirob2017.wordpress.com/
+icdl	2017	cmcml	invited	Keynote by Yulia Sandamirskaya	Yulia Sandamirskaya#75/3481		https://icdlepirob2017.wordpress.com/
+icdl	2017	cmcml	invited	Keynote by Yukie Nagai	Yukie Nagai#02/6465		https://icdlepirob2017.wordpress.com/
+icdl	2017	cmcml	invited	Keynote by Charles Spence	Charles Spence#86/4975		https://icdlepirob2017.wordpress.com/
+icdl	2017	cmcml	invited	Keynote by Stefan Wermter	Stefan Wermter#03/3914		https://icdlepirob2017.wordpress.com/
+icdl	2017	cmcml	organizer	Organizing committee	Pablo V. A. Barros#129/2286;German I. Parisi#139/5833;Doreen Jirak#125/0901;Bruno Fernandes#139/8714		https://icdlepirob2017.wordpress.com/
+icdl	2017	smrd	invited	Humans and Robots Together: Designing Social Robots to Act in Groups of Humans and Robots	Ana Paiva#92/5819		https://smrd2017.weebly.com/program.html
+icdl	2017	smrd	invited	When Eyes Say More than Words: Gaze Signals from the Early Evolution of Human Sociality to Human-Robot Interaction	Hagen Lehmann#17/10571		https://smrd2017.weebly.com/program.html
+icdl	2017	smrd	invited	Body Representation in Robotics and Animation	Isabelle Cossin#208/4426		https://smrd2017.weebly.com/program.html
+icdl	2017	smrd	invited	Interaction as Communication Method between AI/Robot Systems and Human Beings	Minoru Asada#01/1390		https://smrd2017.weebly.com/program.html
+icdl	2017	smrd	organizer	Organizing committee	Luisa Damiano#39/10495;Ioana Ocnarescu#116/2275		https://smrd2017.weebly.com/program.html
+icdl	2018	undd	invited	Invited talk by Shinichiro Kumagaya	Shinichiro Kumagaya#158/2281		http://cognitive-mirroring.org/en/events/icdlepirob2018_workshop/
+icdl	2018	undd	invited	Invited talk by Thusha Rajendran	Thusha Rajendran#		http://cognitive-mirroring.org/en/events/icdlepirob2018_workshop/
+icdl	2018	undd	invited	Invited talk by Tony Belpaeme	Tony Belpaeme#82/6882		http://cognitive-mirroring.org/en/events/icdlepirob2018_workshop/
+icdl	2018	undd	invited	Invited talk by Yasuyo Minagawa	Yasuyo Minagawa#73/8272		http://cognitive-mirroring.org/en/events/icdlepirob2018_workshop/
+icdl	2018	undd	invited	Invited talk by Alexandre Pitti	Alexandre Pitti#32/5355		http://cognitive-mirroring.org/en/events/icdlepirob2018_workshop/
+icdl	2018	undd	invited	Invited talk by Sofiane Boucenna	Sofiane Boucenna#52/7990		http://cognitive-mirroring.org/en/events/icdlepirob2018_workshop/
+icdl	2018	undd	organizer	Organizing committee	Anja Philippsen#243/6138;Yukie Nagai#02/6465		http://cognitive-mirroring.org/en/events/icdlepirob2018_workshop/
+icdl	2018	aval	organizer	Organizing committee	Chen Yu#98/4839-1;David J. Crandall#c/DavidCrandall		http://icdl-epirob2018.ogata-lab.jp/program/
+icdl	2018	cusl	invited	Active Efficient Coding	Jochen Triesch#24/2918		http://icdl-epirob2018.ogata-lab.jp/program/
+icdl	2018	cusl	invited	Generative World Models	David Ha#186/8079		http://icdl-epirob2018.ogata-lab.jp/program/
+icdl	2018	cusl	invited	Computational Motivation for Learning, Optimisation and Decision Making	Kathryn Kasmarik#84/793		http://icdl-epirob2018.ogata-lab.jp/program/
+icdl	2018	cusl	paper	Where Do I Move My Sensors? Emergence of an Internal Representation from the Sensorimotor Flow	Valentin Marcel#201/5357;Sylvain Argentieri#09/5638;Bruno Gas#31/3509		http://icdl-epirob2018.ogata-lab.jp/program/
+icdl	2018	cusl	paper	Active Inference in Continual Learning	Pablo Lanillos#37/10443;Gordon Cheng#03/2800		http://icdl-epirob2018.ogata-lab.jp/program/
+icdl	2018	cusl	paper	Towards Biological Plausibility of Sensorimotor Learning Models: A Short Review	Silvia Pagliarini#245/1249;Arthur Leblois#155/3870;Xavier Hinaut#118/8222		http://icdl-epirob2018.ogata-lab.jp/program/
+icdl	2018	cusl	paper	A Computational Model for Action Prediction Development	Serkan Bugur#202/7065;Yukie Nagai#02/6465;Erhan Öztop#57/1040;Emre Ugur#25/6596		http://icdl-epirob2018.ogata-lab.jp/program/
+icdl	2018	cusl	paper	Flatland: A Lightweight First-Person 2-D Environment for Reinforcement Learning	Hugo Caselles-Dupré#218/5478;Louis Annabi#227/2918;Oksana Hagen#227/2498;Michael Garcia Ortiz#09/8485;David Filliat#13/5289		http://icdl-epirob2018.ogata-lab.jp/program/
+icdl	2018	cusl	paper	Learning Sequences of Policies by Using an Intrinsically Motivated Learner and a Task Hierarchy	Nicolas Duminy#194/9524;Alexandre Manoury#238/2268;Sao Mai Nguyen#42/10546;Cédric Buche#54/2925;Dominique Duhaut#69/5021		http://icdl-epirob2018.ogata-lab.jp/program/
+icdl	2018	cusl	paper	Emergent Emotion as a Regulatory Mechanism for a Cognitive Task Implemented on the iCub Robot	Murat Kirtay#05/8741;Lorenzo Vannucci#158/9227;Egidio Falotico#45/10334;Cecilia Laschi#42/3036;Erhan Öztop#57/1040		http://icdl-epirob2018.ogata-lab.jp/program/
+icdl	2018	cusl	paper	Towards Life Long Learning: Multimodal Learning of MNIST Handwritten Digits	Eli Sheppard#231/6486;Hagen Lehmann#17/10571;Gnanathusharan Rajendran#79/9735;Peter E. McKenna#293/8061;Oliver Lemon#36/6352;Katrin S. Lohan#75/11050		http://icdl-epirob2018.ogata-lab.jp/program/
+icdl	2018	cusl	organizer	Organizing committee	Nicolás Navarro-Guerrero#36/3268;Sao Mai Nguyen#42/10546;Erhan Öztop#57/1040;Junpei Zhong#78/9736		http://icdl-epirob2018.ogata-lab.jp/program/
+icdl	2019	persec	invited	Learning to IMAGINE and Condition the Action Consequences in Robotic Manipulation	Emre Ugur#25/6596		https://icdl-epirob2019.org/program/
+icdl	2019	persec	invited	Autonomous Meaning Creation	Michael Spranger#31/5836		https://icdl-epirob2019.org/program/
+icdl	2019	persec	invited	Language Learning for Safety during Human-Robot Interaction	Chandrakant Bothe#205/9422		https://icdl-epirob2019.org/program/
+icdl	2019	persec	invited	Investigating Human Perceptions of Trust in Robots for Safe HRI in Home Environments	Alessandra Rossi#151/6143-1		https://icdl-epirob2019.org/program/
+icdl	2019	persec	invited	Toward Robots with Peripersonal Space Representation for Adaptive Behaviors	Phuong D. H. Nguyen#190/8620		https://icdl-epirob2019.org/program/
+icdl	2019	persec	invited	On Improving the Coping Capacities of Whole-Body Controllers for Humanoid Robots	Marie Charbonneau#185/0847		https://icdl-epirob2019.org/program/
+icdl	2019	persec	invited	Investigation on the Neuronal Mechanisms Involved in Accessing Learned Information in the Human Brain	Francois R. Foerster#342/5401		https://icdl-epirob2019.org/program/
+icdl	2019	persec	invited	Sample-Efficient Deep Reinforcement Learning with Imaginary Rollouts for Human-Robot Interaction	Mohammad Thabet#181/3905		https://icdl-epirob2019.org/program/
+icdl	2019	persec	invited	Fast Online Model Learning for Controlling Complex Real-World Robots	Pontus Loviken#217/3810		https://icdl-epirob2019.org/program/
+icdl	2019	persec	invited	Robotic Emotional Body Language Generation with Variational Autoencoders	Mina Marmpena#188/2976		https://icdl-epirob2019.org/program/
+icdl	2019	persec	invited	Multi-Modal Personalisation in Long-Term Human-Robot Interaction	Bahar Irfan#195/6883		https://icdl-epirob2019.org/program/
+icdl	2019	persec	invited	Hierarchical Recurrent Neural Networks for Action and Language Grounding	Alexandre Antunes#175/1039		https://icdl-epirob2019.org/program/
+icdl	2019	persec	paper	Design of a Robotic Hand Using the Push-Pull Cable Technology	Alexis Billier#251/4749		https://icdl-epirob2019.org/program/
+icdl	2019	persec	paper	Automatic Discovery of Priors for Robotic Learning	Oksana Hagen#227/2498		https://icdl-epirob2019.org/program/
+icdl	2019	persec	paper	Spoken Emotion Recognition with Deep Neural Networks for Human-Robot Interaction	Egor Lakomkin#21/10154		https://icdl-epirob2019.org/program/
+icdl	2019	persec	paper	Can Human Physiological Data Be Used to Safely Adapt Robot Behaviour	Gregorios Skaltsas#		https://icdl-epirob2019.org/program/
+icdl	2019	persec	paper	Safer Human-Robot Interaction: Spoken Language-Modulated Actions Using Deep Reinforcement Learning	Mohammad Ali Zamani#		https://icdl-epirob2019.org/program/
+icdl	2019	persec	paper	Multimodal Human Intent Recognition System for Collaborative Human-Machine Interaction	Asta Danauskiene#;Mauricio Machado#;Pinar Boyraz#46/9789		https://icdl-epirob2019.org/program/
+icdl	2019	persec	paper	People Use Interaction Patterns to Teach Robots	Lukas Hindemith#207/2098;Anna-Lisa Vollmer#06/4341;Britta Wrede#25/6084;Frank Joublin#97/3445		https://icdl-epirob2019.org/program/
+icdl	2019	persec	organizer	Organizing committee	Angelo Cangelosi#79/4440;Stefan Wermter#03/3914;Alban Laflaquière#123/6900;Sven Magg#37/1089		https://icdl-epirob2019.org/program/
+icdl	2019	mapself	invited	Infants' Discovery of Their Body and Movements in the First 2 Months of Life	Daniela Corbetta#353/8389		https://sites.google.com/site/matejhof/events/mapping-the-self/program
+icdl	2019	mapself	invited	The Development of the Body as a Reaching Space	Jeffrey J. Lockman#217/3776;Lisa K. Chinn#217/3801		https://sites.google.com/site/matejhof/events/mapping-the-self/program
+icdl	2019	mapself	invited	The Tactile Buzzer and the Audiovisual Rattle: Two Studies of Body Know-How Development	J. Kevin O'Regan#76/3456		https://sites.google.com/site/matejhof/events/mapping-the-self/program
+icdl	2019	mapself	invited	Humanoid Robots Learning about Their Body and How to Turn It into Models of Biological Body Representations	Matej Hoffmann#32/8229		https://sites.google.com/site/matejhof/events/mapping-the-self/program
+icdl	2019	mapself	invited	Computational Models of Body-Knowledge Development Based on Intrinsic Goals	Vieri Giuliano Santucci#124/0229		https://sites.google.com/site/matejhof/events/mapping-the-self/program
+icdl	2019	mapself	invited	Discovering Space: Knowing Where My Body Is Moving	Alban Laflaquière#123/6900		https://sites.google.com/site/matejhof/events/mapping-the-self/program
+icdl	2019	mapself	invited	Defining Peripersonal Space in Time	Jean-Paul Noel#215/3801		https://sites.google.com/site/matejhof/events/mapping-the-self/program
+icdl	2019	mapself	invited	Peripersonal Responses Arising from Value Estimation: Comparing Biological and Artificial Agents	Rory J. Bufacchi#244/0471		https://sites.google.com/site/matejhof/events/mapping-the-self/program
+icdl	2019	mapself	invited	A Bootstrap Learning Model of Peripersonal Space, Reaching, and Grasping	Benjamin Kuipers#k/BenjaminKuipers		https://sites.google.com/site/matejhof/events/mapping-the-self/program
+icdl	2019	mapself	invited	Developing a Sense of Self: Body Ownership in Childhood	Dorothy Cowie#332/6313		https://sites.google.com/site/matejhof/events/mapping-the-self/program
+icdl	2019	mapself	invited	From Phantoms to Artificial Limbs: Brain Plasticity in Amputees	Tamar R. Makin#158/0083		https://sites.google.com/site/matejhof/events/mapping-the-self/program
+icdl	2019	mapself	invited	Prerequisites for the Development of an Artificial Self	Verena V. Hafner#33/5345		https://sites.google.com/site/matejhof/events/mapping-the-self/program
+icdl	2019	mapself	organizer	Organizing committee	Daniela Corbetta#353/8389;Matej Hoffmann#32/8229;Jeffrey J. Lockman#217/3776;Verena V. Hafner#33/5345		https://sites.google.com/site/matejhof/events/mapping-the-self/program
+icdl	2019	nvhri	invited	Human-Robot Interaction for Therapy and Assistance	Kerstin Dautenhahn#44/4107		https://icdl-epirob2019.org/program/
+icdl	2019	nvhri	invited	Motor Resonance, Quality of Interaction, and Their Relationship to Entrainment and Rapport	Frank Förster#70/9423		https://icdl-epirob2019.org/program/
+icdl	2019	nvhri	invited	Children's Interpersonal Trust Beliefs and Trust Development in Child-Robot Interaction	Vicky Charisi#173/6403		https://icdl-epirob2019.org/program/
+icdl	2019	nvhri	invited	Predictive Coding Account for Emotion	Yukie Nagai#02/6465		https://icdl-epirob2019.org/program/
+icdl	2019	nvhri	invited	Up Close and Personal: Managing Social Connection with Non-Verbal Cues	Christian Balkenius#72/3447		https://icdl-epirob2019.org/program/
+icdl	2019	nvhri	invited	Movement-Based Communication for Human-Robot Interaction	Alessandra Sciutti#79/513		https://icdl-epirob2019.org/program/
+icdl	2019	nvhri	invited	When and Why Kids Imitate Nonsense: Over-Imitation of Human and Robot Models in Preschoolers	Stefanie Höhl#174/1376		https://icdl-epirob2019.org/program/
+icdl	2019	nvhri	organizer	Organizing committee	Nicolás Navarro-Guerrero#36/3268;Robert Lowe#61/349;Chrystopher L. Nehaniv#52/5687		https://icdl-epirob2019.org/program/
+icdl	2019	nsm	invited	Developmental Approaches to Artificial Neural Network Models	Julian Francis Miller#m/JulianFrancisMiller		https://www.nichele.eu/ICDL-EPIROB_NSM/ICDL-EPIROB_SNM.html
+icdl	2019	nsm	invited	Evolvable Neural Networks and Attractor Dynamics	Alessandro E. P. Villa#30/5697		https://www.nichele.eu/ICDL-EPIROB_NSM/ICDL-EPIROB_SNM.html
+icdl	2019	nsm	paper	Adaptive Difficulty Adjustment for Task Assignment in Online Learning Environments and Adjustment of Remembering Methods	Anis Yazidi#45/8374;Morten Goodwin#28/7000;Hugo Lewi Hammer#08/8429;Asieh Abolpour Mofrad#164/7910;Erik Arntzen#264/2290		https://www.nichele.eu/ICDL-EPIROB_NSM/ICDL-EPIROB_SNM.html
+icdl	2019	nsm	paper	Classification of Mental Workload Levels Using EEG and Hybrid Model of Stacked Denoising Autoencoder	Zhong Yin#137/5065;Jianhua Zhang#55/2363-4		https://www.nichele.eu/ICDL-EPIROB_NSM/ICDL-EPIROB_SNM.html
+icdl	2019	nsm	paper	Theory for Autonomous Functional Learning	Jochen Mau#		https://www.nichele.eu/ICDL-EPIROB_NSM/ICDL-EPIROB_SNM.html
+icdl	2019	nsm	paper	Instantaneous Mental Workload Assessment Using Wavelet-Packet Analysis and Semi-Supervised Learning Classifier	Jianhua Zhang#55/2363-4;Jianrong Li#63/5716;Rubin Wang#83/6466		https://www.nichele.eu/ICDL-EPIROB_NSM/ICDL-EPIROB_SNM.html
+icdl	2019	nsm	paper	Computing with Magnetic Field in Carbon Nanotube Tissue	Dragana Laketic#82/3263;Gunnar Tufte#35/2341		https://www.nichele.eu/ICDL-EPIROB_NSM/ICDL-EPIROB_SNM.html
+icdl	2019	nsm	paper	Exploration and Exploitation of Computational Capabilities in In-Vitro Biological Neural Networks	Peter Aaser#207/4815;Ola Huse Ramstad#207/4771;Gunnar Tufte#35/2341		https://www.nichele.eu/ICDL-EPIROB_NSM/ICDL-EPIROB_SNM.html
+icdl	2019	nsm	paper	A General Representation of Dynamical Systems for Reservoir Computing	Sidney Pontes-Filho#220/4289;Anis Yazidi#45/8374;Jianhua Zhang#55/2363-4;Hugo Lewi Hammer#08/8429;Gustavo B. M. Mello#244/2121;Ioanna Sandvig#207/4814;Gunnar Tufte#35/2341;Stefano Nichele#79/8571		https://www.nichele.eu/ICDL-EPIROB_NSM/ICDL-EPIROB_SNM.html
+icdl	2019	nsm	paper	Evaluation of the Criticality of In Vitro Neuronal Networks: Toward an Assessment of Computational Capacity	Kristine Heiney#244/2552;Vibeke Devold Valderhaug#207/4810;Ioanna Sandvig#207/4814;Axel Sandvig#207/4835;Gunnar Tufte#35/2341;Hugo Lewi Hammer#08/8429;Stefano Nichele#79/8571		https://www.nichele.eu/ICDL-EPIROB_NSM/ICDL-EPIROB_SNM.html
+icdl	2019	nsm	paper	DeepTEGINN: Deep Learning Based Tools to Extract Graphs from Images of Neural Networks	Gustavo B. M. Mello#244/2121;Vibeke Devold Valderhaug#207/4810;Sidney Pontes-Filho#220/4289;Evi Zouganeli#201/3476;Ioanna Sandvig#207/4814;Stefano Nichele#79/8571		https://www.nichele.eu/ICDL-EPIROB_NSM/ICDL-EPIROB_SNM.html
+icdl	2019	nsm	organizer	Organizing committee	Stefano Nichele#79/8571;Jianhua Zhang#55/2363-4		https://www.nichele.eu/ICDL-EPIROB_NSM/ICDL-EPIROB_SNM.html
+icdl	2020	smiles	invited	Invited talk by Luc Steels	Luc Steels#55/5357		https://sites.google.com/view/smiles-workshop/
+icdl	2020	smiles	invited	Invited talk by Jun Tani	Jun Tani#59/5598		https://sites.google.com/view/smiles-workshop/
+icdl	2020	smiles	invited	Invited talk by Rahma Chaabouni	Rahma Chaabouni#139/6978-1		https://sites.google.com/view/smiles-workshop/
+icdl	2020	smiles	invited	Invited talk by Leila Wehbe	Leila Wehbe#125/4359		https://sites.google.com/view/smiles-workshop/
+icdl	2020	smiles	invited	Invited talk by Emre Ugur	Emre Ugur#25/6596		https://sites.google.com/view/smiles-workshop/
+icdl	2020	smiles	invited	Invited talk by Jean-Rémi King	Jean-Rémi King#118/8276		https://sites.google.com/view/smiles-workshop/
+icdl	2020	smiles	invited	Talk by Alexandre Pitti	Alexandre Pitti#32/5355		https://sites.google.com/view/smiles-workshop/
+icdl	2020	smiles	invited	Talk by Xueyang Yao	Xueyang Yao#263/9392		https://sites.google.com/view/smiles-workshop/
+icdl	2020	smiles	invited	Talk by Valentin Villecroze	Valentin Villecroze#313/9259		https://sites.google.com/view/smiles-workshop/
+icdl	2020	smiles	invited	Talk by Wei Hong Chin	Wei Hong Chin#139/5789		https://sites.google.com/view/smiles-workshop/
+icdl	2020	smiles	invited	Talk by Martin Takác	Martin Takác#42/3759-2		https://sites.google.com/view/smiles-workshop/
+icdl	2020	smiles	invited	Talk by Alistair Knott	Alistair Knott#59/3915		https://sites.google.com/view/smiles-workshop/
+icdl	2020	smiles	organizer	Organizing committee	Xavier Hinaut#118/8222;Clément Moulin-Frier#124/0220;Silvia Pagliarini#245/1249;Chu Kiong Loo#71/2077;Michael Spranger#31/5836;Tadahiro Taniguchi#25/4674;Junpei Zhong#78/9736		https://sites.google.com/view/smiles-workshop/
+icdl	2021	smiles	invited	Invited talk by Morten H. Christiansen	Morten H. Christiansen#19/2249		https://sites.google.com/view/smiles-workshop/
+icdl	2021	smiles	invited	Invited talk by Kaya de Barbaro	Kaya de Barbaro#124/0255		https://sites.google.com/view/smiles-workshop/
+icdl	2021	smiles	invited	Invited talk by Cynthia Matuszek	Cynthia Matuszek#21/3113		https://sites.google.com/view/smiles-workshop/
+icdl	2021	smiles	invited	Invited talk by Yair Lakretz	Yair Lakretz#166/5196		https://sites.google.com/view/smiles-workshop/
+icdl	2021	smiles	invited	Invited talk by Harm Brouwer	Harm Brouwer#185/7772		https://sites.google.com/view/smiles-workshop/
+icdl	2021	smiles	invited	Invited talk by Jean-Luc Schwartz	Jean-Luc Schwartz#49/1045		https://sites.google.com/view/smiles-workshop/
+icdl	2021	smiles	invited	Invited talk by Daniel Dor	Daniel Dor#		https://sites.google.com/view/smiles-workshop/
+icdl	2021	smiles	invited	Invited talk by Lauren L. Emberson	Lauren L. Emberson#121/9033		https://sites.google.com/view/smiles-workshop/
+icdl	2021	smiles	organizer	Organizing committee	Xavier Hinaut#118/8222;Clément Moulin-Frier#124/0220;Silvia Pagliarini#245/1249;Michael Spranger#31/5836;Tadahiro Taniguchi#25/4674;Anne S. Warlaumont#02/9778;Junpei Zhong#78/9736		https://sites.google.com/view/smiles-workshop/
+icdl	2022	smiles	invited	Invited talk by Joanna Rączaszek-Leonardi	Joanna Rączaszek-Leonardi#97/10260		https://sites.google.com/view/smiles-workshop/
+icdl	2022	smiles	invited	Invited talk by Joel Z. Leibo	Joel Z. Leibo#33/11107		https://sites.google.com/view/smiles-workshop/
+icdl	2022	smiles	invited	Invited talk by Lorijn Zaadnoordijk	Lorijn Zaadnoordijk#176/0310		https://sites.google.com/view/smiles-workshop/
+icdl	2022	smiles	invited	Invited talk by Martin V. Butz	Martin V. Butz#b/MartinVButz		https://sites.google.com/view/smiles-workshop/
+icdl	2022	smiles	invited	Invited talk by Christian Gumbsch	Christian Gumbsch#212/4217		https://sites.google.com/view/smiles-workshop/
+icdl	2022	smiles	invited	Invited talk by Ida Momennejad	Ida Momennejad#26/11232		https://sites.google.com/view/smiles-workshop/
+icdl	2022	smiles	organizer	Organizing committee	Xavier Hinaut#118/8222;Clément Moulin-Frier#124/0220;Silvia Pagliarini#245/1249;Michael Spranger#31/5836;Tadahiro Taniguchi#25/4674;Anne S. Warlaumont#02/9778;Junpei Zhong#78/9736		https://sites.google.com/view/smiles-workshop/
+icdl	2025	smiles	invited	Humans Learn Language from Situated Communicative Interactions. What about Machines?	Paul Van Eecke#168/1683		https://sites.google.com/view/smiles-workshop/
+icdl	2025	smiles	invited	Gestures as an Evolutionary and Developmental Link to Mechanistic Models of Language	Shreejata Gupta#375/6875		https://sites.google.com/view/smiles-workshop/
+icdl	2025	smiles	invited	Path toward Compositional World Learning	Emmanuel Daucé#40/652		https://sites.google.com/view/smiles-workshop/
+icdl	2025	smiles	invited	Grounding LLMs through Interactions: A Curiosity-Driven Reinforcement Learning Approach to Functional Competence	Clément Romac#237/9753		https://sites.google.com/view/smiles-workshop/
+icdl	2025	smiles	organizer	Organizing committee	Xavier Hinaut#118/8222;Laura Cohen#180/9965;Alexandre Pitti#32/5355		https://sites.google.com/view/smiles-workshop/
+icdl	2020	wasp	invited	Invited talk by Ginevra Castellano	Ginevra Castellano#02/3403		https://cdstc.gitlab.io/icdl-2020/program/workshops
+icdl	2020	wasp	invited	Invited talk by Ellen Souza	Ellen Souza#15/4582		https://cdstc.gitlab.io/icdl-2020/program/workshops
+icdl	2020	wasp	invited	Invited talk by Yukie Nagai	Yukie Nagai#02/6465		https://cdstc.gitlab.io/icdl-2020/program/workshops
+icdl	2020	wasp	organizer	Organizing committee	Pablo V. A. Barros#129/2286;Alessandra Sciutti#79/513		https://cdstc.gitlab.io/icdl-2020/program/workshops
+icdl	2021	stepp	invited	Invited talk by Takamitsu Watanabe	Takamitsu Watanabe#67/9042		https://icdl-2021.org/
+icdl	2021	stepp	invited	Invited talk by Takuya Isomura	Takuya Isomura#161/1777		https://icdl-2021.org/
+icdl	2021	stepp	invited	Invited talk by Jun Tani	Jun Tani#59/5598		https://icdl-2021.org/
+icdl	2021	stepp	invited	Invited talk by Marcel van Gerven	Marcel van Gerven#12/6565		https://icdl-2021.org/
+icdl	2021	stepp	paper	Spatio-Temporal Priors in 3D Human Motion	Anna Deichler#265/6290;Kiran Chhatre#324/2215;Jonas Beskow#79/6149;Christopher Peters#86/5766		https://icdl-2021.org/
+icdl	2021	stepp	paper	Simulating Atypical Development of Hierarchical and Probabilistic Representations	Takafumi Soda#;Ahmadreza Ahmadi#142/8826;Jun Tani#59/5598;Manabu Honda#54/5360;Takashi Hanakawa#61/4584;Yuichi Yamashita#02/6219		https://icdl-2021.org/
+icdl	2021	stepp	paper	An Account of Sensory Attenuation by Free Energy Principle	Hayato Idei#217/3800;Wataru Ohata#258/0860;Yuichi Yamashita#02/6219;Tetsuya Ogata#38/1658;Jun Tani#59/5598		https://icdl-2021.org/
+icdl	2021	stepp	paper	Prediction, Resilience to Change, and Evolution of Consciousness	Yoonsuck Choe#81/4331;Jaerock Kwon#49/3794;Jaewook Yoo#131/4824		https://icdl-2021.org/
+icdl	2021	stepp	paper	Context Dependency in a Social Rehabilitation Scenario	Ilaria Bavazzano#;Carlo Mazzola#260/1384;Giulia Belgiovine#250/8729;Maura Casadio#91/6877;Alessandra Sciutti#79/513		https://icdl-2021.org/
+icdl	2021	stepp	paper	Does Compositionality as a Prior in Generative RNNs Lead to Efficient Learning of Temporal Predictions?	Sarah Fabi#263/2206;Sebastian Otte#95/10151;Martin V. Butz#b/MartinVButz		https://icdl-2021.org/
+icdl	2021	stepp	organizer	Organizing committee	Stefan Heinrich#30/2130;Shingo Murata#127/0806;Yukie Nagai#02/6465;Yuichi Yamashita#02/6219		https://icdl-2021.org/
+icdl	2022	dft	organizer	Organizing committee	John P. Spencer#124/8229;Larissa K. Samuelson#159/9592;Iliyana V. Trifonova#		https://dynamicfieldtheory.org/events/dft-icdl/
+icdl	2022	feelcog	invited	The Influence of Emotions in Humanoid Behavior and for the Development of a Robotic Self	Lorenzo Cominelli#148/4993		https://icdl2022.qmul.ac.uk/
+icdl	2022	feelcog	invited	Who Is Afraid of Non-Universal (Deep Learned) Facial Perception?	Pablo V. A. Barros#129/2286		https://icdl2022.qmul.ac.uk/
+icdl	2022	feelcog	paper	Embodied Emergent Emotions in Cognitive Robots	L. Carminatti#		https://icdl2022.qmul.ac.uk/
+icdl	2022	feelcog	paper	Sensing Others: A Walk in the Park?	Till Kastendieck#		https://icdl2022.qmul.ac.uk/
+icdl	2022	feelcog	organizer	Organizing committee	Ana Tanevska#215/8839;Lola Cañamero#98/897		https://icdl2022.qmul.ac.uk/
+icdl	2022	scaffold	invited	Scaffolding in Human Development	Angela Grimminger#218/5074		https://icdl2022.qmul.ac.uk/
+icdl	2022	scaffold	invited	Scaffolding in Human-Robot Interaction	Anna-Lisa Vollmer#06/4341		https://icdl2022.qmul.ac.uk/
+icdl	2022	scaffold	invited	Minimal Design and Tech for Investigating Scaffolding	Shuntaro Okazaki#174/6645		https://icdl2022.qmul.ac.uk/
+icdl	2022	scaffold	paper	Cognitive and Interactive Adaptivity as a Driving Force of Scaffolding	Josephine B. Fisher#337/3523;Erick Ronoh#;Katharina J. Rohlfing#79/6049;Heike M. Buhl#302/2278		https://icdl2022.qmul.ac.uk/
+icdl	2022	scaffold	paper	Scaffolding Explanations through Multimodal Feedback	Stefan Lazarov#360/9927;Angela Grimminger#218/5074		https://icdl2022.qmul.ac.uk/
+icdl	2022	scaffold	paper	Negation as a Scaffolding Strategy	Katharina J. Rohlfing#79/6049;Amit Singh#39/4980-16;Ngoc Chi Banh#364/3174;Ingrid Scharlau#60/7399		https://icdl2022.qmul.ac.uk/
+icdl	2022	scaffold	paper	Emotional Scaffolding	Britta Wrede#25/6084;Kirsten Thommes#244/9841;Christian Schütze#332/2570;Olesja Lammert#351/4081;Birte Richter#142/3025		https://icdl2022.qmul.ac.uk/
+icdl	2022	scaffold	organizer	Organizing committee	Katharina J. Rohlfing#79/6049;Anna-Lisa Vollmer#06/4341;Angela Grimminger#218/5074;Britta Wrede#25/6084		https://icdl2022.qmul.ac.uk/
+icdl	2022	neurodiv	invited	Keynote by Sarah N. Garfinkel	Sarah N. Garfinkel#116/4260		https://icdl2022.qmul.ac.uk/
+icdl	2022	neurodiv	invited	Keynote by Sophie Betka	Sophie Betka#		https://icdl2022.qmul.ac.uk/
+icdl	2022	neurodiv	invited	Keynote by Tony J. Prescott	Tony J. Prescott#95/5797		https://icdl2022.qmul.ac.uk/
+icdl	2022	neurodiv	organizer	Organizing committee	Sean Lynch#;Keisuke Suzuki#69/6162;Yukie Nagai#02/6465		https://icdl2022.qmul.ac.uk/
+icdl	2022	bodyimage	invited	Invited talk by Eszter Somogyi	Eszter Somogyi#217/3763		https://icdl2022.qmul.ac.uk/
+icdl	2022	bodyimage	invited	Invited talk by Maria Laura Filippetti	Maria Laura Filippetti#273/7951		https://icdl2022.qmul.ac.uk/
+icdl	2022	bodyimage	invited	Invited talk by Daniela Corbetta	Daniela Corbetta#353/8389		https://icdl2022.qmul.ac.uk/
+icdl	2022	bodyimage	invited	Invited talk by Jeffrey J. Lockman	Jeffrey J. Lockman#217/3776		https://icdl2022.qmul.ac.uk/
+icdl	2022	bodyimage	invited	Invited talk by Bahia Guellai	Bahia Guellai#142/7235		https://icdl2022.qmul.ac.uk/
+icdl	2022	bodyimage	invited	Invited talk by Sergiu T. Popescu	Sergiu T. Popescu#176/4284		https://icdl2022.qmul.ac.uk/
+icdl	2022	bodyimage	invited	Invited talk by Andrew J. Bremner	Andrew J. Bremner#		https://icdl2022.qmul.ac.uk/
+icdl	2022	bodyimage	invited	Invited talk by Matej Hoffmann	Matej Hoffmann#32/8229		https://icdl2022.qmul.ac.uk/
+icdl	2022	bodyimage	invited	Invited talk by Alexandre Pitti	Alexandre Pitti#32/5355		https://icdl2022.qmul.ac.uk/
+icdl	2022	bodyimage	invited	Invited talk by Gowrishankar Ganesh	Gowrishankar Ganesh#31/778		https://icdl2022.qmul.ac.uk/
+icdl	2022	bodyimage	paper	Changes in Object-Directed Visual Attention during the Transition to Reaching	Asante Knowles#;Daniela Corbetta#353/8389		https://icdl2022.qmul.ac.uk/
+icdl	2022	bodyimage	paper	Visual-Tactile Expectations and Peripersonal Space Representations in Infancy	Giulia Orioli#;Irene Parisi#;José L. van Velzen#;Andrew J. Bremner#		https://icdl2022.qmul.ac.uk/
+icdl	2022	bodyimage	paper	Exploring the Range of Early, Spontaneous Self-Touch Behavior	Abigail DiMercurio#335/2011;John P. Connell#;Daniela Corbetta#353/8389		https://icdl2022.qmul.ac.uk/
+icdl	2022	bodyimage	paper	Developing an Online Mirror Rouge Test of Self-Recognition in Infants	Alice Cousins#		https://icdl2022.qmul.ac.uk/
+icdl	2022	bodyimage	paper	Changes in Infants' Arm Activity Occurring before and after the Emergence of Goal-Directed Reaching	John P. Connell#;Allison Tenorio#;Avery Peffer#;Daniela Corbetta#353/8389		https://icdl2022.qmul.ac.uk/
+icdl	2022	bodyimage	organizer	Organizing committee	Alexandre Pitti#32/5355;Daniela Corbetta#353/8389;Sofiane Boucenna#52/7990;Lorenzo Jamone#64/7990;Bahia Guellai#142/7235		https://icdl2022.qmul.ac.uk/
+icdl	2024	dvrhm	invited	Mini-Evolutions as the Origins of Intelligence	Justin N. Wood#50/9869		https://la.utexas.edu/users/dil/ICDL_Austin_2024/
+icdl	2024	dvrhm	invited	Towards Computational Models of Visual Development: An Interim Report	Daniel L. K. Yamins#46/3266		https://la.utexas.edu/users/dil/ICDL_Austin_2024/
+icdl	2024	dvrhm	invited	Learning Visual Representations from First-Person Video	Kristen Grauman#57/4553		https://la.utexas.edu/users/dil/ICDL_Austin_2024/
+icdl	2024	dvrhm	invited	Good Enough: Approximate Object Representations in Development, Tracking, and Imagination	Tomer D. Ullman#64/10432		https://la.utexas.edu/users/dil/ICDL_Austin_2024/
+icdl	2024	dvrhm	organizer	Organizing committee	Arthur Aubret#247/6336;Bhavin Choksi#284/8040;Colin Conwell#309/6127;Alexandre Devillers#326/1417		https://la.utexas.edu/users/dil/ICDL_Austin_2024/
+icdl	2024	visprim	organizer	Organizing committee	Melissa Franch#;Nivedita Mani#176/9225;Neda Shahidi#12/2176		https://la.utexas.edu/users/dil/ICDL_Austin_2024/
+icdl	2025	ncdl	invited	Robot Perception with Bio-Inspired Event Cameras	Arren Glover#190/8658		https://giuliadangelo.github.io/NCDL2025.github.io/
+icdl	2025	ncdl	invited	How to Efficiently Train Spiking Neural Networks on Machine Learning Tasks	Thomas Nowotny#73/5870		https://giuliadangelo.github.io/NCDL2025.github.io/
+icdl	2025	ncdl	invited	Learning on the Edge: Local and Online Neuromorphic Intelligence	Chiara De Luca#262/0545		https://giuliadangelo.github.io/NCDL2025.github.io/
+icdl	2025	ncdl	invited	Bio-Inspired Self-Supervised Learning of Visual Object Representations	Arthur Aubret#247/6336		https://giuliadangelo.github.io/NCDL2025.github.io/
+icdl	2025	ncdl	invited	Events Are All You Need	Luca Peres#229/2740		https://giuliadangelo.github.io/NCDL2025.github.io/
+icdl	2025	ncdl	invited	Interface of Biological and Artificial Neural Networks	Srikanth Ramaswamy#32/6556		https://giuliadangelo.github.io/NCDL2025.github.io/
+icdl	2025	ncdl	invited	The Reality Gap: From Brain-Inspired Learning to Deployable Neuromorphic Systems	Katarzyna Kozdon#214/3342		https://giuliadangelo.github.io/NCDL2025.github.io/
+icdl	2025	ncdl	invited	Neuro-Inspired Computing: Merging Neuroscience and AI	Thomas Ortner#170/1556		https://giuliadangelo.github.io/NCDL2025.github.io/
+icdl	2025	ncdl	invited	Selective Attention in Neuromorphic Systems (Tutorial)	Giulia D'Angelo#257/3822		https://giuliadangelo.github.io/NCDL2025.github.io/
+icdl	2025	ncdl	invited	Pyrception: A Neuromorphic Approach to Perception (Tutorial)	Alexander Hadjiivanov#189/4549		https://giuliadangelo.github.io/NCDL2025.github.io/
+icdl	2025	ncdl	paper	Hardware to Software Parameter Mapping in Spiking Neural Networks: A Circuit-Inspired Educational Approach	Alberto Gonzalez-Abadia#;Raúl Parada Medina#134/3140;Paolo Dini#60/712		https://giuliadangelo.github.io/NCDL2025.github.io/
+icdl	2025	ncdl	paper	Efficient Object Detection Through Proto-Object Selection	Caterina Caccavella#365/8031;Vittorio Fra#253/2380;Andreas Ziegler#39/2345-6;Giulia D'Angelo#257/3822;Yulia Sandamirskaya#75/3481		https://giuliadangelo.github.io/NCDL2025.github.io/
+icdl	2025	ncdl	paper	Impact of Frame-Based Representations for Event-Based Data in the Field of Gesture Recognition	Róbert-Levente Osváth#;Grigoreta Sofia Cojocar#95/524;Ioan Marius Bilasco#b/IoanMariusBilasco		https://giuliadangelo.github.io/NCDL2025.github.io/
+icdl	2025	ncdl	paper	Unsupervised Recognition of Sparse Facial Movements Using Convolutional Spiking Neural Networks	Cosmin-Ioan Neamtiu#;Grigoreta Sofia Cojocar#95/524;Ioan Marius Bilasco#b/IoanMariusBilasco		https://giuliadangelo.github.io/NCDL2025.github.io/
+icdl	2025	ncdl	paper	Comparative Analysis of Spiking Neuron Models in SpikeYOLO	Alberto Gonzalez-Abadia#;Raúl Parada Medina#134/3140;Paolo Dini#60/712		https://giuliadangelo.github.io/NCDL2025.github.io/
+icdl	2025	ncdl	paper	Improving Human Action Recognition with Neuronal Competition in Spiking Neural Networks	Tudor Cosmin Oanea#;Gaspard Goupy#347/1839;Grigoreta Sofia Cojocar#95/524;Ioan Marius Bilasco#b/IoanMariusBilasco		https://giuliadangelo.github.io/NCDL2025.github.io/
+icdl	2025	ncdl	paper	Event-Based Shape Learning through Visual Attention	Oleh Kolner#388/2516;Thomas Ortner#170/1556;Stanislaw Wozniak#173/2997;Giulia D'Angelo#257/3822;Angeliki Pantazi#83/1243		https://giuliadangelo.github.io/NCDL2025.github.io/
+icdl	2025	ncdl	paper	An Applied Comparison of Neuromorphic Paradigms to Tactile Perception	Ram Eshwar Kaundinya#411/3606;Niels Taatgen#t/NielsTaatgen		https://giuliadangelo.github.io/NCDL2025.github.io/
+icdl	2025	ncdl	paper	Pre-Training Using Masked Autoencoder on Event Camera Data	Emma Norrby#449/9314;Tomas Wilkinson#173/1099;David Gustafsson#136/0228;Per Nyblom#50/1866		https://giuliadangelo.github.io/NCDL2025.github.io/
+icdl	2025	ncdl	paper	Developmental Neuromorphic Learning for Autonomous & Adaptive Space Exploration with Hierarchical SNN Integration	Rithvik Suren#;Jeffrey Katz#		https://giuliadangelo.github.io/NCDL2025.github.io/
+icdl	2025	ncdl	paper	Spiking Motion Direction through Object Motion Sensitivity	Riccardo Pignari#327/8458;Vittorio Fra#253/2380;James C. Knight#282/0786;Giulia D'Angelo#257/3822		https://giuliadangelo.github.io/NCDL2025.github.io/
+icdl	2025	ncdl	paper	Playing the Pinball Game with Spiking Neural Networks	Mazdak Fatahi#179/2674		https://giuliadangelo.github.io/NCDL2025.github.io/
+icdl	2025	ncdl	paper	Object Perception through Visual Attention	Alejandro Rodríguez-García#383/9592;Anindya Ghosh#74/7689;Srikanth Ramaswamy#32/6556;Giulia D'Angelo#257/3822		https://giuliadangelo.github.io/NCDL2025.github.io/
+icdl	2025	ncdl	paper	Generating Behaviors through Spikes That Minimize Free Energy	André Rodrigues Urbano#413/9074;Sander W. Keemink#231/8987;Pablo Lanillos#37/10443		https://giuliadangelo.github.io/NCDL2025.github.io/
+icdl	2025	ncdl	paper	Building Visual Attention Maps through Ergodic Saccadic Trajectories	Giulia D'Angelo#257/3822;Cem Bilaloglu#332/1303;Sylvain Calinon#59/6334;P. Michael Furlong#02/10091		https://giuliadangelo.github.io/NCDL2025.github.io/
+icdl	2025	ncdl	organizer	Organizing committee	Giulia D'Angelo#257/3822;Alexander Hadjiivanov#189/4549;Matthias Kampa#;James C. Knight#282/0786;Yulia Sandamirskaya#75/3481		https://giuliadangelo.github.io/NCDL2025.github.io/
+icdl	2025	trackbeh	invited	Invited talk by Kathryn L. Humphreys	Kathryn L. Humphreys#124/6335		https://johnfranchak.github.io/icdl_mlcv_workshop_2025/
+icdl	2025	trackbeh	invited	Invited talk by Nancy L. McElwain	Nancy L. McElwain#226/2027		https://johnfranchak.github.io/icdl_mlcv_workshop_2025/
+icdl	2025	trackbeh	invited	Invited talk by Marwa Mahmoud	Marwa Mahmoud#24/7165		https://johnfranchak.github.io/icdl_mlcv_workshop_2025/
+icdl	2025	trackbeh	invited	Invited talk by Manu Airaksinen	Manu Airaksinen#140/2634		https://johnfranchak.github.io/icdl_mlcv_workshop_2025/
+icdl	2025	trackbeh	invited	Invited talk by Manjunath Mulimani	Manjunath Mulimani#189/1260		https://johnfranchak.github.io/icdl_mlcv_workshop_2025/
+icdl	2025	trackbeh	invited	Invited talk by Kaijia Tey	Kaijia Tey#		https://johnfranchak.github.io/icdl_mlcv_workshop_2025/
+icdl	2025	trackbeh	invited	Invited talk by Einari Vaaras	Einari Vaaras#296/0371		https://johnfranchak.github.io/icdl_mlcv_workshop_2025/
+icdl	2025	trackbeh	invited	Invited talk by Pierre Labendzki	Pierre Labendzki#418/6798		https://johnfranchak.github.io/icdl_mlcv_workshop_2025/
+icdl	2025	trackbeh	invited	Invited talk by Melina Knabe	Melina Knabe#284/4839		https://johnfranchak.github.io/icdl_mlcv_workshop_2025/
+icdl	2025	trackbeh	invited	Invited talk by Daniel S. Messinger	Daniel S. Messinger#40/9514		https://johnfranchak.github.io/icdl_mlcv_workshop_2025/
+icdl	2025	trackbeh	invited	Invited talk by David J. Crandall	David J. Crandall#c/DavidCrandall		https://johnfranchak.github.io/icdl_mlcv_workshop_2025/
+icdl	2025	trackbeh	invited	Invited talk by Jochen Triesch	Jochen Triesch#24/2918		https://johnfranchak.github.io/icdl_mlcv_workshop_2025/
+icdl	2025	trackbeh	invited	Invited talk by John M. Franchak, Hanzhi Wang, Hailey Rousey	John M. Franchak#80/7972;Hanzhi Wang#262/4005-5;Hailey Rousey#		https://johnfranchak.github.io/icdl_mlcv_workshop_2025/
+icdl	2025	trackbeh	invited	Invited talk by Anna Madden-Rusnak, Priyanka Khante, Kaya de Barbaro	Anna Madden-Rusnak#418/6290;Priyanka Khante#169/8043;Kaya de Barbaro#124/0255		https://johnfranchak.github.io/icdl_mlcv_workshop_2025/
+icdl	2025	trackbeh	organizer	Organizing committee	Sam Wass#234/1043;John M. Franchak#80/7972;Melina Knabe#284/4839		https://johnfranchak.github.io/icdl_mlcv_workshop_2025/
+icdl	2025	babyrobots	invited	Digital Twin Studies Show That Deep Neural Networks Learn like Newborn Brains	Samantha M. W. Wood#221/8529		https://hkarmazy.github.io/robots-infants-chicks/
+icdl	2025	babyrobots	invited	Children's Natural Play: When the Mechanism That Does the Learning Also Generates the Data for Learning	Hadar Karmazyn-Raz#239/0567		https://hkarmazy.github.io/robots-infants-chicks/
+icdl	2025	babyrobots	invited	Interactive Robots, from Humanoids to Collaborative Robots: Roboticists and Psychologists Working Together	Giorgio Metta#33/5342		https://hkarmazy.github.io/robots-infants-chicks/
+icdl	2025	babyrobots	invited	Artificial Empathy: Its Design and Development	Minoru Asada#01/1390		https://hkarmazy.github.io/robots-infants-chicks/
+icdl	2025	babyrobots	invited	Motion Imitation for Human Musculoskeletal Locomotion	Merkourios Simos#179/6506		https://hkarmazy.github.io/robots-infants-chicks/
+icdl	2025	babyrobots	organizer	Organizing committee	Hadar Karmazyn-Raz#239/0567;Samantha M. W. Wood#221/8529;Linda B. Smith#82/6312;Chen Yu#98/4839-1;Minoru Asada#01/1390;Giorgio Metta#33/5342;Alice Heine#;Josh C. Bongard#b/JoshuaCliffordBongard;Merkourios Simos#179/6506;Alexander Mathis#117/7258		https://hkarmazy.github.io/robots-infants-chicks/
+icdl	2025	alignpurp	invited	Some Thoughts on Alignment, Grounding, and the Introduction of Cultural Knowledge in Robotic Cognitive Architectures	Richard J. Duro#81/1902		https://alignment-through-purpos-07650o5.gamma.site/
+icdl	2025	alignpurp	invited	Purposeful Autonomy: Aligning Open-Ended Agents with External Guidance	Vieri Giuliano Santucci#124/0229		https://alignment-through-purpos-07650o5.gamma.site/
+icdl	2025	alignpurp	invited	Aligning Social Robots with Human Learning and Engagement	Niki Efthymiou#164/9422		https://alignment-through-purpos-07650o5.gamma.site/
+icdl	2025	alignpurp	invited	Purpose in the Loop: Aligning Open Ended Learning Robots, from a Framework to an Intrinsic Purpose Model	Gianluca Baldassarre#58/3851		https://alignment-through-purpos-07650o5.gamma.site/
+icdl	2025	alignpurp	organizer	Organizing committee	Alejandro Romero#155/7753;Martin Naya-Varela#260/6883		https://alignment-through-purpos-07650o5.gamma.site/
+icdl	2025	handsctl	invited	Manual Skills: Prenatal and Postnatal Continuity and Discontinuity	Jacqueline Fagard#03/3098;John P. Connell#;Daniela Corbetta#353/8389		https://sites.google.com/view/icdl-preconf-workshop-handtool
+icdl	2025	handsctl	invited	From Self-Touch to Self-Recognition	Jeffrey J. Lockman#217/3776		https://sites.google.com/view/icdl-preconf-workshop-handtool
+icdl	2025	handsctl	invited	The Development of Body Know How and the Role of Early Sensorimotor Experience	Eszter Somogyi#217/3763		https://sites.google.com/view/icdl-preconf-workshop-handtool
+icdl	2025	handsctl	invited	Sensorimotor Self in Babies and Baby Humanoid Robots	Matej Hoffmann#32/8229		https://sites.google.com/view/icdl-preconf-workshop-handtool
+icdl	2025	handsctl	invited	How Infants Learn to Use Tools: The Role of Imitation and Social Learning	Lauriane Rat-Fischer#194/9520;Rana Esseily#21/3275		https://sites.google.com/view/icdl-preconf-workshop-handtool
+icdl	2025	handsctl	invited	Leveraging Touch-Based Exploration in a Multimodal Infant Model	Francisco M. López#335/1285;Jochen Triesch#24/2918		https://sites.google.com/view/icdl-preconf-workshop-handtool
+icdl	2025	handsctl	invited	The Intelligence of the Hand	Lorenzo Jamone#64/7990		https://sites.google.com/view/icdl-preconf-workshop-handtool
+icdl	2025	handsctl	organizer	Organizing committee	Jacqueline Fagard#03/3098;Daniela Corbetta#353/8389;Jeffrey J. Lockman#217/3776		https://sites.google.com/view/icdl-preconf-workshop-handtool
+icdl	2025	deco	invited	Using Simulated Robots to Understand Variability and Error in Development	Ori Ossmy#80/10223		https://deco-icdl.github.io/
+icdl	2025	deco	invited	How Retinas Shape Visual Development	Samantha M. W. Wood#221/8529		https://deco-icdl.github.io/
+icdl	2025	deco	invited	The Intelligence of the Hand	Lorenzo Jamone#64/7990		https://deco-icdl.github.io/
+icdl	2025	deco	organizer	Organizing committee	Laura Faßbender#;Loïc Goasguen#366/1791;Francisco M. López#335/1285		https://deco-icdl.github.io/
+icdl	2026	nesyrob	organizer	Organizing committee	Emre Ugur#25/6596;Sara Bernardini#88/5928;Riccardo Caccavale#142/3150;Fulvio Mastrogiovanni#67/3955;Yukie Nagai#02/6465;Sao Mai Nguyen#42/10546		https://colors-lab.github.io/icdl2026-workshop/

@@ -1,0 +1,12 @@
+# Scaffolding 2022, held with ICDL 2022
+# source: https://icdl2022.qmul.ac.uk/ (read 2026-12-30)
+Cognitive and Interactive Adaptivity as a Driving Force of Scaffolding | Josephine B. Fisher {Josephine B. Fisher Dblpddhxdfcd}; Erick Ronoh; Katharina J. Rohlfing {Katharina J. Rohlfing Dblphjxgaej}; Heike M. Buhl {Heike M. Buhl Dblpdacxcchi}
+Scaffolding Explanations through Multimodal Feedback | Stefan Lazarov {Stefan Lazarov Dblpdgaxjjch}; Angela Grimminger {Angela Grimminger Dblpcbixfahe}
+Negation as a Scaffolding Strategy | Katharina J. Rohlfing {Katharina J. Rohlfing Dblphjxgaej}; Amit Singh {Amit Singh Dblpdjxejiaybg}; Ngoc Chi Banh {Ngoc Chi Banh Dblpdgexdbhe}; Ingrid Scharlau {Ingrid Scharlau Dblpgaxhdjj}
+Emotional Scaffolding | Britta Wrede {Britta Wrede Dblpcfxgaie}; Kirsten Thommes {Kirsten Thommes Dblpceexjieb}; Christian Schütze {Christian Schütze Dblpddcxcfha}; Olesja Lammert {Olesja Lammert Dblpdfbxeaib}; Birte Richter {Birte Richter Dblpbecxdacf}
+@session Talks and panels |
+@invited Scaffolding in Human Development | Angela Grimminger {Angela Grimminger Dblpcbixfahe}
+@invited Scaffolding in Human-Robot Interaction | Anna-Lisa Vollmer {Anna-Lisa Vollmer Dblpagxedeb}
+@invited Minimal Design and Tech for Investigating Scaffolding | Shuntaro Okazaki {Shuntaro Okazaki Dblpbhexggef}
+@session Organizers |
+@talk Organizing committee | Katharina J. Rohlfing {Katharina J. Rohlfing Dblphjxgaej} [organizer]; Anna-Lisa Vollmer {Anna-Lisa Vollmer Dblpagxedeb} [organizer]; Angela Grimminger {Angela Grimminger Dblpcbixfahe} [organizer]; Britta Wrede {Britta Wrede Dblpcfxgaie} [organizer]

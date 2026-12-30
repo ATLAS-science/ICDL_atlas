@@ -1,0 +1,12 @@
+# Developmental Disorders 2018, held with ICDL 2018
+# source: http://cognitive-mirroring.org/en/events/icdlepirob2018_workshop/ (read 2026-12-30)
+# GAP: the page of the workshop names no papers.
+@session Talks and panels |
+@invited Invited talk by Shinichiro Kumagaya | Shinichiro Kumagaya {Shinichiro Kumagaya Dblpbfixccib}
+@invited Invited talk by Thusha Rajendran | Thusha Rajendran
+@invited Invited talk by Tony Belpaeme | Tony Belpaeme {Tony Belpaeme Dblpicxgiic}
+@invited Invited talk by Yasuyo Minagawa | Yasuyo Minagawa {Yasuyo Minagawa Dblphdxichc}
+@invited Invited talk by Alexandre Pitti | Alexandre Pitti {Alexandre Pitti Dblpdcxfdff}
+@invited Invited talk by Sofiane Boucenna | Sofiane Boucenna {Sofiane Boucenna Dblpfcxhjja}
+@session Organizers |
+@talk Organizing committee | Anja Philippsen {Anja Philippsen Dblpcedxgbdi} [organizer]; Yukie Nagai {Yukie Nagai Dblpacxgegf} [organizer]

@@ -1,0 +1,9 @@
+# DECO 2025, held with ICDL 2025
+# source: https://deco-icdl.github.io/ (read 2026-12-30)
+# GAP: the page of the workshop names no papers.
+@session Talks and panels |
+@invited Using Simulated Robots to Understand Variability and Error in Development | Ori Ossmy {Ori Ossmy Dblpiaxbaccd}
+@invited How Retinas Shape Visual Development | Samantha M. W. Wood {Samantha M. W. Wood Dblpccbxifcj}
+@invited The Intelligence of the Hand | Lorenzo Jamone {Lorenzo Jamone Dblpgexhjja}
+@session Organizers |
+@talk Organizing committee | Laura Faßbender [organizer]; Loïc Goasguen {Loïc Goasguen Dblpdggxbhjb} [organizer]; Francisco M. López {Francisco M. López Dblpddfxbcif} [organizer]
