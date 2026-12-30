@@ -1,0 +1,30 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:alexandre-bernardino-dblpfdxfdag, dblp: "53/5306"}
+  - {id: name:angelo-cangelosi-dblphjxeeea, dblp: "79/4440"}
+  - {id: name:antonio-pico-villalpando-dblpbjexjfbd, dblp: "194/9513"}
+  - {id: name:bruno-lara-dblpfjxjbi, dblp: "59/918"}
+  - {id: name:eszter-somogyi-dblpcbhxdhgd, dblp: "217/3763"}
+  - {id: name:gianluca-baldassarre-dblpfixdifb, dblp: "58/3851"}
+  - {id: name:guido-schillaci-dblpfixhjea, dblp: "58/7940"}
+  - {id: name:j-kevin-o-regan-dblphgxdefg, dblp: "76/3456"}
+  - {id: name:jeffrey-j-lockman-dblpcbhxdhhg, dblp: "217/3776"}
+  - {id: name:lorenzo-jamone-dblpgexhjja, dblp: "64/7990"}
+  - {id: name:mark-h-lee-dblpcgxdagb, dblp: "26/3061"}
+  - {id: name:martin-f-stoelen-dblpegxihca, dblp: "46/8720"}
+  - {id: name:massimiliano-patacchiola-dblpbhhxigda, dblp: "177/8630"}
+  - {id: name:matej-hoffmann-dblpdcxiccj, dblp: "32/8229"}
+  - {id: name:minoru-asada-dblpabxbdja, dblp: "01/1390"}
+  - {id: name:patricia-shaw-dblpgjxbbadb, dblp: "69/11031"}
+  - {id: name:pedro-vicente-dblpdjxgjad, dblp: "39/6903"}
+  - {id: name:verena-v-hafner-dblpddxfdef, dblp: "33/5345"}

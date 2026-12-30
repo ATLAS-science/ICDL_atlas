@@ -1,0 +1,29 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,paper,Hardware to Software Parameter Mapping in Spiking Neural Networks: A Circuit-Inspired Educational Approach,Alberto Gonzalez-Abadia; Raúl Parada Medina; Paolo Dini,,,ncdl2025.txt
+1,2025,paper,Efficient Object Detection Through Proto-Object Selection,Caterina Caccavella; Vittorio Fra; Andreas Ziegler; Giulia D'Angelo; Yulia Sandamirskaya,,,ncdl2025.txt
+1,2025,paper,Impact of Frame-Based Representations for Event-Based Data in the Field of Gesture Recognition,Róbert-Levente Osváth; Grigoreta Sofia Cojocar; Ioan Marius Bilasco,,,ncdl2025.txt
+1,2025,paper,Unsupervised Recognition of Sparse Facial Movements Using Convolutional Spiking Neural Networks,Cosmin-Ioan Neamtiu; Grigoreta Sofia Cojocar; Ioan Marius Bilasco,,,ncdl2025.txt
+1,2025,paper,Comparative Analysis of Spiking Neuron Models in SpikeYOLO,Alberto Gonzalez-Abadia; Raúl Parada Medina; Paolo Dini,,,ncdl2025.txt
+1,2025,paper,Improving Human Action Recognition with Neuronal Competition in Spiking Neural Networks,Tudor Cosmin Oanea; Gaspard Goupy; Grigoreta Sofia Cojocar; Ioan Marius Bilasco,,,ncdl2025.txt
+1,2025,paper,Event-Based Shape Learning through Visual Attention,Oleh Kolner; Thomas Ortner; Stanislaw Wozniak; Giulia D'Angelo; Angeliki Pantazi,,,ncdl2025.txt
+1,2025,paper,An Applied Comparison of Neuromorphic Paradigms to Tactile Perception,Ram Eshwar Kaundinya; Niels Taatgen,,,ncdl2025.txt
+1,2025,paper,Pre-Training Using Masked Autoencoder on Event Camera Data,Emma Norrby; Tomas Wilkinson; David Gustafsson; Per Nyblom,,,ncdl2025.txt
+1,2025,paper,Developmental Neuromorphic Learning for Autonomous & Adaptive Space Exploration with Hierarchical SNN Integration,Rithvik Suren; Jeffrey Katz,,,ncdl2025.txt
+1,2025,paper,Spiking Motion Direction through Object Motion Sensitivity,Riccardo Pignari; Vittorio Fra; James C. Knight; Giulia D'Angelo,,,ncdl2025.txt
+1,2025,paper,Playing the Pinball Game with Spiking Neural Networks,Mazdak Fatahi,,,ncdl2025.txt
+1,2025,paper,Object Perception through Visual Attention,Alejandro Rodríguez-García; Anindya Ghosh; Srikanth Ramaswamy; Giulia D'Angelo,,,ncdl2025.txt
+1,2025,paper,Generating Behaviors through Spikes That Minimize Free Energy,André Rodrigues Urbano; Sander W. Keemink; Pablo Lanillos,,,ncdl2025.txt
+1,2025,paper,Building Visual Attention Maps through Ergodic Saccadic Trajectories,Giulia D'Angelo; Cem Bilaloglu; Sylvain Calinon; P. Michael Furlong,,,ncdl2025.txt
+1,2025,session,Talks and panels,,,,ncdl2025.txt
+1,2025,invited,Robot Perception with Bio-Inspired Event Cameras,Arren Glover,Talks and panels,,ncdl2025.txt
+1,2025,invited,How to Efficiently Train Spiking Neural Networks on Machine Learning Tasks,Thomas Nowotny,Talks and panels,,ncdl2025.txt
+1,2025,invited,Learning on the Edge: Local and Online Neuromorphic Intelligence,Chiara De Luca,Talks and panels,,ncdl2025.txt
+1,2025,invited,Bio-Inspired Self-Supervised Learning of Visual Object Representations,Arthur Aubret,Talks and panels,,ncdl2025.txt
+1,2025,invited,Events Are All You Need,Luca Peres,Talks and panels,,ncdl2025.txt
+1,2025,invited,Interface of Biological and Artificial Neural Networks,Srikanth Ramaswamy,Talks and panels,,ncdl2025.txt
+1,2025,invited,The Reality Gap: From Brain-Inspired Learning to Deployable Neuromorphic Systems,Katarzyna Kozdon,Talks and panels,,ncdl2025.txt
+1,2025,invited,Neuro-Inspired Computing: Merging Neuroscience and AI,Thomas Ortner,Talks and panels,,ncdl2025.txt
+1,2025,invited,Selective Attention in Neuromorphic Systems (Tutorial),Giulia D'Angelo,Talks and panels,,ncdl2025.txt
+1,2025,invited,Pyrception: A Neuromorphic Approach to Perception (Tutorial),Alexander Hadjiivanov,Talks and panels,,ncdl2025.txt
+1,2025,session,Organizers,,,,ncdl2025.txt
+1,2025,talk,Organizing committee,Giulia D'Angelo (organizer); Alexander Hadjiivanov (organizer); Matthias Kampa (organizer); James C. Knight (organizer); Yulia Sandamirskaya (organizer),Organizers,,ncdl2025.txt

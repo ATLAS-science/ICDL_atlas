@@ -1,0 +1,5 @@
+# Active Vision & Attention 2018, held with ICDL 2018
+# source: http://icdl-epirob2018.ogata-lab.jp/program/ (read 2026-12-30)
+# GAP: the page of the workshop names no papers.
+@session Organizers |
+@talk Organizing committee | Chen Yu {Chen Yu Dblpjixeidjyb} [organizer]; David J. Crandall {David J. Crandall Dblpcxdavidcrandall} [organizer]

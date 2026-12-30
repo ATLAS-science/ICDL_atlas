@@ -1,0 +1,5 @@
+# Visual Primates 2024, held with ICDL 2024
+# source: https://la.utexas.edu/users/dil/ICDL_Austin_2024/ (read 2026-12-30)
+# GAP: the page of the workshop names no papers.
+@session Organizers |
+@talk Organizing committee | Melissa Franch [organizer]; Nivedita Mani {Nivedita Mani Dblpbhgxjccf} [organizer]; Neda Shahidi {Neda Shahidi Dblpbcxcbhg} [organizer]

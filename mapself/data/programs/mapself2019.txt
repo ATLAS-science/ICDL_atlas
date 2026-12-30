@@ -1,0 +1,18 @@
+# Mapping the Self 2019, held with ICDL 2019
+# source: https://sites.google.com/site/matejhof/events/mapping-the-self/program (read 2026-12-30)
+# GAP: the page of the workshop names no papers.
+@session Talks and panels |
+@invited Infants' Discovery of Their Body and Movements in the First 2 Months of Life | Daniela Corbetta {Daniela Corbetta Dblpdfdxidij}
+@invited The Development of the Body as a Reaching Space | Jeffrey J. Lockman {Jeffrey J. Lockman Dblpcbhxdhhg}; Lisa K. Chinn {Lisa K. Chinn Dblpcbhxdiab}
+@invited The Tactile Buzzer and the Audiovisual Rattle: Two Studies of Body Know-How Development | J. Kevin O'Regan {J. Kevin O'Regan Dblphgxdefg}
+@invited Humanoid Robots Learning about Their Body and How to Turn It into Models of Biological Body Representations | Matej Hoffmann {Matej Hoffmann Dblpdcxiccj}
+@invited Computational Models of Body-Knowledge Development Based on Intrinsic Goals | Vieri Giuliano Santucci {Vieri Giuliano Santucci Dblpbcexaccj}
+@invited Discovering Space: Knowing Where My Body Is Moving | Alban Laflaquière {Alban Laflaquière Dblpbcdxgjaa}
+@invited Defining Peripersonal Space in Time | Jean-Paul Noel {Jean-Paul Noel Dblpcbfxdiab}
+@invited Peripersonal Responses Arising from Value Estimation: Comparing Biological and Artificial Agents | Rory J. Bufacchi {Rory J. Bufacchi Dblpceexaehb}
+@invited A Bootstrap Learning Model of Peripersonal Space, Reaching, and Grasping | Benjamin Kuipers {Benjamin Kuipers Dblpkxbenjaminkuipers}
+@invited Developing a Sense of Self: Body Ownership in Childhood | Dorothy Cowie {Dorothy Cowie Dblpddcxgdbd}
+@invited From Phantoms to Artificial Limbs: Brain Plasticity in Amputees | Tamar R. Makin {Tamar R. Makin Dblpbfixaaid}
+@invited Prerequisites for the Development of an Artificial Self | Verena V. Hafner {Verena V. Hafner Dblpddxfdef}
+@session Organizers |
+@talk Organizing committee | Daniela Corbetta {Daniela Corbetta Dblpdfdxidij} [organizer]; Matej Hoffmann {Matej Hoffmann Dblpdcxiccj} [organizer]; Jeffrey J. Lockman {Jeffrey J. Lockman Dblpcbhxdhhg} [organizer]; Verena V. Hafner {Verena V. Hafner Dblpddxfdef} [organizer]

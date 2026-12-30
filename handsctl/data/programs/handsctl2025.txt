@@ -1,0 +1,13 @@
+# Control of the Hands 2025, held with ICDL 2025
+# source: https://sites.google.com/view/icdl-preconf-workshop-handtool (read 2026-12-30)
+# GAP: the page of the workshop names no papers.
+@session Talks and panels |
+@invited Manual Skills: Prenatal and Postnatal Continuity and Discontinuity | Jacqueline Fagard {Jacqueline Fagard Dblpadxdaji}; John P. Connell; Daniela Corbetta {Daniela Corbetta Dblpdfdxidij}
+@invited From Self-Touch to Self-Recognition | Jeffrey J. Lockman {Jeffrey J. Lockman Dblpcbhxdhhg}
+@invited The Development of Body Know How and the Role of Early Sensorimotor Experience | Eszter Somogyi {Eszter Somogyi Dblpcbhxdhgd}
+@invited Sensorimotor Self in Babies and Baby Humanoid Robots | Matej Hoffmann {Matej Hoffmann Dblpdcxiccj}
+@invited How Infants Learn to Use Tools: The Role of Imitation and Social Learning | Lauriane Rat-Fischer {Lauriane Rat-Fischer Dblpbjexjfca}; Rana Esseily {Rana Esseily Dblpcbxdchf}
+@invited Leveraging Touch-Based Exploration in a Multimodal Infant Model | Francisco M. López {Francisco M. López Dblpddfxbcif}; Jochen Triesch {Jochen Triesch Dblpcexcjbi}
+@invited The Intelligence of the Hand | Lorenzo Jamone {Lorenzo Jamone Dblpgexhjja}
+@session Organizers |
+@talk Organizing committee | Jacqueline Fagard {Jacqueline Fagard Dblpadxdaji} [organizer]; Daniela Corbetta {Daniela Corbetta Dblpdfdxidij} [organizer]; Jeffrey J. Lockman {Jeffrey J. Lockman Dblpcbhxdhhg} [organizer]

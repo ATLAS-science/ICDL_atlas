@@ -1,0 +1,30 @@
+# NCDL 2025, held with ICDL 2025
+# source: https://giuliadangelo.github.io/NCDL2025.github.io/ (read 2026-12-30)
+Hardware to Software Parameter Mapping in Spiking Neural Networks: A Circuit-Inspired Educational Approach | Alberto Gonzalez-Abadia; Raúl Parada Medina {Raúl Parada Medina Dblpbdexdbea}; Paolo Dini {Paolo Dini Dblpgaxhbc}
+Efficient Object Detection Through Proto-Object Selection | Caterina Caccavella {Caterina Caccavella Dblpdgfxiadb}; Vittorio Fra {Vittorio Fra Dblpcfdxcdia}; Andreas Ziegler {Andreas Ziegler Dblpdjxcdefyg}; Giulia D'Angelo {Giulia D'Angelo Dblpcfhxdicc}; Yulia Sandamirskaya {Yulia Sandamirskaya Dblphfxdeib}
+Impact of Frame-Based Representations for Event-Based Data in the Field of Gesture Recognition | Róbert-Levente Osváth; Grigoreta Sofia Cojocar {Grigoreta Sofia Cojocar Dblpjfxfce}; Ioan Marius Bilasco {Ioan Marius Bilasco Dblpbxioanmariusbilasco}
+Unsupervised Recognition of Sparse Facial Movements Using Convolutional Spiking Neural Networks | Cosmin-Ioan Neamtiu; Grigoreta Sofia Cojocar {Grigoreta Sofia Cojocar Dblpjfxfce}; Ioan Marius Bilasco {Ioan Marius Bilasco Dblpbxioanmariusbilasco}
+Comparative Analysis of Spiking Neuron Models in SpikeYOLO | Alberto Gonzalez-Abadia; Raúl Parada Medina {Raúl Parada Medina Dblpbdexdbea}; Paolo Dini {Paolo Dini Dblpgaxhbc}
+Improving Human Action Recognition with Neuronal Competition in Spiking Neural Networks | Tudor Cosmin Oanea; Gaspard Goupy {Gaspard Goupy Dblpdehxbidj}; Grigoreta Sofia Cojocar {Grigoreta Sofia Cojocar Dblpjfxfce}; Ioan Marius Bilasco {Ioan Marius Bilasco Dblpbxioanmariusbilasco}
+Event-Based Shape Learning through Visual Attention | Oleh Kolner {Oleh Kolner Dblpdiixcfbg}; Thomas Ortner {Thomas Ortner Dblpbhaxbffg}; Stanislaw Wozniak {Stanislaw Wozniak Dblpbhdxcjjh}; Giulia D'Angelo {Giulia D'Angelo Dblpcfhxdicc}; Angeliki Pantazi {Angeliki Pantazi Dblpidxbced}
+An Applied Comparison of Neuromorphic Paradigms to Tactile Perception | Ram Eshwar Kaundinya {Ram Eshwar Kaundinya Dblpebbxdgag}; Niels Taatgen {Niels Taatgen Dblptxnielstaatgen}
+Pre-Training Using Masked Autoencoder on Event Camera Data | Emma Norrby {Emma Norrby Dblpeejxjdbe}; Tomas Wilkinson {Tomas Wilkinson Dblpbhdxbajj}; David Gustafsson {David Gustafsson Dblpbdgxacci}; Per Nyblom {Per Nyblom Dblpfaxbigg}
+Developmental Neuromorphic Learning for Autonomous & Adaptive Space Exploration with Hierarchical SNN Integration | Rithvik Suren; Jeffrey Katz
+Spiking Motion Direction through Object Motion Sensitivity | Riccardo Pignari {Riccardo Pignari Dblpdchxiefi}; Vittorio Fra {Vittorio Fra Dblpcfdxcdia}; James C. Knight {James C. Knight Dblpcicxahig}; Giulia D'Angelo {Giulia D'Angelo Dblpcfhxdicc}
+Playing the Pinball Game with Spiking Neural Networks | Mazdak Fatahi {Mazdak Fatahi Dblpbhjxcghe}
+Object Perception through Visual Attention | Alejandro Rodríguez-García {Alejandro Rodríguez-García Dblpdidxjfjc}; Anindya Ghosh {Anindya Ghosh Dblphexhgij}; Srikanth Ramaswamy {Srikanth Ramaswamy Dblpdcxgffg}; Giulia D'Angelo {Giulia D'Angelo Dblpcfhxdicc}
+Generating Behaviors through Spikes That Minimize Free Energy | André Rodrigues Urbano {André Rodrigues Urbano Dblpebdxjahe}; Sander W. Keemink {Sander W. Keemink Dblpcdbxijih}; Pablo Lanillos {Pablo Lanillos Dblpdhxbaeed}
+Building Visual Attention Maps through Ergodic Saccadic Trajectories | Giulia D'Angelo {Giulia D'Angelo Dblpcfhxdicc}; Cem Bilaloglu {Cem Bilaloglu Dblpddcxbdad}; Sylvain Calinon {Sylvain Calinon Dblpfjxgdde}; P. Michael Furlong {P. Michael Furlong Dblpacxbaajb}
+@session Talks and panels |
+@invited Robot Perception with Bio-Inspired Event Cameras | Arren Glover {Arren Glover Dblpbjaxigfi}
+@invited How to Efficiently Train Spiking Neural Networks on Machine Learning Tasks | Thomas Nowotny {Thomas Nowotny Dblphdxfiha}
+@invited Learning on the Edge: Local and Online Neuromorphic Intelligence | Chiara De Luca {Chiara De Luca Dblpcgcxafef}
+@invited Bio-Inspired Self-Supervised Learning of Visual Object Representations | Arthur Aubret {Arthur Aubret Dblpcehxgddg}
+@invited Events Are All You Need | Luca Peres {Luca Peres Dblpccjxchea}
+@invited Interface of Biological and Artificial Neural Networks | Srikanth Ramaswamy {Srikanth Ramaswamy Dblpdcxgffg}
+@invited The Reality Gap: From Brain-Inspired Learning to Deployable Neuromorphic Systems | Katarzyna Kozdon {Katarzyna Kozdon Dblpcbexddec}
+@invited Neuro-Inspired Computing: Merging Neuroscience and AI | Thomas Ortner {Thomas Ortner Dblpbhaxbffg}
+@invited Selective Attention in Neuromorphic Systems (Tutorial) | Giulia D'Angelo {Giulia D'Angelo Dblpcfhxdicc}
+@invited Pyrception: A Neuromorphic Approach to Perception (Tutorial) | Alexander Hadjiivanov {Alexander Hadjiivanov Dblpbijxefej}
+@session Organizers |
+@talk Organizing committee | Giulia D'Angelo {Giulia D'Angelo Dblpcfhxdicc} [organizer]; Alexander Hadjiivanov {Alexander Hadjiivanov Dblpbijxefej} [organizer]; Matthias Kampa [organizer]; James C. Knight {James C. Knight Dblpcicxahig} [organizer]; Yulia Sandamirskaya {Yulia Sandamirskaya Dblphfxdeib} [organizer]

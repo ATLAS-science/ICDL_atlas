@@ -1,0 +1,6 @@
+# Cognitive Development Pathways 2014, held with ICDL 2014
+# source: https://dblp.org/db/conf/icdl-epirob/icdl-epirob2014.html (read 2026-12-30)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-30)
+Pathways of cognitive development | Nikolas Hemion {Nikolas Hemion Dblpbibxadhh}; Jean-Christophe Baillie {Jean-Christophe Baillie Dblpigxcifh}; David Filliat {David Filliat Dblpbdxfcij}
+@session Organizers |
+@talk Organizing committee | Nikolas J. Hemion {Nikolas Hemion Dblpbibxadhh} [organizer]; Jean-Christophe Baillie {Jean-Christophe Baillie Dblpigxcifh} [organizer]; David Filliat {David Filliat Dblpbdxfcij} [organizer]

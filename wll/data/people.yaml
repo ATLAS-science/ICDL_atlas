@@ -1,0 +1,36 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:angelo-cangelosi-dblphjxeeea, dblp: "79/4440"}
+  - {id: name:chen-yu-dblpjixeidjyb, dblp: "98/4839-1"}
+  - {id: name:david-j-crandall-dblpcxdavidcrandall, dblp: "c/DavidCrandall"}
+  - {id: name:emmanuel-dupoux-dblpebxibga, dblp: "41/8160"}
+  - {id: name:iris-nomikou-dblpbcxjiib, dblp: "12/9881"}
+  - {id: name:isabelle-tellier-dblpibxgecj, dblp: "81/6429"}
+  - {id: name:joanna-raczaszek-leonardi-dblpjhxbacga, dblp: "97/10260"}
+  - {id: name:junko-kanero-dblpcbcxfbgc, dblp: "212/5162"}
+  - {id: name:katharina-j-rohlfing-dblphjxgaej, dblp: "79/6049"}
+  - {id: name:kaya-de-barbaro-dblpbcexacff, dblp: "124/0255"}
+  - {id: name:kirsten-bergmann-dblpafxbdj, dblp: "05/139"}
+  - {id: name:linda-b-smith-dblpicxgdbc, dblp: "82/6312"}
+  - {id: name:malte-schilling-dblpjdxdbhi, dblp: "93/3178"}
+  - {id: name:matthias-scheutz-dblpaaxcbjh, dblp: "00/2197"}
+  - {id: name:max-garagnani-dblphaxfhfh, dblp: "70/5757"}
+  - {id: name:michael-spranger-dblpdbxfidg, dblp: "31/5836"}
+  - {id: name:paul-vogt-dblpebxiba, dblp: "41/810"}
+  - {id: name:pierre-yves-oudeyer-dblpddxffbd, dblp: "33/5513"}
+  - {id: name:sara-e-schroer-dblpcejxigib, dblp: "249/8681"}
+  - {id: name:tadahiro-taniguchi-dblpcfxeghe, dblp: "25/4674"}
+  - {id: name:takayuki-nagai-dblpajxbgeg, dblp: "09/1646"}
+  - {id: name:tetsuya-ogata-dblpdixbgfi, dblp: "38/1658"}
+  - {id: name:thierry-poibeau-dblpajxehae, dblp: "09/4704"}
+  - {id: name:xavier-hinaut-dblpbbixiccc, dblp: "118/8222"}

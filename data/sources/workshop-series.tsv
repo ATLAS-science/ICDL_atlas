@@ -1,0 +1,37 @@
+# The workshops, one a line: id, short name, full name, what it is about.
+# id	short	name	about
+behcoord	Behavior Coordination	Workshop on Behavior Coordination between Animals, Humans and Robots	how animals, people and robots adjust their actions to one another
+actword	Visual Experiences, Actions & Words	Workshop on Dynamic Interactions between Visual Experiences, Actions and Word Learning	how seeing, handling things and learning words help one another
+cogpath	Cognitive Development Pathways	Workshop on Pathways of Cognitive Development	the order in which children and robots gain new abilities
+bodyrep	Body Representations	Workshop on Development of Body Representations in Humans and Robots	how babies and robots learn where their own body is
+soclearn	Learning in Social Contexts	Workshop on Mechanisms of Learning in Social Contexts	how people learn from and with one another
+vdsc	Vision & Social Cognition	Workshop on Vision and the Development of Social Cognition	how the eyes help babies and robots to understand others
+bodyknow	Body Knowledge	Workshop on the Development of Body Knowledge in Humans and Machines	how babies and robots come to know their own body
+wll	WLL	Workshop on Language Learning	how children and robots learn language
+devself	Development of the Self	Workshop on the Development of the Self	how a feeling of being oneself appears in people and could appear in robots
+cmcml	Crossmodal Learning Models	Workshop on Computational Models for Crossmodal Learning	programs that learn from several senses at once
+smrd	SMRD	Workshop on Synthetic Method and Robotic Design	building robots in order to understand living beings, and how to design them
+undd	Developmental Disorders	Workshop on Understanding Developmental Disorders: From Computational Models to Assistive Technology	models and tools that help to understand autism and other developmental disorders
+aval	Active Vision & Attention	Workshop on Active Vision, Attention, and Learning	how choosing where to look helps to learn
+cusl	CUSL	Workshop on Continual Unsupervised Sensorimotor Learning	robots that go on learning from their own senses and movements without a teacher
+persec	Personal Robotics	Workshop on Personal Robotics and Secure Human-Robot Collaboration	safe work of people together with their robots
+mapself	Mapping the Self	Workshop on Mapping the Self: Infants, Robots, and Modeling	how babies and robots draw a map of their own body
+nvhri	Non-Verbal HRI	Workshop on Naturalistic Non-Verbal and Affective Human-Robot Interactions	robots that understand gestures, looks and feelings
+nsm	Novel Substrates & Models	Workshop on Novel Substrates and Models for the Emergence of Developmental, Learning and Cognitive Capabilities	computing with living neurons, nanotubes and other unusual materials
+smiles	SMILES	Workshop on Sensorimotor Interaction, Language and Embodiment of Symbols	how language and symbols grow out of movement and senses
+wasp	WASP	Workshop on Affective Shared Perception	how people and robots share what they see and feel
+stepp	StEPP	Workshop on Spatio-temporal Aspects of Embodied Predictive Processing	the brain as a machine that keeps guessing what comes next
+dft	Dynamic Field Theory	Workshop on Dynamic Field Theory in Developmental Science	a mathematical theory of how groups of neurons take decisions
+feelcog	FEEL-COG	Workshop on Feelings and Cognition in Robots (FEEL-COG)	the role of feelings in thinking, for people and robots
+scaffold	Scaffolding	Workshop on Understanding Scaffolding Mechanisms Better to Advance Research on (Explainable) AI	how step by step help from a teacher works, and what AI can take from it
+neurodiv	Neurodiversity of Feelings	Workshop on Neurodiversity of Cognitive Feelings	how differently people feel their own thinking
+bodyimage	Body Image	Workshop on Body Image and Cross-sensory Correspondences: Infants and Robots	how touch, sight and movement join into one picture of the body
+dvrhm	Visual Representations	Workshop on the Development of Visual Representations in Humans and Machines	how children and computers learn to see
+visprim	Visual Primates	Workshop The Visual Primates That We Are: Learning by Watching in Children and Monkeys	learning by watching others
+ncdl	NCDL	Workshop on Neuromorphic Computing for Development and Learning	chips and programs that work with short pulses, as the brain does
+trackbeh	Tracking Early Behavior	Workshop on Machine Learning for Tracking Early Behavior and Environments	programs that follow what babies do and what surrounds them
+babyrobots	Robots, Infants & Chicks	Workshop on Robots, Infants and Chicks: Embodied Learning Mechanisms in the Real World	what robots, babies and newborn chicks have in common when they learn
+alignpurp	Alignment through Purpose	Workshop on Alignment through Purpose in Autonomous Robots	robots that find their own goals but serve the purposes of people
+handsctl	Control of the Hands	Workshop on Gaining Control of the Hands for Goal-Directed Action: Development and Learning	how babies learn to use their hands and tools
+deco	DECO	Workshop on the Development of Embodied Cognition	how the body shapes learning and thinking
+nesyrob	Neuro-Symbolic Robotics	Workshop on Neuro-Symbolic Robotics in the Age of Foundational Models	robots that join neural networks with rules of logic

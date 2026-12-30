@@ -1,0 +1,13 @@
+# Non-Verbal HRI 2019, held with ICDL 2019
+# source: https://icdl-epirob2019.org/program/ (read 2026-12-30)
+# GAP: the page of the workshop names no papers.
+@session Talks and panels |
+@invited Human-Robot Interaction for Therapy and Assistance | Kerstin Dautenhahn {Kerstin Dautenhahn Dblpeexebah}
+@invited Motor Resonance, Quality of Interaction, and Their Relationship to Entrainment and Rapport | Frank Förster {Frank Förster Dblphaxjecd}
+@invited Children's Interpersonal Trust Beliefs and Trust Development in Child-Robot Interaction | Vicky Charisi {Vicky Charisi Dblpbhdxgead}
+@invited Predictive Coding Account for Emotion | Yukie Nagai {Yukie Nagai Dblpacxgegf}
+@invited Up Close and Personal: Managing Social Connection with Non-Verbal Cues | Christian Balkenius {Christian Balkenius Dblphcxdeeh}
+@invited Movement-Based Communication for Human-Robot Interaction | Alessandra Sciutti {Alessandra Sciutti Dblphjxfbd}
+@invited When and Why Kids Imitate Nonsense: Over-Imitation of Human and Robot Models in Preschoolers | Stefanie Höhl {Stefanie Höhl Dblpbhexbdhg}
+@session Organizers |
+@talk Organizing committee | Nicolás Navarro-Guerrero {Nicolás Navarro-Guerrero Dblpdgxdcgi} [organizer]; Robert Lowe {Robert Lowe Dblpgbxdej} [organizer]; Chrystopher L. Nehaniv {Chrystopher L. Nehaniv Dblpfcxfgih} [organizer]

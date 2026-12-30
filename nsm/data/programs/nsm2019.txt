@@ -1,0 +1,16 @@
+# Novel Substrates & Models 2019, held with ICDL 2019
+# source: https://www.nichele.eu/ICDL-EPIROB_NSM/ICDL-EPIROB_SNM.html (read 2026-12-30)
+Adaptive Difficulty Adjustment for Task Assignment in Online Learning Environments and Adjustment of Remembering Methods | Anis Yazidi {Anis Yazidi Dblpefxidhe}; Morten Goodwin {Morten Goodwin Dblpcixhaaa}; Hugo Lewi Hammer {Hugo Lewi Hammer Dblpaixiecj}; Asieh Abolpour Mofrad {Asieh Abolpour Mofrad Dblpbgexhjba}; Erik Arntzen {Erik Arntzen Dblpcgexccja}
+Classification of Mental Workload Levels Using EEG and Hybrid Model of Stacked Denoising Autoencoder | Zhong Yin {Zhong Yin Dblpbdhxfagf}; Jianhua Zhang {Jianhua Zhang Dblpffxcdgdye}
+Theory for Autonomous Functional Learning | Jochen Mau
+Instantaneous Mental Workload Assessment Using Wavelet-Packet Analysis and Semi-Supervised Learning Classifier | Jianhua Zhang {Jianhua Zhang Dblpffxcdgdye}; Jianrong Li {Jianrong Li Dblpgdxfhbg}; Rubin Wang {Rubin Wang Dblpidxgegg}
+Computing with Magnetic Field in Carbon Nanotube Tissue | Dragana Laketic {Dragana Laketic Dblpicxdcgd}; Gunnar Tufte {Gunnar Tufte Dblpdfxcdeb}
+Exploration and Exploitation of Computational Capabilities in In-Vitro Biological Neural Networks | Peter Aaser {Peter Aaser Dblpcahxeibf}; Ola Huse Ramstad {Ola Huse Ramstad Dblpcahxehhb}; Gunnar Tufte {Gunnar Tufte Dblpdfxcdeb}
+A General Representation of Dynamical Systems for Reservoir Computing | Sidney Pontes-Filho {Sidney Pontes-Filho Dblpccaxecij}; Anis Yazidi {Anis Yazidi Dblpefxidhe}; Jianhua Zhang {Jianhua Zhang Dblpffxcdgdye}; Hugo Lewi Hammer {Hugo Lewi Hammer Dblpaixiecj}; Gustavo B. M. Mello {Gustavo B. M. Mello Dblpceexcbcb}; Ioanna Sandvig {Ioanna Sandvig Dblpcahxeibe}; Gunnar Tufte {Gunnar Tufte Dblpdfxcdeb}; Stefano Nichele {Stefano Nichele Dblphjxifhb}
+Evaluation of the Criticality of In Vitro Neuronal Networks: Toward an Assessment of Computational Capacity | Kristine Heiney {Kristine Heiney Dblpceexcffc}; Vibeke Devold Valderhaug {Vibeke Devold Valderhaug Dblpcahxeiba}; Ioanna Sandvig {Ioanna Sandvig Dblpcahxeibe}; Axel Sandvig {Axel Sandvig Dblpcahxeidf}; Gunnar Tufte {Gunnar Tufte Dblpdfxcdeb}; Hugo Lewi Hammer {Hugo Lewi Hammer Dblpaixiecj}; Stefano Nichele {Stefano Nichele Dblphjxifhb}
+DeepTEGINN: Deep Learning Based Tools to Extract Graphs from Images of Neural Networks | Gustavo B. M. Mello {Gustavo B. M. Mello Dblpceexcbcb}; Vibeke Devold Valderhaug {Vibeke Devold Valderhaug Dblpcahxeiba}; Sidney Pontes-Filho {Sidney Pontes-Filho Dblpccaxecij}; Evi Zouganeli {Evi Zouganeli Dblpcabxdehg}; Ioanna Sandvig {Ioanna Sandvig Dblpcahxeibe}; Stefano Nichele {Stefano Nichele Dblphjxifhb}
+@session Talks and panels |
+@invited Developmental Approaches to Artificial Neural Network Models | Julian Francis Miller {Julian Francis Miller Dblpmxjulianfrancismiller}
+@invited Evolvable Neural Networks and Attractor Dynamics | Alessandro E. P. Villa {Alessandro E. P. Villa Dblpdaxfgjh}
+@session Organizers |
+@talk Organizing committee | Stefano Nichele {Stefano Nichele Dblphjxifhb} [organizer]; Jianhua Zhang {Jianhua Zhang Dblpffxcdgdye} [organizer]

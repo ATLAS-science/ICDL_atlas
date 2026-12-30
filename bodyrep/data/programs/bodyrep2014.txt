@@ -1,0 +1,5 @@
+# Body Representations 2014, held with ICDL 2014
+# source: https://doi.org/10.1109/DEVLRN.2014.6982946 (read 2026-12-30)
+# GAP: the page of the workshop names no papers.
+@session Organizers |
+@talk Organizing committee | Matej Hoffmann {Matej Hoffmann Dblpdcxiccj} [organizer]; Alessandro Roncone {Alessandro Roncone Dblpbfbxjhdg} [organizer]; Beata J. Grzyb {Beata J. Grzyb Dblpdgxfjci} [organizer]; Lorenzo Jamone {Lorenzo Jamone Dblpgexhjja} [organizer]

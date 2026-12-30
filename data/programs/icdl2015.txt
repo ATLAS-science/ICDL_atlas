@@ -1,0 +1,80 @@
+# ICDL 2015
+# source: https://dblp.org/db/conf/icdl/ (dblp XML dump https://dblp.org/xml/, read 2026-12-30)
+@session Babybot Challenge | Anne S. Warlaumont {Anne S. Warlaumont Dblpacxjhhi}; Matthew Schlesinger {Matthew Schlesinger Dblpdbxfhfd}
+U-shaped motor development emerges from Goal Babbling with intrinsic motor noise | Kenichi Narioka {Kenichi Narioka Dblpchxbabh}; Jochen J. Steil {Jochen J. Steil Dblphaxbadc}
+Using spatial representations in gesture to facilitate early word learning: A priming process model | J. Gregory Trafton {J. Gregory Trafton Dblpfbxfcga}; Anthony M. Harrison {Anthony M. Harrison Dblpfjxdghd}; Wallace E. Lawson {Wallace E. Lawson Dblpcjxcjbh}
+Babybot challenge: Motor skills | Patricia H. Shaw {Patricia H. Shaw Dblpdfxecjb}; Daniel Lewkowicz {Daniel Lewkowicz Dblpbdfxbfaf}; Alexandros Giagkos {Alexandros Giagkos Dblphbxiffg}; James Law {James Law Dblphexecjc}; Suresh Kumar {Suresh Kumar Dblpecxfjhe}; Mark H. Lee {Mark H. Lee Dblpcgxdagb}; Qiang Shen {Qiang Shen Dblpsxqiangshen}
+Motor experience alters action perception through predictive learning of sensorimotor information | Jimmy Baraglia {Jimmy Baraglia Dblpbcexaced}; Jorge Luis Copete {Jorge Luis Copete Dblpbibxaaeg}; Yukie Nagai {Yukie Nagai Dblpacxgegf}; Minoru Asada {Minoru Asada Dblpabxbdja}
+The sequential organization of movement is critical to the development of reaching: A neural dynamics account | Stephan K. U. Zibner {Stephan K. U. Zibner Dblpdgxjiaf}; Jan Tekülve {Jan Tekülve Dblpbibxaehc}; Gregor Schöner {Gregor Schöner Dblpsxgregorschoner}
+@session Oral Session 5 | Minoru Asada {Minoru Asada Dblpabxbdja}
+The effects of learning and retrieval contexts on cross-situational word learning | Chi-hsin Chen {Chi-hsin Chen Dblpbibxacgj}; Chen Yu {Chen Yu Dblpjixeidjyb}
+Seeing [u] aids vocal learning: Babbling and imitation of vowels using a 3D vocal tract model, reinforcement learning, and reservoir computing | Max Murakami {Max Murakami Dblpbibxabch}; Bernd J. Kröger {Bernd J. Kröger Dblpaexgdej}; Peter Birkholz {Peter Birkholz Dblpiaxbigh}; Jochen Triesch {Jochen Triesch Dblpcexcjbi}
+Incremental grounded language learning in robot-robot interactions - Examples from spatial language | Michael Spranger {Michael Spranger Dblpdbxfidg}
+@session Oral Session 6 | Clément Moulin-Frier {Clément Moulin-Frier Dblpbcexacca}
+Active learning of local predictable representations with artificial curiosity | Mathieu Lefort {Mathieu Lefort Dblpjhxjhdg}; Alexander Gepperth {Alexander Gepperth Dblpafxbbbgg}
+Enhancing agent safety through autonomous environment adaptation | Benjamin Rosman {Benjamin Rosman Dblpefxefjb}; Bradley Hayes {Bradley Hayes Dblpbcgxjghe}; Brian Scassellati {Brian Scassellati Dblpdcxibi}
+Active learning strategies and active control of complexity growth in naming games | William Schueller {William Schueller Dblpbiaxjjgc}; Pierre-Yves Oudeyer {Pierre-Yves Oudeyer Dblpddxffbd}
+@session Poster Session 1 |
+Mastering human-robot interaction control techniques using Chinese Tai Chi Chuan: Mutual learning, intention detection, impedance adaptation, and force borrowing | Ker-Jiun Wang {Ker-Jiun Wang Dblpbfjxadef}; Mingui Sun {Mingui Sun Dblpfixcejj}; Lan Zhang {Lan Zhang Dblpfexchfc}; Zhi-Hong Mao {Zhi-Hong Mao Dblpgaxeagd}
+To hear and to hold: Maternal naming and infant object exploration | Lucas Chang {Lucas Chang Dblpbaxjfje}; Kaya de Barbaro {Kaya de Barbaro Dblpbcexacff}; Gedeon O. Deák {Gedeon O. Deák Dblpbexeiff}
+Robotic framework with multi-modal perception for physio-musical interactive therapy for children with autism | Chung Hyuk Park {Chung Hyuk Park Dblpdfxfjbi}; Myounghoon Jeon {Myounghoon Jeon Dblpcexhfcb}; Ayanna M. Howard {Ayanna M. Howard Dblpbbxdjj}
+Cross-situational noun and adjective learning in an interactive scenario | Yuxin Chen {Yuxin Chen Dblpbbxfbcdyf}; David Filliat {David Filliat Dblpbdxfcij}
+A learning model for essentialist concepts | Iris Oved {Iris Oved Dblpabxcch}; Shaun Nichols {Shaun Nichols Dblpjgxdfgg}; David Barner {David Barner Dblpbbfxfbah}
+The developing sense of agency: Implications from cognitive phenomenology | Lorijn Zaadnoordijk {Lorijn Zaadnoordijk Dblpbhgxadba}; Sabine Hunnius {Sabine Hunnius Dblpbbhxaijj}; Marlene Meyer {Marlene Meyer Dblpbegxegjc}; Johan Kwisthout {Johan Kwisthout Dblpbexejbi}; Iris van Rooij {Iris van Rooij Dblpeexgbaa}
+Cross-domain and within-domain synaptic maintenance for autonomous development of visual areas | Qian Guo {Qian Guo Dblpccxccccye}; Xiaofeng Wu {Xiaofeng Wu Dblpgcxdecg}; Juyang Weng {Juyang Weng Dblpwxjuyangweng}
+Diversity-driven selection of exploration strategies in multi-armed bandits | Fabien C. Y. Benureau {Fabien C. Y. Benureau Dblpbiaxadci}; Pierre-Yves Oudeyer {Pierre-Yves Oudeyer Dblpddxffbd}
+Developing neural networks with neurons competing for survival | Zhen Peng {Zhen Peng Dblpfixgbjhye}; Daniel A. Braun {Daniel A. Braun Dblpdexggeg}
+Effect of exploratory perturbation on the formation of kinematic synergies in Goal Babbling | Kenichi Narioka {Kenichi Narioka Dblpchxbabh}; René Felix Reinhart {René Felix Reinhart Dblpegxiddi}; Jochen Jakob Steil {Jochen J. Steil Dblphaxbadc}
+Representations of body schemas for infant robot development | Patricia H. Shaw {Patricia H. Shaw Dblpdfxecjb}; James Law {James Law Dblphexecjc}; Mark H. Lee {Mark H. Lee Dblpcgxdagb}
+Use of speech and motion cues for bootstrapping complex action learning in iCub | Emre Ugur {Emre Ugur Dblpcfxgfjg}; Jimmy Baraglia {Jimmy Baraglia Dblpbcexaced}; Lars Schillingmann {Lars Schillingmann Dblpeexgfhf}; Yukie Nagai {Yukie Nagai Dblpacxgegf}
+Infants gaze pattern analyzing using contrast entropy minimization | Ali Mahdi {Ali Mahdi Dblpbibxababyc}; Matthew Schlesinger {Matthew Schlesinger Dblpdbxfhfd}; Dima Amso {Dima Amso Dblpbcbxijcd}; Jun Qin {Jun Qin Dblpdgxciee}
+Active maintenance of binocular correspondence leads to orientation alignment of visual receptive fields | Thusitha N. Chandrapala {Thusitha N. Chandrapala Dblpbcbxbgii}; Bertram E. Shi {Bertram E. Shi Dblpdhxfgca}; Jochen Triesch {Jochen Triesch Dblpcexcjbi}
+Reinforcement learning and instance-based learning approaches to modeling human decision making in a prognostic foraging task | Suhas E. Chelian {Suhas E. Chelian Dblphaxjfbc}; Jaehyon Paik {Jaehyon Paik Dblpgaxjfbc}; Peter Pirolli {Peter Pirolli Dblpigxdfdj}; Christian Lebiere {Christian Lebiere Dblpfhxceb}; Rajan Bhattacharyya {Rajan Bhattacharyya Dblpbhxbbaij}
+The SB-ST decomposition in the study of Developmental Coordination Disorder | Leonardo Claudino {Leonardo Claudino Dblpeixciha}; Jane E. Clark {Jane E. Clark Dblpgfxbbdjf}; Yiannis Aloimonos {Yiannis Aloimonos Dblpaxyiannisaloimonos}
+@session Poster Session 2 |
+COSMO, a Bayesian computational model of speech communication: Assessing the role of sensory vs. motor knowledge in speech perception | Marie-Lou Barnaud {Marie-Lou Barnaud Dblpbibxaefd}; Julien Diard {Julien Diard Dblpafxgf}; Pierre Bessière {Pierre Bessière Dblpgcxfhdc}; Jean-Luc Schwartz {Jean-Luc Schwartz Dblpejxbaef}
+A neurorobotic model of learning to shake a rattle | Forrest Yeh {Forrest Yeh Dblpbibxacfh}; Anne S. Warlaumont {Anne S. Warlaumont Dblpacxjhhi}; YangQuan Chen {YangQuan Chen Dblpihxgjij}; Timothy M. Shea {Timothy M. Shea Dblpbibxacfi}; Brandon Stark {Brandon Stark Dblpbcdxaijc}
+Cognitive robotics for the modelling of cognitive dysfunctions: A study on unilateral spatial neglect | Daniela Conti {Daniela Conti Dblpbhbxfhja}; Santo Di Nuovo {Santo Di Nuovo Dblpihxcbfh}; Alessandro G. Di Nuovo {Alessandro G. Di Nuovo Dblpiaxcjfa}
+Comparison of absolute and relative strategies to encode sensorimotor transformations in tool-use | Raphael Braud {Raphael Braud Dblpbcexaceg}; Alexandre Pitti {Alexandre Pitti Dblpdcxfdff}; Philippe Gaussier {Philippe Gaussier Dblpgjxbijg}
+A generative-discriminative learning model for noisy information fusion | Thomas Hecht {Thomas Hecht Dblpbeexehae}; Alexander Gepperth {Alexander Gepperth Dblpafxbbbgg}
+Which criteria for autonomously shifting between goal-directed and habitual behaviors in robots? | Erwan Renaudo {Erwan Renaudo Dblpbeixfaah}; Benoît Girard {Benoît Girard Dblpccxeffc}; Raja Chatila {Raja Chatila Dblpgjxgaif}; Mehdi Khamassi {Mehdi Khamassi Dblpecxbjbg}
+A Bayesian approach towards affordance learning in artificial agents | Francesca Stramandinoli {Francesca Stramandinoli Dblpifxhjgg}; Vadim Tikhanoff {Vadim Tikhanoff Dblpbdxefha}; Ugo Pattacini {Ugo Pattacini Dblpdjxjjbb}; Francesco Nori {Francesco Nori Dblpcbxdcja}
+The dynamics of idealized attention in complex learning environments | Madeline Pelz {Madeline Pelz Dblpbibxadie}; Steven T. Piantadosi {Steven T. Piantadosi Dblpiaxjjcf}; Celeste Kidd {Celeste Kidd Dblpbhgxaccb}
+Learning to pick up objects through active exploration | John Oberlin {John Oberlin Dblpbhixdhbc}; Stefanie Tellex {Stefanie Tellex Dblpfaxdbej}
+A biologically inspired approach to learning spatio-temporal patterns | Banafsheh Rekabdar {Banafsheh Rekabdar Dblpefxbbbij}; Monica N. Nicolescu {Monica N. Nicolescu Dblpdixehig}; Mircea Nicolescu {Mircea Nicolescu Dblpihxece}; Richard Kelley {Richard Kelley Dblpbdxgheg}
+Adaptive joint trajectory generator based on a chaotic recurrent neural network | Michele Folgheraiter {Michele Folgheraiter Dblphcxgahi}; Nazgul Tazhigaliyeva {Nazgul Tazhigaliyeva Dblpbiaxjjji}; Aibek S. Niyetkaliyev {Aibek S. Niyetkaliyev Dblpbiaxjjhj}
+Towards hierarchical curiosity-driven exploration of sensorimotor models | Sébastien Forestier {Sébastien Forestier Dblpbffxfjbg}; Pierre-Yves Oudeyer {Pierre-Yves Oudeyer Dblpddxffbd}
+First steps towards the development of the sense of object permanence in robots | Sarah Bechtle {Sarah Bechtle Dblpbiaxjjgg}; Guido Schillaci {Guido Schillaci Dblpfixhjea}; Verena V. Hafner {Verena V. Hafner Dblpddxfdef}
+Grounding object perception in a naive agent's sensorimotor experience | Alban Laflaquière {Alban Laflaquière Dblpbcdxgjaa}; Nikolas Hemion {Nikolas Hemion Dblpbibxadhh}
+Biologically inspired incremental learning for high-dimensional spaces | Alexander Gepperth {Alexander Gepperth Dblpafxbbbgg}; Thomas Hecht {Thomas Hecht Dblpbeexehae}; Mathieu Lefort {Mathieu Lefort Dblpjhxjhdg}; Ursula Körner {Ursula Körner Dblpafxbdf}
+Biological and simulated neuronal networks show similar competence on a visual tracking task | Abraham Shultz {Abraham Shultz Dblpeexbbafb}; Sangmook Lee {Sangmook Lee Dblpbibxacje}; Thomas B. Shea {Thomas B. Shea Dblpbibxaceb}; Holly A. Yanco {Holly A. Yanco Dblpcgxgfde}
+@session Oral Session 4 | Michael Spranger {Michael Spranger Dblpdbxfidg}
+Autonomous development of turn-taking behaviors in agent populations: A computational study | Clément Moulin-Frier {Clément Moulin-Frier Dblpbcexacca}; Martí Sánchez-Fibla {Martí Sánchez-Fibla Dblpbdxhjjb}; Paul F. M. J. Verschure {Paul F. M. J. Verschure Dblpafxdjgi}
+Development of compositional and contextual communication of robots by using the multiple timescales dynamic neural network | Gibeom Park {Gibeom Park Dblpbfjxeihj}; Jun Tani {Jun Tani Dblpfjxffji}
+When and where do infants follow gaze? | Gedeon O. Deák {Gedeon O. Deák Dblpbexeiff}
+@session Oral Session 8 | Benjamin Rosman {Benjamin Rosman Dblpefxefjb}
+A Deep Learning Neural Network for Number Cognition: A bi-cultural study with the iCub | Alessandro G. Di Nuovo {Alessandro G. Di Nuovo Dblpiaxcjfa}; Vivian M. De La Cruz {Vivian De la Cruz Dblpbbixejij}; Angelo Cangelosi {Angelo Cangelosi Dblphjxeeea}
+Acquisition of viewpoint representation in imitative learning from own sensory-motor experiences | Ryoichi Nakajo {Ryoichi Nakajo Dblpbibxaabd}; Shingo Murata {Shingo Murata Dblpbchxaiag}; Hiroaki Arie {Hiroaki Arie Dblpiixdbgi}; Tetsuya Ogata {Tetsuya Ogata Dblpdixbgfi}
+What are goals? And if so, how many? | Matthias Rolf {Matthias Rolf Dblpgbxiffg}; Minoru Asada {Minoru Asada Dblpabxbdja}
+@session Oral Session 3 | Matthias Rolf {Matthias Rolf Dblpgbxiffg}
+Do infants' gaze sequences predict their looking time? Testing the sequential-learnability model | Matthew Schlesinger {Matthew Schlesinger Dblpdbxfhfd}; Scott P. Johnson {Scott P. Johnson Dblpgexhccf}; Dima Amso {Dima Amso Dblpbcbxijcd}
+The neural dynamics of goal-directed arm movements: A developmental perspective | Stephan K. U. Zibner {Stephan K. U. Zibner Dblpdgxjiaf}; Jan Tekülve {Jan Tekülve Dblpbibxaehc}; Gregor Schöner {Gregor Schöner Dblpsxgregorschoner}
+Goal-directed learning of hand-eye coordination in a humanoid robot | Mathias Schmerling {Mathias Schmerling Dblpbibxabbj}; Guido Schillaci {Guido Schillaci Dblpfixhjea}; Verena V. Hafner {Verena V. Hafner Dblpddxfdef}
+@session Oral Session 2 | Yukie Nagai {Yukie Nagai Dblpacxgegf}
+What accounts for developmental shifts in optic flow sensitivity? | Rick O. Gilmore {Rick O. Gilmore Dblpbcexacgg}; Florian Raudies {Florian Raudies Dblphixbhcf}; Swapnaa Jayaraman {Swapnaa Jayaraman Dblpjcxdbge}
+The role of contrast sensitivity in the development of binocular vision: A computational study | Alexander Priamikov {Alexander Priamikov Dblpbibxaegd}; Vikram Narayan {Vikram Narayan Dblpbibxabbg}; Bertram E. Shi {Bertram E. Shi Dblpdhxfgca}; Jochen Triesch {Jochen Triesch Dblpcexcjbi}
+Modeling infant visual preference as perceptual oscillation | Benjamin Balas {Benjamin Balas Dblpbgixfbae}; Lisa M. Oakes {Lisa M. Oakes Dblpbcexacgi}
+@session Oral Session 7 | Anne S. Warlaumont {Anne S. Warlaumont Dblpacxjhhi}
+Designing a socially assistive robot for personalized number concepts learning in preschool children | Caitlyn Clabaugh {Caitlyn Clabaugh Dblpbibxaebf}; Gisele Ragusa {Gisele Ragusa Dblpfbxbbajj}; Fei Sha {Fei Sha Dblpbdxdgab}; Maja J. Mataric {Maja J. Mataric Dblpdhxfcbg}
+The development of cooperation in evolving populations through social importance | Pedro Sequeira {Pedro Sequeira Dblphjxeide}; Samuel Mascarenhas {Samuel Mascarenhas Dblphgxhbbh}; Francisco S. Melo {Francisco S. Melo Dblpigxidj}; Ana Paiva {Ana Paiva Dblpjcxfibj}
+Predictive learning with uncertainty estimation for modeling infants' cognitive development with caregivers: A neurorobotics experiment | Shingo Murata {Shingo Murata Dblpbchxaiag}; Saki Tomioka {Saki Tomioka Dblpbibxaaia}; Ryoichi Nakajo {Ryoichi Nakajo Dblpbibxaabd}; Tatsuro Yamada {Tatsuro Yamada Dblpbhdxfjdi}; Hiroaki Arie {Hiroaki Arie Dblpiixdbgi}; Tetsuya Ogata {Tetsuya Ogata Dblpdixbgfi}; Shigeki Sugano {Shigeki Sugano Dblpdgxdbgf}
+@session Oral Session 1 | Gedeon Deák {Gedeon O. Deák Dblpbexeiff}
+Exploration strategies for incremental learning of object-based visual saliency | Céline Craye {Céline Craye Dblpbdaxgbjg}; David Filliat {David Filliat Dblpbdxfcij}; Jean-Francois Goudou {Jean-Francois Goudou Dblpbibxadbh}
+A neural network model of curiosity-driven infant categorization | Katherine E. Twomey {Katherine E. Twomey Dblpbhgxdadc}; Gert Westermann {Gert Westermann Dblpfhxbggd}
+Bootstrapping interactions with objects from raw sensorimotor data: A novelty search based approach | Carlos Maestre {Carlos Maestre Dblpbibxaahd}; Antoine Cully {Antoine Cully Dblpbcgxfaji}; Christophe Gonzales {Christophe Gonzales Dblpecxfidj}; Stéphane Doncieux {Stéphane Doncieux Dblpcixbfge}
+@session Keynotes | Thomas Serre {Thomas Serre Dblpcaxdfi}; Angelo Cangelosi {Angelo Cangelosi Dblphjxeeea}; David M. Sobel {David M. Sobel Dblpgdxcfcj}
+@keynote The Developmental Neuromechanics of Primate Communication | Asif A. Ghazanfar {Asif A. Ghazanfar Dblpbgxbajjh}
+@keynote How Can I Help You? Challenges in Designing, Implementing and Evaluating Companion Robots | Kerstin Dautenhahn {Kerstin Dautenhahn Dblpeexebah}
+@keynote Riding the Wave: Event Processing as Predictability Monitoring | Dare A. Baldwin {Dare Baldwin Dblphjxjiia}
+@session Tutorials |
+@talk Introduction to Brains as Emergent Turing Machines | Juyang Weng {Juyang Weng Dblpwxjuyangweng}

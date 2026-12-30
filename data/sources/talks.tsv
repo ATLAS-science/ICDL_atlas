@@ -1,0 +1,101 @@
+# year	kind	title	people. From the programmes and web sites of the conferences (listed in tools/import_dblp.py) and the books (read 2026-12-30).
+2002	tutorial	Cortical Development and Learning during Vision, Recognition, and Action	Stephen Grossberg#29/435
+2002	tutorial	Mental Development for Robots	Juyang Weng#w/JuyangWeng
+2004	tutorial	Developmental Psychology	Leslie J. Carver#;Gedeon Deák#14/4855
+2004	tutorial	Machine Learning	Sanjoy Dasgupta#34/5967
+2004	tutorial	Neuroscience	Irene Merzlyak#
+2004	tutorial	Autonomous Mental Development	Juyang Weng#w/JuyangWeng
+2004	invited	Learning from the Birds and Bees	Terrence J. Sejnowski#26/2197
+2004	invited	On Learning in Embodied Systems	Dana H. Ballard#68/6429
+2004	invited	A Complementary Learning Systems View of the Development of Causal and Conceptual Abilities	James L. McClelland#49/5831
+2004	invited	Inside the Autistic Frontal Lobe	Eric Courchesne#86/3466
+2004	invited	The Incredibly Plastic Brain: Most Cell Types Are Involved in Developmental Adaptation and Learning	William T. Greenough#
+2004	invited	Enhanced Red/Green Color Input to Motion Processing in Infancy: Evidence for Increasing Dissociation of Color and Motion Information during Development	Karen Dobkins#94/8273
+2007	keynote	Keynote by Kerstin Dautenhahn	Kerstin Dautenhahn#44/4107
+2007	keynote	Keynote by Atsushi Iriki	Atsushi Iriki#41/8256
+2007	keynote	Keynote by Mark H. Johnson	Mark H. Johnson#55/2959
+2007	keynote	Keynote by Thomas R. Shultz	Thomas R. Shultz#73/1377
+2008	keynote	Plenary talk by Richard N. Aslin	Richard N. Aslin#39/4645
+2008	keynote	Plenary talk by Terry L. Jernigan	Terry L. Jernigan#68/9680
+2008	keynote	Plenary talk by Andrew Y. Ng	Andrew Y. Ng#n/AndrewYNg
+2010	keynote	Cognitive Development and the iCub Humanoid Robot	David Vernon#69/5393
+2010	keynote	The Developmental Discovery and Organization of Environmental Affordances	Roderic A. Grupen#g/RodericAGrupen
+2010	keynote	Core Capacities for Cooperation: Examples from Human Children and Chimpanzees	Felix Warneken#05/7940
+2010	keynote	Sharks Attack Humans, But Most Sharks Don't Attack Humans: Learning to Express Generalizations in Language	Susan A. Gelman#69/8698
+2011	keynote	Keynote by Andrew G. Barto	Andrew G. Barto#a/AndrewGBarto
+2011	keynote	Keynote by Jean Mandler	Jean Mandler#36/11270
+2011	keynote	Keynote by Erin M. Schuman	Erin M. Schuman#
+2011	keynote	Keynote by Michael Tomasello	Michael Tomasello#84/174
+2013	keynote	Shaping Concepts in the Dynamics of Recurrent Neural Networks	Herbert Jaeger#25/6395
+2013	keynote	Cultural Variability in Adult Speech to Children: How Does It Matter?	Anne Fernald#176/4479
+2013	keynote	Simulating Human Fetal Development	Yasuo Kuniyoshi#42/4337
+2013	keynote	Classes of Mathematical Modeling for Brain Dynamics	Ichiro Tsuda#54/2652
+2013	tutorial	Introduction to Computational Brain-Mind	Juyang Weng#w/JuyangWeng
+2013	tutorial	Language Acquisition and the Influence of Action Learning	Katrin Solveig Lohan#75/11050;Katharina J. Rohlfing#79/6049;Angelo Cangelosi#79/4440;Lars Schillingmann#44/6575;Giorgio Metta#33/5342
+2013	tutorial	Action-Perception Cycles: Neuro-Dynamic Modeling and Robotics Experiments	Jun Tani#59/5598
+2014	keynote	Keynote by Harold Bekkering	Harold Bekkering#58/1259
+2014	keynote	Keynote by Yiannis Aloimonos	Yiannis Aloimonos#a/YiannisAloimonos
+2014	keynote	The Evolutionary Origins of Human Cognition Viewed from the Study of Chimpanzees	Tetsuro Matsuzawa#175/0844
+2014	keynote	Grasping Intentions from Movement	Cristina Becchio#10/8267
+2014	tutorial	Tutorial on Compositionality and Self-Organization in Cognitive Minds: Dynamic Neural Network Models and Robotics Experiments	Jun Tani#59/5598
+2014	tutorial	Dynamic Field Theory: Conceptual Foundations and Applications to Neuronally Inspired Cognitive and Developmental Robotics	Yulia Sandamirskaya#75/3481;Sebastian Schneegans#24/3449;Gregor Schöner#s/GregorSchoner
+2015	keynote	The Developmental Neuromechanics of Primate Communication	Asif A. Ghazanfar#16/10997
+2015	keynote	How Can I Help You? Challenges in Designing, Implementing and Evaluating Companion Robots	Kerstin Dautenhahn#44/4107
+2015	keynote	Riding the Wave: Event Processing as Predictability Monitoring	Dare A. Baldwin#79/9880
+2015	tutorial	Introduction to Brains as Emergent Turing Machines	Juyang Weng#w/JuyangWeng
+2016	keynote	Keynote by Tamim Asfour	Tamim Asfour#34/6686
+2016	keynote	Keynote by Karl J. Friston	Karl J. Friston#92/848
+2016	keynote	Keynote by Julie Grèzes	Julie Grèzes#50/11403
+2016	keynote	Keynote by Tony J. Prescott	Tony J. Prescott#95/5797
+2016	keynote	Keynote by Daniela Corbetta	Daniela Corbetta#353/8389
+2017	keynote	On the Compositionality, Timing and Coordination of Complex Movements	Tamar Flash#65/4608
+2017	keynote	A Computational Abstraction of Development: Embodiment, Action, and Cognitive Structure	Roderic A. Grupen#g/RodericAGrupen
+2017	keynote	Quantitative Modeling of CNS Arousal Systems	Donald Pfaff#36/9635
+2017	keynote	On Tools, Traps, and Tubes: How Apes Solve Problems	Josep Call#78/2098
+2017	tutorial	Smart Chemical Robots: Curious Robotic Assistants as Tools for the Exploration of Complex Physicochemical Systems in the Real World	Jonathan Grizou#149/1322;Laurie J. Points#207/4715;Leroy Cronin#57/9648
+2018	keynote	Developmental Theories of AI	Oliver Brock#b/OliverBrock
+2018	keynote	What Can We Further Learn from the Brain for AI and Robotics?	Kenji Doya#00/100
+2018	keynote	Embodiment and Human Development	Peter J. Marshall#65/8797
+2018	keynote	AI x Robotics in Sony	Masahiro Fujita#56/1768-2
+2019	keynote	Keynote by Aude Billard	Aude Billard#82/4903
+2019	keynote	Keynote by Hod Lipson	Hod Lipson#l/HodLipson
+2019	keynote	Keynote by Michael J. Frank	Michael J. Frank#33/2026
+2019	keynote	Keynote by Stefanie Höhl	Stefanie Höhl#174/1376
+2020	keynote	Understanding Variation in Affective Experience Using Physiology	Karen S. Quigley#198/7710
+2020	keynote	Socially Assistive Robotics Right Now: The Need for Personalized Embodied Systems for In-Home Support of Health, Wellness, Education, and Training	Maja J. Mataric#37/5216
+2020	invited	Epigenesis of Social Intelligence: Twenty-Year Research Since EpiRob 2001	Hideki Kozima#95/6186
+2020	invited	What Are Intrinsic Motivations? A Biological and Robotics Perspective	Gianluca Baldassarre#58/3851
+2020	tutorial	Bayesian Optimization	Sinnu Susan Thomas#150/8501
+2020	tutorial	Emergent Universal Turing Machines in Developmental Networks: Vision, Audition, Natural Languages, APFGP and Conscious AI	Juyang Weng#w/JuyangWeng
+2021	keynote	Keynote by Zhengyou Zhang	Zhengyou Zhang#73/5043
+2021	keynote	Keynote by Jun Tani	Jun Tani#59/5598
+2021	keynote	Keynote by Dana Kulic	Dana Kulic#07/3042
+2021	keynote	Keynote by Malinda Carpenter	Malinda Carpenter#176/1730
+2021	keynote	Keynote by Takayuki Nagai	Takayuki Nagai#09/1646
+2022	keynote	From Beast Machines to Dreamachines	Anil K. Seth#36/1788
+2022	keynote	Modeling the Learning Circuits of the Insect Brain	Barbara Webb#74/2982
+2022	keynote	The Transformative Power of Modern AI Methods	Raia Hadsell#98/5136
+2022	keynote	Towards a Conscious Machine	Ryota Kanai#60/8699
+2022	keynote	The Neuroscience of Affective Touch: From Basic Mechanisms to Tactile Emoticons	Aikaterini Fotopoulou#237/4499
+2022	keynote	The Mind of a Bee	Lars Chittka#155/2486
+2022	keynote	Understanding and Modeling Object Affordances with Cognitive Robotics	José Santos-Victor#11/1265
+2022	tutorial	Rhythm in Development and Learning, Comparing Humans and Technology	Jim Tørresen#06/2570
+2022	tutorial	Conscious Learning by Developmental Networks	Juyang Weng#w/JuyangWeng
+2024	keynote	Robot Learning, with Inspiration from Child Development	Jitendra Malik#58/2944
+2024	tutorial	Best Practices for Collecting and Analyzing Cardiorespiratory Data in the Lab and in the Home	Jeremy I. Borjon#234/4830;Jessica Bradshaw#165/5377;Julia Yurkovic-Harding#384/7959;Samuel M. Harding#453/2485;Manash Sahoo#;Drew H. Abney#176/0297
+2024	tutorial	Typical and Atypical Development of Neurorobots Based on Free Energy Principle	Jun Tani#59/5598;Yuichi Yamashita#02/6219
+2025	keynote	Learning Manipulation Skills from Instructional Videos	Josef Sivic#71/5006
+2025	keynote	Caregiver-Child Interaction: Physiological and Behavioral Dynamics	Masako Myowa-Yamakoshi#124/0225
+2025	keynote	Interactions between Space and Multimodal Language	Tilbe Göksun#118/0121
+2025	keynote	Neurorobotics: Connecting the Brain, Body and Environment	Jeffrey L. Krichmar#34/6029
+2025	keynote	Structure and Function in Developmental Robotics	Giulio Sandini#54/672
+2025	tutorial	Programming a BabyBot: Cognitive Architectures Foundations for a Newborn Robot	Eduardo Camargo#338/5309;Leonardo de Lellis Rossi#284/7299;Paula Dornhofer Paro Costa#40/10223;Ricardo Ribeiro Gudwin#20/6092;Esther Luna Colombini#63/6586
+2026	keynote	Generative Brain Decoding: Reconstructing the Landscape of Subjective Experience	Yukiyasu Kamitani#89/3074
+2026	keynote	Leveraging Naturalistic Neuroimaging to Explore Interactions: From Human Development to Robot-Mediated Communication	Yasuyo Minagawa#73/8272
+2026	keynote	Why Learning Requires Acting: Lessons from Toddler Development and Active Inference	Tim Verbelen#71/8853
+2026	keynote	Intrinsic Motivation and Model-Based RL	Georg Martius#47/2706
+2026	keynote	Understanding Early Human Development through the Parent-Child Interactome	Victoria Leong#158/4300
+2026	invited	From Developing Minds to Developing Societies: Embodiment, Ethics, and the Emergence of Human-Robot Co-Presence	Minoru Asada#01/1390
+2026	panel	Special Session: From Developing Minds to Developing Societies	Yukie Nagai [moderator]#02/6465;Minoru Asada#01/1390;Tadahiro Taniguchi#25/4674;Katharina J. Rohlfing#79/6049;Chen Yu#98/4839-1
+2026	tutorial	BabyVLM: Democratizing Research on the Pretraining of Vision Large Language Models	Wenqi Wang#;Max Whitton#424/4983;Boqing Gong#29/7457;Michael C. Frank#51/9014
+2026	tutorial	Digital Brain with Predictive-Coding-Inspired Variational RNN: Multiscale Neural Dynamics, Data Assimilation, and Virtual Interventions	Jun Tani#59/5598;Hayato Idei#217/3800;Yuichi Yamashita#02/6219

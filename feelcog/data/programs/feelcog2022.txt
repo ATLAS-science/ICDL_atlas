@@ -1,0 +1,9 @@
+# FEEL-COG 2022, held with ICDL 2022
+# source: https://icdl2022.qmul.ac.uk/ (read 2026-12-30)
+Embodied Emergent Emotions in Cognitive Robots | L. Carminatti
+Sensing Others: A Walk in the Park? | Till Kastendieck
+@session Talks and panels |
+@invited The Influence of Emotions in Humanoid Behavior and for the Development of a Robotic Self | Lorenzo Cominelli {Lorenzo Cominelli Dblpbeixejjd}
+@invited Who Is Afraid of Non-Universal (Deep Learned) Facial Perception? | Pablo V. A. Barros {Pablo V. A. Barros Dblpbcjxccig}
+@session Organizers |
+@talk Organizing committee | Ana Tanevska {Ana Tanevska Dblpcbfxiidj} [organizer]; Lola Cañamero {Lola Cañamero Dblpjixijh} [organizer]

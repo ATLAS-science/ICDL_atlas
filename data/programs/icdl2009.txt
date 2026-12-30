@@ -1,0 +1,45 @@
+# ICDL 2009
+# source: https://www.crossref.org/ (the publisher's records of the proceedings, read 2026-12-30)
+# 40 works that dblp lacks: data/sources/extra.tsv
+# GAP: no sessions (no programme with their names is open).
+# GAP: no session chairs.
+Cultural differences in relational knowledge | Megumi Kuwabara {Megumi Kuwabara Dblpacxcacc}; Linda B. Smith {Linda B. Smith Dblpicxgdbc}
+Development process of functional hierarchy for actions and motor imagery | Ryunosuke Nishimoto {Ryunosuke Nishimoto Dblpafxddeb}; Jun Tani {Jun Tani Dblpfjxffji}
+Learning to deal with objects | Maria Malfaz {Maria Malfaz Dblpbfxfjd}; Miguel A. Salichs {Miguel Ángel Salichs Dblpbcxcadi}
+Learning and use of sensorimotor schemata maps | Claudius Glaser {Claudius Glaser Dblpgdxedji}; Frank Joublin {Frank Joublin Dblpjhxdeef}; Christian Goerick {Christian Goerick Dblpdjxfdcj}
+Learning and performing place-based mobile manipulation | Freek Stulp {Freek Stulp Dblphdxehi}; Andreas Fedrizzi {Andreas Fedrizzi Dblpicxhhed}; Michael Beetz {Michael Beetz Dblpbxmichaelbeetz}
+Compact models of human reaching motions for robotic control in everyday manipulation tasks | Freek Stulp {Freek Stulp Dblphdxehi}; Ingo Kresse {Ingo Kresse Dblpdixicgi}; Alexis Maldonado {Alexis Maldonado Dblpefxfgdd}; Federico Ruiz; Andreas Fedrizzi {Andreas Fedrizzi Dblpicxhhed}; Michael Beetz {Michael Beetz Dblpbxmichaelbeetz}
+Pulse discrete cosine transform for saliency-based visual attention | Ying Yu {Ying Yu Dblpbdxccch}; Bin Wang {Bin Wang Dblpbdxbijiyi}; Liming Zhang {Liming Zhang Dblpggxgabbyb}
+Surprise-based developmental learning and experimental results on robots | Nadeesha Ranasinghe {Nadeesha Ranasinghe Dblpedxgia}; Wei-Min Shen {Wei-Min Shen Dblpbcxbee}
+Robotic hand-eye coordination without global reference: A biologically inspired learning scheme | Martin Hulse {Martin Hulse Dblpjhxgbg}; Sebastian McBrid; Mark Lee {Mark H. Lee Dblpcgxdagb}
+A theoretical framework for transfer of knowledge across modalities in artificial and biological systems | Francesco Orabona {Francesco Orabona Dblpiaxdhja}; Barbara Caputo {Barbara Caputo Dblpaexhadi}; Antje Fillbrandt {Antje Fillbrandt Dblpbdexbhie}; Frank W. Ohl {Frank W. Ohl Dblpehxfefc}
+People modify their tutoring behavior in robot-directed interaction for action learning | Anna-Lisa Vollmer {Anna-Lisa Vollmer Dblpagxedeb}; Katrin Solveig Lohan {Katrin Solveig Lohan Dblphfxbbafa}; Kerstin Fischer {Kerstin Fischer Dblpfdxghh}; Yukie Nagai {Yukie Nagai Dblpacxgegf}; Karola Pitsch {Karola Pitsch Dblpddxgghg}; Jannik Fritsch {Jannik Fritsch Dblpdbxgfbb}; Katharina J. Rohlfing {Katharina J. Rohlfing Dblphjxgaej}; Britta Wredek
+From bottom-Up visual attention to robot action learning | Yukie Nagai {Yukie Nagai Dblpacxgegf}
+Fuzzy-GIST for emotion recognition in natural scene images | Qing Zhang; Minho Le
+Robot navigation and manipulation based on a predictive associative memory | Sascha Jockel {Sascha Jockel Dblpefxfhbd}; Mateus Mendes {Mateus Mendes Dblpbbjxiffdyb}; Jianwei Zhang {Jianwei Zhang Dblpzxjianweizhangb}; A. Paulo Coimbra {A. Paulo Coimbra Dblpjcxcecg}; Manuel Crisostomo {Manuel Crisostomo Dblpdhxbbce}
+Learning object-specific grasp affordance densities | Renaud Detry {Renaud Detry Dblpdbxfjhh}; Emre Baseski {Emre Baseski Dblphbxfddi}; Mila Popovic {Mila Popovic Dblpgbxhdhh}; Younes Touati {Younes Touati Dblpcjhxiggb}; Norbert Krüger {Norbert Krüger Dblpcdxgiea}; Oliver Kroemer {Oliver Kroemer Dblpaexhhed}; Jan Peters {Jan Peters Dblppxjanpetersb}; Justus Piater {Justus H. Piater Dblppxjustushpiater}
+Creating novel goal-directed actions using chaotic dynamics | Hiroaki Arie {Hiroaki Arie Dblpiixdbgi}; Tetsuro Endo {Tetsuro Endo Dblpiexib}; Takafumi Arakaki {Takafumi Arakaki Dblphgxbbbjg}; Shigeki Sugano {Shigeki Sugano Dblpdgxdbgf}; Jun Tani {Jun Tani Dblpfjxffji}
+Efficient exploration and learning of whole body kinematics | Matthias Rolf {Matthias Rolf Dblpgbxiffg}; Jochen J. Steil {Jochen J. Steil Dblphaxbadc}; Michael Gienger {Michael Gienger Dblpcbxbje}
+Towards a computational model of Acoustic Packaging | Lars Schillingmann {Lars Schillingmann Dblpeexgfhf}; Britta Wrede {Britta Wrede Dblpcfxgaie}; Katharina Rohlfing {Katharina J. Rohlfing Dblphjxgaej}
+Evolving predictive visual motion detectors | Jonas Ruesch {Jonas Ruesch Dblpcgxegje}; Alexandre Bernardino {Alexandre Bernardino Dblpfdxfdag}
+Robust intrinsically motivated exploration and active learning | Adrien Baranes {Adrien Baranes Dblpecxhjja}; Pierre-Yves Oudeyer {Pierre-Yves Oudeyer Dblpddxffbd}
+Learning motor dependent Crutchfield's information distance to anticipate changes in the topology of sensory body maps | Thomas Schatz {Thomas Schatz Dblpbdgxfcdi}; Pierre-Yves Oudeyer {Pierre-Yves Oudeyer Dblpddxffbd}
+Acquisition of knowledge about uncertainty in the outcome of sensory motor decision tasks | Julia Trommershauser {Julia Trommershauser Dblpfhxdbfb}
+Computational benefits of social learning mechanisms: Stimulus enhancement and emulation | Maya Cakmak {Maya Cakmak Dblpgfxgajc}; Nick DePalma {Nick DePalma Dblpggxhjif}; Rosa Arriaga {Rosa Arriaga Dblpbaxdacd}; Andrea L. Thomaz {Andrea Lockerd Thomaz Dblplxandrealockerd}
+Learning grasping affordances from local visual descriptors | Luis Montesano {Luis Montesano Dblpjbxdeaj}; Manuel Lopes {Manuel Lopes Dblpcdxdiab}
+Orientation Plasticity in Visual Cortex of Mice Reared under Single-Orientation Exposure | Takamasa Yoshida; Toshiki Tani {Toshiki Tani Dblpbccxdbjb}; Shigeru Tanaka {Shigeru Tanaka Dblpafxdbeb}
+Can reinforcement learning explain the development of causal inference in multisensory integration? | Thomas H Weisswange {Thomas H Weisswange Dblpbdfxijgg}; Constantin A Rothkopf {Constantin A. Rothkopf Dblphbxffff}; Tobias Rodemann {Tobias Rodemann Dblpddxdffb}; Jochen Triesch {Jochen Triesch Dblpcexcjbi}
+Human-Robot Interaction in Concept Acquisition: a computational model | Joachim de Greeff {Joachim de Greeff Dblpeexhjea}; Frederic Delaunay {Frederic Delaunay Dblpiaxhjea}; Tony Belpaeme {Tony Belpaeme Dblpicxgiic}
+Temporal information as top-down context in binocular disparity detection | Mojtaba Solgi {Mojtaba Solgi Dblpgcxhccj}; Juyang Weng {Juyang Weng Dblpwxjuyangweng}
+Learning independent causes in natural images explains the spacevariant oblique effect | Constantin A. Rothkopf {Constantin A. Rothkopf Dblphbxffff}; Thomas H. Weisswange {Thomas H Weisswange Dblpbdfxijgg}; Jochen Triesch {Jochen Triesch Dblpcexcjbi}
+Biomimetic Eye-Neck Coordination | Manuel Lopes {Manuel Lopes Dblpcdxdiab}; Alexandre Bernardino {Alexandre Bernardino Dblpfdxfdag}; Jose Santos-Victor {José Santos-Victor Dblpbbxbcgf}; Kerstin Rosander {Kerstin Rosander Dblpidxihji}; Claes von Hofsten {Claes von Hofsten Dblpgdxhbge}
+Learning to Make Facial Expressions | Tingfan Wu {Tingfan Wu Dblpjixdcde}; Nicholas J. Butko {Nicholas J. Butko Dblpgexdejf}; Paul Ruvulo; Marian S. Bartlett {Marian Stewart Bartlett Dblpfexecie}; Javier R. Movellan {Javier R. Movellan Dblpebxeefi}
+Toward interactive learning of object categories by a robot: A case study with container and non-container objects | Shane Griffith {Shane Griffith Dblpdhxidha}; Jivko Sinapov {Jivko Sinapov Dblpafxgjhd}; Matthew Miller {Matthew Miller Dblpbgxbfij}; Alexander Stoytchev {Alexander Stoytchev Dblpcgxdief}
+A noise-induced stability in the real-time robotic system for object handling | Hiroaki Wagatsuma {Hiroaki Wagatsuma Dblpegxid}
+English- and Mandarin-speaking infants' discrimination of persons, actions, and objects in a dynamic event without audio inputs | Jie Chen {Jie Chen Dblpjcxgcijych}; Cheri Chan; Rachel Pulverman; Twila Tardif {Twila Tardif Dblpbgfxdaig}; Marianella Casasola {Marianella Casasola Dblpbhgxefeb}; Xiaobei Zheng; Xiangzhi Meng {Xiangzhi Meng Dblpcbxbbdhd}
+Complex text processing by the temporal context machines | Juyang Weng {Juyang Weng Dblpwxjuyangweng}; Qi Zhang {Qi Zhang Dblpfcxdcd}; Mingmin Chi {Mingmin Chi Dblpadxcahj}; Xiangyang Xue {Xiangyang Xue Dblpiexdhjb}
+Laterally connected lobe component analysis: Precision and topography | Matthew D. Luciw {Matthew D. Luciw Dblpdgxeceg}; Juyang Weng {Juyang Weng Dblpwxjuyangweng}
+An intrinsic reward for affordance exploration | Stephen Hart {Stephen Hart Dblpcixdii}
+Learning from a tutor: Embodied speech acquisition and imitation learning | Miguel Vaz {Miguel Vaz Dblpcgxdcbd}; Holger Brandl {Holger Brandl Dblpdcxcidi}; Frank Joublin {Frank Joublin Dblpjhxdeef}; Christian Goerick {Christian Goerick Dblpdjxfdcj}
+Towards Computational Developmental Model based on Synthetic Approaches | Minoru Asada {Minoru Asada Dblpabxbdja}; Koh Hosoda {Koh Hosoda Dblpbcxefbg}; Hiroshi Ishiguro {Hiroshi Ishiguro Dblpjcxdgee}; Yasuo Kuniyoshi {Yasuo Kuniyoshi Dblpecxeddh}; Toshio Inui {Toshio Inui Dblpacxf}
+A theory of architecture for spatial abstraction | Juyang Weng {Juyang Weng Dblpwxjuyangweng}

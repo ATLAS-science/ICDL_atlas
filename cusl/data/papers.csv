@@ -1,0 +1,15 @@
+edition,year,kind,title,people,session,track,programme
+1,2018,paper,Where Do I Move My Sensors? Emergence of an Internal Representation from the Sensorimotor Flow,Valentin Marcel; Sylvain Argentieri; Bruno Gas,,,cusl2018.txt
+1,2018,paper,Active Inference in Continual Learning,Pablo Lanillos; Gordon Cheng,,,cusl2018.txt
+1,2018,paper,Towards Biological Plausibility of Sensorimotor Learning Models: A Short Review,Silvia Pagliarini; Arthur Leblois; Xavier Hinaut,,,cusl2018.txt
+1,2018,paper,A Computational Model for Action Prediction Development,Serkan Bugur; Yukie Nagai; Erhan Öztop; Emre Ugur,,,cusl2018.txt
+1,2018,paper,Flatland: A Lightweight First-Person 2-D Environment for Reinforcement Learning,Hugo Caselles-Dupré; Louis Annabi; Oksana Hagen; Michael Garcia Ortiz; David Filliat,,,cusl2018.txt
+1,2018,paper,Learning Sequences of Policies by Using an Intrinsically Motivated Learner and a Task Hierarchy,Nicolas Duminy; Alexandre Manoury; Sao Mai Nguyen; Cédric Buche; Dominique Duhaut,,,cusl2018.txt
+1,2018,paper,Emergent Emotion as a Regulatory Mechanism for a Cognitive Task Implemented on the iCub Robot,Murat Kirtay; Lorenzo Vannucci; Egidio Falotico; Cecilia Laschi; Erhan Öztop,,,cusl2018.txt
+1,2018,paper,Towards Life Long Learning: Multimodal Learning of MNIST Handwritten Digits,Eli Sheppard; Hagen Lehmann; Gnanathusharan Rajendran; Peter E. McKenna; Oliver Lemon; Katrin S. Lohan,,,cusl2018.txt
+1,2018,session,Talks and panels,,,,cusl2018.txt
+1,2018,invited,Active Efficient Coding,Jochen Triesch,Talks and panels,,cusl2018.txt
+1,2018,invited,Generative World Models,David Ha,Talks and panels,,cusl2018.txt
+1,2018,invited,"Computational Motivation for Learning, Optimisation and Decision Making",Kathryn Kasmarik,Talks and panels,,cusl2018.txt
+1,2018,session,Organizers,,,,cusl2018.txt
+1,2018,talk,Organizing committee,Nicolás Navarro-Guerrero (organizer); Sao Mai Nguyen (organizer); Erhan Öztop (organizer); Junpei Zhong (organizer),Organizers,,cusl2018.txt

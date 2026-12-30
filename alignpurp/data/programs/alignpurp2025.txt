@@ -1,0 +1,10 @@
+# Alignment through Purpose 2025, held with ICDL 2025
+# source: https://alignment-through-purpos-07650o5.gamma.site/ (read 2026-12-30)
+# GAP: the page of the workshop names no papers.
+@session Talks and panels |
+@invited Some Thoughts on Alignment, Grounding, and the Introduction of Cultural Knowledge in Robotic Cognitive Architectures | Richard J. Duro {Richard J. Duro Dblpibxbjac}
+@invited Purposeful Autonomy: Aligning Open-Ended Agents with External Guidance | Vieri Giuliano Santucci {Vieri Giuliano Santucci Dblpbcexaccj}
+@invited Aligning Social Robots with Human Learning and Engagement | Niki Efthymiou {Niki Efthymiou Dblpbgexjecc}
+@invited Purpose in the Loop: Aligning Open Ended Learning Robots, from a Framework to an Intrinsic Purpose Model | Gianluca Baldassarre {Gianluca Baldassarre Dblpfixdifb}
+@session Organizers |
+@talk Organizing committee | Alejandro Romero {Alejandro Romero Dblpbffxhhfd} [organizer]; Martin Naya-Varela {Martin Naya-Varela Dblpcgaxgiid} [organizer]

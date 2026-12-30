@@ -1,0 +1,23 @@
+edition,year,kind,title,people,session,track,programme
+1,2019,paper,Design of a Robotic Hand Using the Push-Pull Cable Technology,Alexis Billier,,,persec2019.txt
+1,2019,paper,Automatic Discovery of Priors for Robotic Learning,Oksana Hagen,,,persec2019.txt
+1,2019,paper,Spoken Emotion Recognition with Deep Neural Networks for Human-Robot Interaction,Egor Lakomkin,,,persec2019.txt
+1,2019,paper,Can Human Physiological Data Be Used to Safely Adapt Robot Behaviour,Gregorios Skaltsas,,,persec2019.txt
+1,2019,paper,Safer Human-Robot Interaction: Spoken Language-Modulated Actions Using Deep Reinforcement Learning,Mohammad Ali Zamani,,,persec2019.txt
+1,2019,paper,Multimodal Human Intent Recognition System for Collaborative Human-Machine Interaction,Asta Danauskiene; Mauricio Machado; Pinar Boyraz,,,persec2019.txt
+1,2019,paper,People Use Interaction Patterns to Teach Robots,Lukas Hindemith; Anna-Lisa Vollmer; Britta Wrede; Frank Joublin,,,persec2019.txt
+1,2019,session,Talks and panels,,,,persec2019.txt
+1,2019,invited,Learning to IMAGINE and Condition the Action Consequences in Robotic Manipulation,Emre Ugur,Talks and panels,,persec2019.txt
+1,2019,invited,Autonomous Meaning Creation,Michael Spranger,Talks and panels,,persec2019.txt
+1,2019,invited,Language Learning for Safety during Human-Robot Interaction,Chandrakant Bothe,Talks and panels,,persec2019.txt
+1,2019,invited,Investigating Human Perceptions of Trust in Robots for Safe HRI in Home Environments,Alessandra Rossi,Talks and panels,,persec2019.txt
+1,2019,invited,Toward Robots with Peripersonal Space Representation for Adaptive Behaviors,Phuong D. H. Nguyen,Talks and panels,,persec2019.txt
+1,2019,invited,On Improving the Coping Capacities of Whole-Body Controllers for Humanoid Robots,Marie Charbonneau,Talks and panels,,persec2019.txt
+1,2019,invited,Investigation on the Neuronal Mechanisms Involved in Accessing Learned Information in the Human Brain,Francois R. Foerster,Talks and panels,,persec2019.txt
+1,2019,invited,Sample-Efficient Deep Reinforcement Learning with Imaginary Rollouts for Human-Robot Interaction,Mohammad Thabet,Talks and panels,,persec2019.txt
+1,2019,invited,Fast Online Model Learning for Controlling Complex Real-World Robots,Pontus Loviken,Talks and panels,,persec2019.txt
+1,2019,invited,Robotic Emotional Body Language Generation with Variational Autoencoders,Mina Marmpena,Talks and panels,,persec2019.txt
+1,2019,invited,Multi-Modal Personalisation in Long-Term Human-Robot Interaction,Bahar Irfan,Talks and panels,,persec2019.txt
+1,2019,invited,Hierarchical Recurrent Neural Networks for Action and Language Grounding,Alexandre Antunes,Talks and panels,,persec2019.txt
+1,2019,session,Organizers,,,,persec2019.txt
+1,2019,talk,Organizing committee,Angelo Cangelosi (organizer); Stefan Wermter (organizer); Alban Laflaquière (organizer); Sven Magg (organizer),Organizers,,persec2019.txt

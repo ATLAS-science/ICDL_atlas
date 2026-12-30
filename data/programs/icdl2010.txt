@@ -1,0 +1,84 @@
+# ICDL 2010
+# source: https://dblp.org/db/conf/icdl/ (dblp XML dump https://dblp.org/xml/, read 2026-12-30)
+# 16 works that dblp lacks: data/sources/extra.tsv
+# GAP: no session chairs.
+@session Models and Algorithms |
+Kx-trees: An unsupervised learning method for use in developmental agents | Brandon Rohrer {Brandon Rohrer Dblpaexgiig}
+Recognizing behaviors and the internal state of the participants | Wesley Kerr {Wesley Kerr Dblpcaxcigi}; Paul R. Cohen {Paul R. Cohen Dblpfjxiea}
+A spiking neural model for the spatial coding of cognitive response sequences | Suresh Vasa {Suresh Vasa Dblpdcxhdgb}; Tao Ma {Tao Ma Dblpgaxgebb}; Kiran V. Byadarhaly {Kiran V. Byadarhaly Dblpjcxhdgb}; Mithun Perdoor {Mithun Perdoor Dblpjbxhdgb}; Ali A. Minai {Ali A. Minai Dblpaixdbee}
+Dealing with uncertain input in word learning | Maarten Versteegh {Maarten Versteegh Dblpigxjccj}; Louis ten Bosch {Louis ten Bosch Dblpaexfggh}; Lou Boves {Lou Boves Dblpbxlouboves}
+@session Vision and Visual Development |
+Intrinsically motivated information foraging | Ian R. Fasel {Ian R. Fasel Dblpbjxcegd}; Andrew Wilt {Andrew Wilt Dblpcefxafgg}; Nassim Mafi {Nassim Mafi Dblpcefxafhc}; Clayton T. Morrison {Clayton T. Morrison Dblpiexdgjj}
+Learning to look | Nicholas J. Butko {Nicholas J. Butko Dblpgexdejf}; Javier R. Movellan {Javier R. Movellan Dblpebxeefi}
+A model of the emergence of early imitation development based on predictability preference | Takashi Minato {Takashi Minato Dblpigxdjib}; Dale Thomas {Dale Thomas Dblpibxbbahc}; Yuichiro Yoshikawa {Yuichiro Yoshikawa Dblpjfxfbg}; Hiroshi Ishiguro {Hiroshi Ishiguro Dblpjcxdgee}
+@session Poster Session: Full Papers |
+Bootstrapping inverse kinematics with Goal Babbling | Matthias Rolf {Matthias Rolf Dblpgbxiffg}; Jochen J. Steil {Jochen J. Steil Dblphaxbadc}; Michael Gienger {Michael Gienger Dblpcbxbje}
+Toddlers' transitions on non-verbal false-belief tasks involving a novel location: A constructivist connectionist model | Vanessa C. Evans {Vanessa C. Evans Dblpcefxafhb}; Vincent G. Berthiaume {Vincent G. Berthiaume Dblpdgxgfch}; Thomas R. Shultz {Thomas R. Shultz Dblphdxbdhh}
+A developmental approach to the emergence of communication in socially situated embodied agents | Michael Sheldon {Michael Sheldon Dblpbcexacbb}; Mark H. Lee {Mark H. Lee Dblpcgxdagb}
+Imitation learning with hierarchical actions | Abram L. Friesen {Abram L. Friesen Dblpehxbbbah}; Rajesh P. N. Rao {Rajesh P. N. Rao Dblprxrajeshpnrao}
+Batch versus interactive learning by demonstration | Peng Zang {Peng Zang Dblphexbehe}; Runhe Tian {Runhe Tian Dblpcefxaffi}; Andrea Lockerd Thomaz {Andrea Lockerd Thomaz Dblplxandrealockerd}; Charles L. Isbell Jr. {Charles L. Isbell Jr. Dblpixlcisbell}
+Discovering the concept of anaphora from grounded verb models | Kruti Neema {Kruti Neema Dblpihxbaeij}; Amitabha Mukerjee {Amitabha Mukerjee Dblpmxamitabhamukerjee}
+Prenatal to postnatal transfer of motor skills through motor-compatible sensory representations | Timothy A. Mann {Timothy A. Mann Dblpcbhxddcc}; Yoonsuck Choe {Yoonsuck Choe Dblpibxeddb}
+Investigating word learning processes in an artificial agent | Michele Gubian {Michele Gubian Dblpadxijef}; Christina Bergmann {Christina Bergmann Dblphcxjcda}; Lou Boves {Lou Boves Dblpbxlouboves}
+The similarity-attraction effect in human-robot interaction | Emily P. Bernier {Emily P. Bernier Dblpcefxaffj}; Brian Scassellati {Brian Scassellati Dblpdcxibi}
+Real time targeted exploration in large domains | Todd Hester {Todd Hester Dblpdexgdcf}; Peter Stone {Peter Stone Dblpsxpeterstone}
+Serial order in an acting system: A multidimensional dynamic neural fields implementation | Yulia Sandamirskaya {Yulia Sandamirskaya Dblphfxdeib}; Gregor Schöner {Gregor Schöner Dblpsxgregorschoner}
+Robot motivator: Increasing user enjoyment and performance on a physical/cognitive task | Juan Fasola {Juan Fasola Dblpbcxejfb}; Maja J. Mataric {Maja J. Mataric Dblpdhxfcbg}
+Autism as an impairment in detecting invariants | Norbert Michael Mayer {Norbert Michael Mayer Dblpcfxbcef}; Ian R. Fasel {Ian R. Fasel Dblpbjxcegd}
+An integrated three-stage model towards grammar acquisition | Yo Sato {Yo Sato Dblpabxcjbi}; Joe Saunders {Joe Saunders Dblpffxgebh}; Frank Broz {Frank Broz Dblpecxbbdh}; Caroline Lyon {Caroline Lyon Dblpahxgceh}; Chrystopher L. Nehaniv {Chrystopher L. Nehaniv Dblpfcxfgih}
+Competence progress intrinsic motivation | Andrew Stout {Andrew Stout Dblpdfxgidh}; Andrew G. Barto {Andrew G. Barto Dblpaxandrewgbarto}
+How can bottom-up information shape learning of top-down attention-control skills? | Dimitri Ognibene {Dimitri Ognibene Dblpajxggjb}; Giovanni Pezzulo {Giovanni Pezzulo Dblpgaxfcii}; Gianluca Baldassarre {Gianluca Baldassarre Dblpfixdifb}
+Developmental learning of integrating visual attention shifts and bimanual object grasping and manipulation tasks | Sungmoon Jeong {Sungmoon Jeong Dblphjxcddb}; Minho Lee {Minho Lee Dblpjjxcagjyb}; Hiroaki Arie {Hiroaki Arie Dblpiixdbgi}; Jun Tani {Jun Tani Dblpfjxffji}
+External rotation as morphological bootstrapping for emergence of biped walking | Koh Hosoda {Koh Hosoda Dblpbcxefbg}; Yoichiro Ishii {Yoichiro Ishii Dblpcefxaffe}
+Where-what network-4: The effect of multiple internal areas | Matthew D. Luciw {Matthew D. Luciw Dblpdgxeceg}; Juyang Weng {Juyang Weng Dblpwxjuyangweng}
+Maturationally-constrained competence-based intrinsically motivated learning | Adrien Baranes {Adrien Baranes Dblpecxhjja}; Pierre-Yves Oudeyer {Pierre-Yves Oudeyer Dblpddxffbd}
+Mutually constrained multimodal mapping for simultaneous development: Modeling vocal imitation and lexicon acquisition | Yuki Sasamoto {Yuki Sasamoto Dblpbeixejbb}; Yuichiro Yoshikawa {Yuichiro Yoshikawa Dblpjfxfbg}; Minoru Asada {Minoru Asada Dblpabxbdja}
+Effect of neuromodulation on performance in game playing: A modeling study | Derrik E. Asher {Derrik E. Asher Dblpfcxiffg}; Andrew Zaldivar {Andrew Zaldivar Dblpbdxdiga}; Jeffrey L. Krichmar {Jeffrey L. Krichmar Dblpdexgacj}
+A dynamic field theoretic model of Iowa gambling task performance | Robert Lowe {Robert Lowe Dblpgbxdej}; Boris Durán {Boris Durán Dblphaxfcjd}; Tom Ziemke {Tom Ziemke Dblpbbxeebd}
+Becoming a gaze user: Joint attention and cooperation in one- and two-year-olds | Zhen Wu {Zhen Wu Dblpbgxeeif}; Jingtong Pan {Jingtong Pan Dblpcefxaffd}; Yanjie Su {Yanjie Su Dblpbhgxdeec}; Julie Gros-Louis {Julie Gros-Louis Dblpbhfxjfjh}
+WWN-text: Cortex-like language acquisition with "what" and "where" | Kajal Miyan {Kajal Miyan Dblpcefxafgc}; Juyang Weng {Juyang Weng Dblpwxjuyangweng}
+On the influence of sensor morphology on eye motion coordination | Harold Martinez {Harold Martinez Dblpggxiffg}; Max Lungarella {Max Lungarella Dblpdixffbf}; Rolf Pfeifer {Rolf Pfeifer Dblppxrolfpfeifer}
+Scenes and tracking with dynamic neural fields: How to update a robotic scene representation | Stephan K. U. Zibner {Stephan K. U. Zibner Dblpdgxjiaf}; Christian Faubel {Christian Faubel Dblpjgxejdj}; Ioannis Iossifidis {Ioannis Iossifidis Dblpdixfabb}; Gregor Schöner {Gregor Schöner Dblpsxgregorschoner}; John P. Spencer {John P. Spencer Dblpbcexiccj}
+A reinforcement learning model of reaching integrating kinematic and dynamic control in a simulated arm robot | Daniele Caligiore {Daniele Caligiore Dblpjcxbhhh}; Eugenio Guglielmelli {Eugenio Guglielmelli Dblpdbxffia}; Anna M. Borghi {Anna M. Borghi Dblpdgxfbi}; Domenico Parisi {Domenico Parisi Dblpdbxhgj}; Gianluca Baldassarre {Gianluca Baldassarre Dblpfixdifb}
+@session Multimodal and Sensorimotor Representations |
+Discovering sensor space: Constructing spatial embeddings that explain sensor correlations | Joseph Modayil {Joseph Modayil Dblpagxgjfb}
+The odd one out task: Toward an intelligence test for robots | Jivko Sinapov {Jivko Sinapov Dblpafxgjhd}; Alexander Stoytchev {Alexander Stoytchev Dblpcgxdief}
+Using the head to stabilize action: Reaching by young children | Hongwei Shen {Hongwei Shen Dblpjcxjfgh}; Thomas J. Baker {Thomas J. Baker Dblpcefxafga}; T. Rowan Candy {T. Rowan Candy Dblpcbcxecfd}; Chen Yu {Chen Yu Dblpjixeidjyb}; Linda B. Smith {Linda B. Smith Dblpicxgdbc}
+Towards the Object Semantic Hierarchy | Changhai Xu {Changhai Xu Dblpbexdcad}; Benjamin Kuipers {Benjamin Kuipers Dblpkxbenjaminkuipers}
+@session Learning from Tactile Feedback |
+A human fetus development simulation: Self-organization of behaviors through tactile sensation | Hiroki Mori {Hiroki Mori Dblpcfxdhcc}; Yasuo Kuniyoshi {Yasuo Kuniyoshi Dblpecxeddh}
+Tactile guidance for policy refinement and reuse | Brenna D. Argall {Brenna D. Argall Dblpbixbejc}; Eric L. Sauser {Eric L. Sauser Dblphixchgg}; Aude Gemma Billard {Aude Billard Dblpicxejad}
+Learning to recognize shapes with a sensory substitution system: A longitudinal study with 4 non-sighted adolescents | Katia Rovira {Katia Rovira Dblpcdxbjea}; Olivier Gapenne {Olivier Gapenne Dblpdaxejie}; Amal Ali Ammar {Amal Ali Ammar Dblpecxccjf}
+Learning to press doorbell buttons | Vladimir Sukhoy {Vladimir Sukhoy Dblphdxidgh}; Jivko Sinapov {Jivko Sinapov Dblpafxgjhd}; Liping Wu {Liping Wu Dblphgxfge}; Alexander Stoytchev {Alexander Stoytchev Dblpcgxdief}
+@session Language Learning |
+Distribution of object types of "light" and "heavy" early-learned English verbs | Josita Maouene {Josita Maouene Dblpbexigjj}; Aarre Laakso {Aarre Laakso Dblpeixcbjb}; Mounir Maouene {Mounir Maouene Dblpcefxafff}; Linda B. Smith {Linda B. Smith Dblpicxgdbc}
+Bootstrapping syntax from morpho-phonology | Thomas R. Shultz {Thomas R. Shultz Dblphdxbdhh}; Vincent G. Berthiaume {Vincent G. Berthiaume Dblpdgxgfch}; Frédéric Dandurand {Frederic Dandurand Dblpgjxcji}
+A computational model for grounding words in the perception of agents | Claudius Gläser {Claudius Glaser Dblpgdxedji}; Frank Joublin {Frank Joublin Dblpjhxdeef}
+Using information gain to build meaningful decision forests for multilabel classification | Kevin Gold {Kevin Gold Dblpdjxgjja}; Allison Petrosino {Allison Petrosino Dblpihxicbi}
+@session Social Learning |
+Joint attention through the hands: Investigating the timing of object labeling in dyadic social interaction | Martin E. Rickert {Martin E. Rickert Dblpdexhbgb}; Chen Yu {Chen Yu Dblpjixeidjyb}; Amanda Favata {Amanda Favata Dblpcefxafgi}
+Evolution of social learning strategies | Marcel R. Montrey {Marcel R. Montrey Dblpbhfxjigf}; Thomas R. Shultz {Thomas R. Shultz Dblphdxbdhh}
+Optimality of human teachers for robot learners | Maya Cakmak {Maya Cakmak Dblpgfxgajc}; Andrea Lockerd Thomaz {Andrea Lockerd Thomaz Dblplxandrealockerd}
+Developing feedback: How children of different age contribute to a tutoring interaction with adults | Anna-Lisa Vollmer {Anna-Lisa Vollmer Dblpagxedeb}; Karola Pitsch {Karola Pitsch Dblpddxgghg}; Katrin S. Lohan {Katrin Solveig Lohan Dblphfxbbafa}; Jannik Fritsch {Jannik Fritsch Dblpdbxgfbb}; Katharina J. Rohlfing {Katharina J. Rohlfing Dblphjxgaej}; Britta Wrede {Britta Wrede Dblpcfxgaie}
+@session Poster Session: Abstracts |
+An Experiment with Human-Robot Interaction to Study Intentional Agency in Joint Visual Attention | Takeshi Konno {Takeshi Konno Dblpfdxgahc}; Takashi Hashimoto {Takashi Hashimoto Dblpghxfdgh}
+Does Embodiment Affect Tutoring Behavior? | Katrin Solveig Lohan {Katrin Solveig Lohan Dblphfxbbafa}; Sebastian Gieselmann {Sebastian Gieselmann Dblpfdxbbddi}; Anna-Lisa Vollmer {Anna-Lisa Vollmer Dblpagxedeb}; Katharina Rohlfing {Katharina J. Rohlfing Dblphjxgaej}; Britta Wrede {Britta Wrede Dblpcfxgaie}
+Student Computers: Six-Year-Olds Believe That Computers Can Learn | Maria Vázquez; Megan Saylor {Megan M. Saylor Dblpbjxdfdb}; Daniel Levin {Daniel Levin Dblpedxidc}
+Variability Facilitates Learning of Relations Between Words and Actions | Heidi Baumgartner {Heidi A. Baumgartner Dblpbcexacbd}; Courtney Millhoff; Katharine Graf Estes {Katharine Graf Estes Dblpcgxjdid}; Lisa Oakes {Lisa M. Oakes Dblpbcexacgi}
+Development of Perception and Representation of Rhythmic Information: Towards a Computational Model | Inês Salselas {Inês Salselas Dblpcfexgcig}; Perfecto Herrera {Perfecto Herrera Dblpifxdbdj}
+Modeling Real-Time Multimodal Interaction with Virtual Humans | Hui Zhang {Hui Zhang Dblpzxhuizhangg}; Damian Fricker {Damian Fricker Dblpaixiede}; Chen Yu {Chen Yu Dblpjixeidjyb}
+Development of Semantic Network: Evidence from a Forced Choice Association | Shohei Hidaka {Shohei Hidaka Dblpdaxgjdh}
+Infants' Learning about Human and Non-Human Faces: An Eye-Tracking Study | Emily Spring; Karinna Hurley; Lisa Oakes {Lisa M. Oakes Dblpbcexacgi}
+How to Build a Schema-Representation | Nikolas Hemion {Nikolas Hemion Dblpbibxadhh}; Frank Joublin {Frank Joublin Dblpjhxdeef}; Katharina Rohlfing {Katharina J. Rohlfing Dblphjxgaej}
+A Computational Model of Learning Intuitive Object Dynamics | Lewis Fishgold {Lewis Fishgold Dblpbbixadje}; Dana Ballard {Dana H. Ballard Dblpgixgecj}; Benjamin Kuipers {Benjamin Kuipers Dblpkxbenjaminkuipers}
+Learning-to-Grasp: From an Infant to a Troublemaker | Baro Hyun {Baro Hyun Dblpccxjbii}; Anouck Girard {Anouck Girard Dblpgexibcj}; Benjamin Kuipers {Benjamin Kuipers Dblpkxbenjaminkuipers}
+Learning Representations and Detecting Changes in Complex Environments | Katherine Snyder; Dmitry Kit {Dmitry Kit Dblpggxdhia}; Brian Sullivan; Mary Hayhoe {Mary Hayhoe Dblpfexcgga}; Dana Ballard {Dana H. Ballard Dblpgixgecj}
+A Boosting Approach to Understanding Referential Intent | Daniel Yurovsky {Daniel Yurovsky Dblpegxddej}; Martin Rickert {Martin E. Rickert Dblpdexhbgb}; Chen Yu {Chen Yu Dblpjixeidjyb}; Linda Smith {Linda B. Smith Dblpicxgdbc}
+Preliminary Findings on Characteristics of Handwriting in Children With Autism and Asperger's Disorder | Beth Johnson {Beth Johnson Dblpbidxiihb}; Nicole Rinehart {Nicole Rinehart Dblpdehxbeai}; James Phillips; Joanne Fielding {Joanne Fielding Dblpbidxihig}; Kerryn Saunders
+A Comparative Study of Multimodal Human-Robot and Human-Human Interactions | Damian Fricker {Damian Fricker Dblpaixiede}; Chen Yu {Chen Yu Dblpjixeidjyb}; Matthias Scheutz {Matthias Scheutz Dblpaaxcbjh}; Paul Schermerhorn {Paul Schermerhorn Dblpacxcjjf}
+Discovering Complex Categories through Active Sampling | Doug Markant {Doug Markant Dblpdfxbbdij}; Todd Gureckis {Todd Gureckis Dblpjjxgaib}
+@session Keynotes |
+@keynote Cognitive Development and the iCub Humanoid Robot | David Vernon {David Vernon Dblpgjxfdjd}
+@keynote The Developmental Discovery and Organization of Environmental Affordances | Roderic A. Grupen {Roderic A. Grupen Dblpgxrodericagrupen}
+@keynote Core Capacities for Cooperation: Examples from Human Children and Chimpanzees | Felix Warneken {Felix Warneken Dblpafxhjea}
+@keynote Sharks Attack Humans, But Most Sharks Don't Attack Humans: Learning to Express Generalizations in Language | Susan A. Gelman {Susan A. Gelman Dblpgjxigji}

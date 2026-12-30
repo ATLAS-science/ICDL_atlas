@@ -1,0 +1,11 @@
+# Robots, Infants & Chicks 2025, held with ICDL 2025
+# source: https://hkarmazy.github.io/robots-infants-chicks/ (read 2026-12-30)
+# GAP: the page of the workshop names no papers.
+@session Talks and panels |
+@invited Digital Twin Studies Show That Deep Neural Networks Learn like Newborn Brains | Samantha M. W. Wood {Samantha M. W. Wood Dblpccbxifcj}
+@invited Children's Natural Play: When the Mechanism That Does the Learning Also Generates the Data for Learning | Hadar Karmazyn-Raz {Hadar Karmazyn-Raz Dblpcdjxafgh}
+@invited Interactive Robots, from Humanoids to Collaborative Robots: Roboticists and Psychologists Working Together | Giorgio Metta {Giorgio Metta Dblpddxfdec}
+@invited Artificial Empathy: Its Design and Development | Minoru Asada {Minoru Asada Dblpabxbdja}
+@invited Motion Imitation for Human Musculoskeletal Locomotion | Merkourios Simos {Merkourios Simos Dblpbhjxgfag}
+@session Organizers |
+@talk Organizing committee | Hadar Karmazyn-Raz {Hadar Karmazyn-Raz Dblpcdjxafgh} [organizer]; Samantha M. W. Wood {Samantha M. W. Wood Dblpccbxifcj} [organizer]; Linda B. Smith {Linda B. Smith Dblpicxgdbc} [organizer]; Chen Yu {Chen Yu Dblpjixeidjyb} [organizer]; Minoru Asada {Minoru Asada Dblpabxbdja} [organizer]; Giorgio Metta {Giorgio Metta Dblpddxfdec} [organizer]; Alice Heine [organizer]; Josh C. Bongard {Josh C. Bongard Dblpbxjoshuacliffordbongard} [organizer]; Merkourios Simos {Merkourios Simos Dblpbhjxgfag} [organizer]; Alexander Mathis {Alexander Mathis Dblpbbhxhcfi} [organizer]

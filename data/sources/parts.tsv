@@ -1,0 +1,1612 @@
+# year	key	kind	session. The key is the dblp key, or the DOI or a number for the works of extra.tsv.
+2002	10.1109/devlrn.2002.1011721	invited	Invited Talks
+2002	10.1109/devlrn.2002.1011723	paper	Cortex, Attention and Local Processing
+2002	10.1109/devlrn.2002.1011724	paper	Cortex, Attention and Local Processing
+2002	10.1109/devlrn.2002.1011726	paper	Cortex, Attention and Local Processing
+2002	10.1109/devlrn.2002.1011728	paper	Cortex, Attention and Local Processing
+2002	10.1109/devlrn.2002.1011732	invited	Invited Talks
+2002	icdl2002-009	paper	Classical Conditioning, Expectance and Chaining
+2002	10.1109/devlrn.2002.1011736	paper	Classical Conditioning, Expectance and Chaining
+2002	10.1109/devlrn.2002.1011739	paper	Classical Conditioning, Expectance and Chaining
+2002	10.1109/devlrn.2002.1011747	invited	Invited Talks
+2002	10.1109/devlrn.2002.1011800	paper	Poster Session
+2002	10.1109/devlrn.2002.1011803	paper	Poster Session
+2002	10.1109/devlrn.2002.1011806	paper	Poster Session
+2002	10.1109/devlrn.2002.1011807	paper	Poster Session
+2002	10.1109/devlrn.2002.1011809	paper	Poster Session
+2002	10.1109/devlrn.2002.1011811	paper	Poster Session
+2002	10.1109/devlrn.2002.1011813	paper	Poster Session
+2002	10.1109/devlrn.2002.1011815	paper	Poster Session
+2002	10.1109/devlrn.2002.1011818	invited	Invited Talks
+2002	10.1109/devlrn.2002.1011821	paper	Theory, Architecture and Performance Metric
+2002	10.1109/devlrn.2002.1011824	paper	Theory, Architecture and Performance Metric
+2002	10.1109/devlrn.2002.1011826	paper	Theory, Architecture and Performance Metric
+2002	10.1109/devlrn.2002.1011829	invited	Invited Talks
+2002	10.1109/devlrn.2002.1011833	paper	Representation, Discrimination and Associative Memory
+2002	10.1109/devlrn.2002.1011834	paper	Representation, Discrimination and Associative Memory
+2002	10.1109/devlrn.2002.1011835	paper	Representation, Discrimination and Associative Memory
+2002	10.1109/devlrn.2002.1011856	invited	Invited Talks
+2002	10.1109/devlrn.2002.1011859	paper	Demonstration, Imitation and Interaction
+2002	10.1109/devlrn.2002.1011865	paper	Demonstration, Imitation and Interaction
+2002	10.1109/devlrn.2002.1011867	paper	Demonstration, Imitation and Interaction
+2002	10.1109/devlrn.2002.1011871	invited	Invited Talks
+2002	10.1109/devlrn.2002.1011872	paper	Self-Organization, Timing and Scale
+2002	10.1109/devlrn.2002.1011875	paper	Self-Organization, Timing and Scale
+2002	10.1109/devlrn.2002.1011877	paper	Self-Organization, Timing and Scale
+2002	10.1109/devlrn.2002.1011880	invited	Invited Talks
+2002	10.1109/devlrn.2002.1011888	paper	Confidence, Exploration and Maturation
+2002	10.1109/devlrn.2002.1011890	paper	Confidence, Exploration and Maturation
+2002	10.1109/devlrn.2002.1011893	paper	Confidence, Exploration and Maturation
+2002	10.1109/devlrn.2002.1011897	invited	Invited Talks
+2002	10.1109/devlrn.2002.1011898	paper	Rewards, Shaping and Value System
+2002	10.1109/devlrn.2002.1011901	paper	Rewards, Shaping and Value System
+2002	10.1109/devlrn.2002.1011904	paper	Rewards, Shaping and Value System
+2004	icdl2004-001	paper	Attention and Learning in Social Systems
+2004	icdl2004-002	paper	Attention and Learning in Social Systems
+2004	icdl2004-003	paper	Attention and Learning in Social Systems
+2004	icdl2004-004	paper	Attention and Learning in Social Systems
+2004	icdl2004-005	paper	Attention and Learning in Social Systems
+2004	icdl2004-006	paper	Attention and Learning in Social Systems
+2004	icdl2004-007	paper	Reinforcement and Neuromodulation
+2004	icdl2004-008	paper	Reinforcement and Neuromodulation
+2004	icdl2004-009	paper	Reinforcement and Neuromodulation
+2004	icdl2004-010	paper	Reinforcement and Neuromodulation
+2004	icdl2004-011	paper	Reinforcement and Neuromodulation
+2004	icdl2004-012	paper	Reinforcement and Neuromodulation
+2004	icdl2004-013	paper	Reinforcement and Neuromodulation
+2004	icdl2004-014	paper	Development of Language
+2004	icdl2004-015	paper	Development of Language
+2004	icdl2004-016	paper	Development of Language
+2004	icdl2004-017	paper	Development of Language
+2004	icdl2004-018	paper	Development of Language
+2004	icdl2004-019	paper	Brain, Emotion, and Social Dynamics
+2004	icdl2004-020	paper	Brain, Emotion, and Social Dynamics
+2004	icdl2004-021	paper	Brain, Emotion, and Social Dynamics
+2004	icdl2004-022	paper	Brain, Emotion, and Social Dynamics
+2004	icdl2004-023	paper	Perceptual Learning and Development
+2004	icdl2004-024	paper	Perceptual Learning and Development
+2004	icdl2004-025	paper	Perceptual Learning and Development
+2004	icdl2004-026	paper	Perceptual Learning and Development
+2004	icdl2004-027	paper	Binding and Modularity
+2004	icdl2004-028	paper	Binding and Modularity
+2004	icdl2004-029	paper	Binding and Modularity
+2004	icdl2004-030	paper	Poster Session A
+2004	icdl2004-031	paper	Poster Session A
+2004	icdl2004-032	paper	Poster Session A
+2004	icdl2004-033	paper	Poster Session A
+2004	icdl2004-034	paper	Poster Session A
+2004	icdl2004-035	paper	Poster Session A
+2004	icdl2004-036	paper	Poster Session A
+2004	icdl2004-037	paper	Poster Session A
+2004	icdl2004-038	paper	Poster Session A
+2004	icdl2004-039	paper	Poster Session A
+2004	icdl2004-040	paper	Poster Session A
+2004	icdl2004-041	paper	Poster Session A
+2004	icdl2004-042	paper	Poster Session A
+2004	icdl2004-043	paper	Poster Session A
+2004	icdl2004-044	paper	Poster Session A
+2004	icdl2004-045	paper	Poster Session A
+2004	icdl2004-046	paper	Poster Session A
+2004	icdl2004-047	paper	Poster Session A
+2004	icdl2004-048	paper	Poster Session A
+2004	icdl2004-049	paper	Poster Session A
+2004	icdl2004-050	paper	Poster Session B
+2004	icdl2004-051	paper	Poster Session B
+2004	icdl2004-052	paper	Poster Session B
+2004	icdl2004-053	paper	Poster Session B
+2004	icdl2004-054	paper	Poster Session B
+2004	icdl2004-055	paper	Poster Session B
+2004	icdl2004-056	paper	Poster Session B
+2004	icdl2004-057	paper	Poster Session B
+2004	icdl2004-058	paper	Poster Session B
+2004	icdl2004-059	paper	Poster Session B
+2004	icdl2004-060	paper	Poster Session B
+2004	icdl2004-061	paper	Poster Session B
+2004	icdl2004-062	paper	Poster Session B
+2004	icdl2004-063	paper	Poster Session B
+2004	icdl2004-064	paper	Poster Session B
+2004	icdl2004-065	paper	Poster Session B
+2004	icdl2004-066	paper	Poster Session B
+2004	icdl2004-067	paper	Poster Session B
+2004	icdl2004-068	paper	Poster Session B
+2004	icdl2004-069	paper	Poster Session B
+2004	icdl2004-070	paper	Poster Session B
+2005	10.1109/devlrn.2005.1490934	paper	
+2005	10.1109/devlrn.2005.1490935	paper	
+2005	10.1109/devlrn.2005.1490936	paper	
+2005	10.1109/devlrn.2005.1490937	paper	
+2005	10.1109/devlrn.2005.1490938	paper	
+2005	10.1109/devlrn.2005.1490939	paper	
+2005	10.1109/devlrn.2005.1490940	paper	
+2005	10.1109/devlrn.2005.1490941	paper	
+2005	10.1109/devlrn.2005.1490942	paper	
+2005	10.1109/devlrn.2005.1490943	paper	
+2005	10.1109/devlrn.2005.1490944	paper	
+2005	10.1109/devlrn.2005.1490945	paper	
+2005	10.1109/devlrn.2005.1490946	paper	
+2005	10.1109/devlrn.2005.1490947	paper	
+2005	10.1109/devlrn.2005.1490948	paper	
+2005	10.1109/devlrn.2005.1490949	paper	
+2005	10.1109/devlrn.2005.1490950	paper	
+2005	10.1109/devlrn.2005.1490951	paper	
+2005	10.1109/devlrn.2005.1490952	paper	
+2005	10.1109/devlrn.2005.1490953	paper	
+2005	10.1109/devlrn.2005.1490954	paper	
+2005	10.1109/devlrn.2005.1490955	paper	
+2005	10.1109/devlrn.2005.1490956	paper	
+2005	10.1109/devlrn.2005.1490957	paper	
+2005	10.1109/devlrn.2005.1490958	paper	
+2005	10.1109/devlrn.2005.1490959	paper	
+2005	10.1109/devlrn.2005.1490960	paper	
+2005	10.1109/devlrn.2005.1490961	paper	
+2005	10.1109/devlrn.2005.1490962	paper	
+2005	10.1109/devlrn.2005.1490963	paper	
+2005	10.1109/devlrn.2005.1490964	paper	
+2005	10.1109/devlrn.2005.1490965	paper	
+2005	10.1109/devlrn.2005.1490966	paper	
+2005	10.1109/devlrn.2005.1490967	paper	
+2005	10.1109/devlrn.2005.1490968	paper	
+2005	10.1109/devlrn.2005.1490969	paper	
+2005	10.1109/devlrn.2005.1490970	paper	
+2005	10.1109/devlrn.2005.1490971	paper	
+2005	10.1109/devlrn.2005.1490972	paper	
+2005	10.1109/devlrn.2005.1490973	paper	
+2005	10.1109/devlrn.2005.1490974	paper	
+2005	10.1109/devlrn.2005.1490975	paper	
+2005	10.1109/devlrn.2005.1490976	paper	
+2005	10.1109/devlrn.2005.1490977	paper	
+2005	10.1109/devlrn.2005.1490978	paper	
+2005	10.1109/devlrn.2005.1490979	paper	
+2005	10.1109/devlrn.2005.1490980	paper	
+2005	10.1109/devlrn.2005.1490981	paper	
+2005	10.1109/devlrn.2005.1490982	paper	
+2005	10.1109/devlrn.2005.1490983	paper	
+2005	10.1109/devlrn.2005.1490984	paper	
+2005	10.1109/devlrn.2005.1490985	paper	
+2005	10.1109/devlrn.2005.1490986	paper	
+2007	10.1109/devlrn.2007.4354057	paper	
+2007	10.1109/devlrn.2007.4354040	paper	
+2007	10.1109/devlrn.2007.4354044	paper	
+2007	10.1109/devlrn.2007.4354064	paper	
+2007	10.1109/devlrn.2007.4354049	paper	
+2007	10.1109/devlrn.2007.4354029	paper	
+2007	10.1109/devlrn.2007.4354055	paper	
+2007	10.1109/devlrn.2007.4354023	paper	
+2007	10.1109/devlrn.2007.4354074	paper	
+2007	10.1109/devlrn.2007.4354047	paper	
+2007	10.1109/devlrn.2007.4354028	paper	
+2007	10.1109/devlrn.2007.4354045	paper	
+2007	10.1109/devlrn.2007.4354067	paper	
+2007	10.1109/devlrn.2007.4354051	paper	
+2007	10.1109/devlrn.2007.4354078	paper	
+2007	10.1109/devlrn.2007.4354042	paper	
+2007	10.1109/devlrn.2007.4354077	paper	
+2007	10.1109/devlrn.2007.4354075	paper	
+2007	10.1109/devlrn.2007.4354048	paper	
+2007	10.1109/devlrn.2007.4354046	paper	
+2007	10.1109/devlrn.2007.4354053	paper	
+2007	10.1109/devlrn.2007.4354038	paper	
+2007	10.1109/devlrn.2007.4354036	paper	
+2007	10.1109/devlrn.2007.4354065	paper	
+2007	10.1109/devlrn.2007.4354022	paper	
+2007	10.1109/devlrn.2007.4354024	paper	
+2007	10.1109/devlrn.2007.4354070	paper	
+2007	10.1109/devlrn.2007.4354026	paper	
+2007	10.1109/devlrn.2007.4354030	paper	
+2007	10.1109/devlrn.2007.4354035	paper	
+2007	10.1109/devlrn.2007.4354066	paper	
+2007	10.1109/devlrn.2007.4354071	paper	
+2007	10.1109/devlrn.2007.4354032	paper	
+2007	10.1109/devlrn.2007.4354060	paper	
+2007	10.1109/devlrn.2007.4354076	paper	
+2007	10.1109/devlrn.2007.4354072	paper	
+2007	10.1109/devlrn.2007.4354027	paper	
+2007	10.1109/devlrn.2007.4354056	paper	
+2007	10.1109/devlrn.2007.4354061	paper	
+2007	10.1109/devlrn.2007.4354063	paper	
+2007	10.1109/devlrn.2007.4354037	paper	
+2007	10.1109/devlrn.2007.4354039	paper	
+2007	10.1109/devlrn.2007.4354068	paper	
+2007	10.1109/devlrn.2007.4354043	paper	
+2007	10.1109/devlrn.2007.4354069	paper	
+2007	10.1109/devlrn.2007.4354054	paper	
+2007	10.1109/devlrn.2007.4354062	paper	
+2007	10.1109/devlrn.2007.4354052	paper	
+2007	10.1109/devlrn.2007.4354031	paper	
+2007	10.1109/devlrn.2007.4354041	paper	
+2007	10.1109/devlrn.2007.4354050	paper	
+2007	10.1109/devlrn.2007.4354058	paper	
+2007	10.1109/devlrn.2007.4354033	paper	
+2007	10.1109/devlrn.2007.4354073	paper	
+2007	10.1109/devlrn.2007.4354059	paper	
+2007	10.1109/devlrn.2007.4354034	paper	
+2007	10.1109/devlrn.2007.4354025	paper	
+2008	10.1109/devlrn.2008.4640796	paper	
+2008	10.1109/devlrn.2008.4640797	paper	
+2008	10.1109/devlrn.2008.4640798	paper	
+2008	10.1109/devlrn.2008.4640799	paper	
+2008	10.1109/devlrn.2008.4640800	paper	
+2008	10.1109/devlrn.2008.4640801	paper	
+2008	10.1109/devlrn.2008.4640802	paper	
+2008	10.1109/devlrn.2008.4640803	paper	
+2008	10.1109/devlrn.2008.4640804	paper	
+2008	10.1109/devlrn.2008.4640805	paper	
+2008	10.1109/devlrn.2008.4640806	paper	
+2008	10.1109/devlrn.2008.4640807	paper	
+2008	10.1109/devlrn.2008.4640808	paper	
+2008	10.1109/devlrn.2008.4640809	paper	
+2008	10.1109/devlrn.2008.4640810	paper	
+2008	10.1109/devlrn.2008.4640811	paper	
+2008	10.1109/devlrn.2008.4640812	paper	
+2008	10.1109/devlrn.2008.4640813	paper	
+2008	10.1109/devlrn.2008.4640814	paper	
+2008	10.1109/devlrn.2008.4640815	paper	
+2008	10.1109/devlrn.2008.4640816	paper	
+2008	10.1109/devlrn.2008.4640817	paper	
+2008	10.1109/devlrn.2008.4640818	paper	
+2008	10.1109/devlrn.2008.4640819	paper	
+2008	10.1109/devlrn.2008.4640820	paper	
+2008	10.1109/devlrn.2008.4640821	paper	
+2008	10.1109/devlrn.2008.4640822	paper	
+2008	10.1109/devlrn.2008.4640823	paper	
+2008	10.1109/devlrn.2008.4640824	paper	
+2008	10.1109/devlrn.2008.4640825	paper	
+2008	10.1109/devlrn.2008.4640826	paper	
+2008	10.1109/devlrn.2008.4640827	paper	
+2008	10.1109/devlrn.2008.4640828	paper	
+2008	10.1109/devlrn.2008.4640829	paper	
+2008	10.1109/devlrn.2008.4640830	paper	
+2008	10.1109/devlrn.2008.4640831	paper	
+2008	10.1109/devlrn.2008.4640832	paper	
+2008	10.1109/devlrn.2008.4640833	paper	
+2008	10.1109/devlrn.2008.4640834	paper	
+2008	10.1109/devlrn.2008.4640835	paper	
+2008	10.1109/devlrn.2008.4640836	paper	
+2008	10.1109/devlrn.2008.4640837	paper	
+2008	10.1109/devlrn.2008.4640838	paper	
+2008	10.1109/devlrn.2008.4640839	paper	
+2008	10.1109/devlrn.2008.4640840	paper	
+2008	10.1109/devlrn.2008.4640841	paper	
+2008	10.1109/devlrn.2008.4640842	paper	
+2008	10.1109/devlrn.2008.4640843	paper	
+2008	10.1109/devlrn.2008.4640844	paper	
+2008	10.1109/devlrn.2008.4640845	paper	
+2008	10.1109/devlrn.2008.4640846	paper	
+2008	10.1109/devlrn.2008.4640847	paper	
+2009	10.1109/devlrn.2009.5175506	paper	
+2009	10.1109/devlrn.2009.5175507	paper	
+2009	10.1109/devlrn.2009.5175508	paper	
+2009	10.1109/devlrn.2009.5175509	paper	
+2009	10.1109/devlrn.2009.5175510	paper	
+2009	10.1109/devlrn.2009.5175511	paper	
+2009	10.1109/devlrn.2009.5175512	paper	
+2009	10.1109/devlrn.2009.5175513	paper	
+2009	10.1109/devlrn.2009.5175514	paper	
+2009	10.1109/devlrn.2009.5175515	paper	
+2009	10.1109/devlrn.2009.5175516	paper	
+2009	10.1109/devlrn.2009.5175517	paper	
+2009	10.1109/devlrn.2009.5175518	paper	
+2009	10.1109/devlrn.2009.5175519	paper	
+2009	10.1109/devlrn.2009.5175520	paper	
+2009	10.1109/devlrn.2009.5175521	paper	
+2009	10.1109/devlrn.2009.5175522	paper	
+2009	10.1109/devlrn.2009.5175523	paper	
+2009	10.1109/devlrn.2009.5175524	paper	
+2009	10.1109/devlrn.2009.5175525	paper	
+2009	10.1109/devlrn.2009.5175526	paper	
+2009	10.1109/devlrn.2009.5175527	paper	
+2009	10.1109/devlrn.2009.5175528	paper	
+2009	10.1109/devlrn.2009.5175529	paper	
+2009	10.1109/devlrn.2009.5175530	paper	
+2009	10.1109/devlrn.2009.5175531	paper	
+2009	10.1109/devlrn.2009.5175532	paper	
+2009	10.1109/devlrn.2009.5175533	paper	
+2009	10.1109/devlrn.2009.5175534	paper	
+2009	10.1109/devlrn.2009.5175535	paper	
+2009	10.1109/devlrn.2009.5175536	paper	
+2009	10.1109/devlrn.2009.5175537	paper	
+2009	10.1109/devlrn.2009.5175538	paper	
+2009	10.1109/devlrn.2009.5175539	paper	
+2009	10.1109/devlrn.2009.5175540	paper	
+2009	10.1109/devlrn.2009.5175541	paper	
+2009	10.1109/devlrn.2009.5175542	paper	
+2009	10.1109/devlrn.2009.5175543	paper	
+2009	10.1109/devlrn.2009.5175544	paper	
+2009	10.1109/devlrn.2009.5175545	paper	
+2010	conf/icdl/Rohrer10	paper	Models and Algorithms
+2010	conf/icdl/FaselWMM10	paper	Vision and Visual Development
+2010	conf/icdl/RolfSG10	paper	Poster Session: Full Papers
+2010	conf/icdl/Modayil10	paper	Multimodal and Sensorimotor Representations
+2010	conf/icdl/EvansBS10	paper	Poster Session: Full Papers
+2010	conf/icdl/SheldonL10	paper	Poster Session: Full Papers
+2010	conf/icdl/FriesenR10	paper	Poster Session: Full Papers
+2010	conf/icdl/MoriK10	paper	Learning from Tactile Feedback
+2010	conf/icdl/ButkoM10	paper	Vision and Visual Development
+2010	conf/icdl/ZangTTI10	paper	Poster Session: Full Papers
+2010	conf/icdl/NeemaM10	paper	Poster Session: Full Papers
+2010	conf/icdl/MannC10	paper	Poster Session: Full Papers
+2010	conf/icdl/KerrC10	paper	Models and Algorithms
+2010	conf/icdl/GubianBB10	paper	Poster Session: Full Papers
+2010	conf/icdl/BernierS10	paper	Poster Session: Full Papers
+2010	conf/icdl/MaoueneLMS10	paper	Language Learning
+2010	conf/icdl/HesterS10	paper	Poster Session: Full Papers
+2010	conf/icdl/ArgallSB10	paper	Learning from Tactile Feedback
+2010	conf/icdl/SandamirskayaS10	paper	Poster Session: Full Papers
+2010	conf/icdl/MinatoTYI10	paper	Vision and Visual Development
+2010	conf/icdl/SinapovS10	paper	Multimodal and Sensorimotor Representations
+2010	conf/icdl/FasolaM10	paper	Poster Session: Full Papers
+2010	conf/icdl/ShenBCYS10	paper	Multimodal and Sensorimotor Representations
+2010	conf/icdl/MayerF10	paper	Poster Session: Full Papers
+2010	conf/icdl/VasaMBPM10	paper	Models and Algorithms
+2010	conf/icdl/RoviraGA10	paper	Learning from Tactile Feedback
+2010	conf/icdl/SatoSBLN10	paper	Poster Session: Full Papers
+2010	conf/icdl/ShultzBD10	paper	Language Learning
+2010	conf/icdl/StoutB10	paper	Poster Session: Full Papers
+2010	conf/icdl/XuK10	paper	Multimodal and Sensorimotor Representations
+2010	conf/icdl/SukhoySWS10	paper	Learning from Tactile Feedback
+2010	conf/icdl/OgnibenePB10	paper	Poster Session: Full Papers
+2010	conf/icdl/JeongLAT10	paper	Poster Session: Full Papers
+2010	conf/icdl/HosodaI10	paper	Poster Session: Full Papers
+2010	conf/icdl/RickertYF10	paper	Social Learning
+2010	conf/icdl/LuciwW10	paper	Poster Session: Full Papers
+2010	conf/icdl/MontreyS10	paper	Social Learning
+2010	conf/icdl/BaranesO10	paper	Poster Session: Full Papers
+2010	conf/icdl/SasamotoYA10	paper	Poster Session: Full Papers
+2010	conf/icdl/GlaserJ10	paper	Language Learning
+2010	conf/icdl/AsherZK10	paper	Poster Session: Full Papers
+2010	conf/icdl/LoweDZ10	paper	Poster Session: Full Papers
+2010	conf/icdl/VersteeghBB10	paper	Models and Algorithms
+2010	conf/icdl/WuPSG10	paper	Poster Session: Full Papers
+2010	conf/icdl/MiyanW10	paper	Poster Session: Full Papers
+2010	conf/icdl/CakmakT10	paper	Social Learning
+2010	conf/icdl/MartinezLP10	paper	Poster Session: Full Papers
+2010	conf/icdl/VollmerPLFRW10	paper	Social Learning
+2010	conf/icdl/ZibnerFISS10	paper	Poster Session: Full Papers
+2010	conf/icdl/GoldP10	paper	Language Learning
+2010	conf/icdl/CaligioreGBPB10	paper	Poster Session: Full Papers
+2010	icdl2010-001	paper	Poster Session: Abstracts
+2010	icdl2010-002	paper	Poster Session: Abstracts
+2010	icdl2010-003	paper	Poster Session: Abstracts
+2010	icdl2010-004	paper	Poster Session: Abstracts
+2010	icdl2010-005	paper	Poster Session: Abstracts
+2010	icdl2010-006	paper	Poster Session: Abstracts
+2010	icdl2010-007	paper	Poster Session: Abstracts
+2010	icdl2010-008	paper	Poster Session: Abstracts
+2010	icdl2010-009	paper	Poster Session: Abstracts
+2010	icdl2010-010	paper	Poster Session: Abstracts
+2010	icdl2010-011	paper	Poster Session: Abstracts
+2010	icdl2010-012	paper	Poster Session: Abstracts
+2010	icdl2010-013	paper	Poster Session: Abstracts
+2010	icdl2010-014	paper	Poster Session: Abstracts
+2010	icdl2010-015	paper	Poster Session: Abstracts
+2010	icdl2010-016	paper	Poster Session: Abstracts
+2011	conf/icdl-epirob/YanRW11	paper	
+2011	conf/icdl-epirob/GreeffB11	paper	
+2011	conf/icdl-epirob/Lee11	paper	
+2011	conf/icdl-epirob/VeldeK11	paper	
+2011	conf/icdl-epirob/LopesCO11	paper	
+2011	conf/icdl-epirob/MukerjeeJMS11	paper	
+2011	conf/icdl-epirob/StulpBEMTS11	paper	
+2011	conf/icdl-epirob/RolfSG11	paper	
+2011	conf/icdl-epirob/GrzybBAPS11	paper	
+2011	conf/icdl-epirob/BergmannBB11	paper	
+2011	conf/icdl-epirob/MafiAF11	paper	
+2011	conf/icdl-epirob/ArmstrongA11	paper	
+2011	conf/icdl-epirob/HulseML11	paper	
+2011	conf/icdl-epirob/SchlesingerAJ11	paper	
+2011	conf/icdl-epirob/RueschFB11	paper	
+2011	conf/icdl-epirob/SnelWK11	paper	
+2011	conf/icdl-epirob/LeeLZ11	paper	
+2011	conf/icdl-epirob/SlowinskiG11	paper	
+2011	conf/icdl-epirob/BodenhagenDPK11	paper	
+2011	conf/icdl-epirob/CuccuLSG11	paper	
+2011	conf/icdl-epirob/LuciwGRS11	paper	
+2011	conf/icdl-epirob/SunS11	paper	
+2011	conf/icdl-epirob/LarcombeMC11	paper	
+2011	conf/icdl-epirob/HemionJR11	paper	
+2011	conf/icdl-epirob/Feil-SeiferM11	paper	
+2011	conf/icdl-epirob/SandamirskayaRS11	paper	
+2011	conf/icdl-epirob/IshiharaYA11	paper	
+2011	conf/icdl-epirob/LeeD11	paper	
+2011	conf/icdl-epirob/WangCS11	paper	
+2011	conf/icdl-epirob/CensiM11	paper	
+2011	conf/icdl-epirob/NodaKHS11	paper	
+2011	conf/icdl-epirob/HewlettWC11	paper	
+2011	conf/icdl-epirob/FischerFRW11	paper	
+2011	conf/icdl-epirob/GaspersCGW11	paper	
+2011	conf/icdl-epirob/ZibnerFS11	paper	
+2011	conf/icdl-epirob/Kloos11	paper	
+2011	conf/icdl-epirob/StoberMK11	paper	
+2011	conf/icdl-epirob/WarehamKHR11	paper	
+2011	conf/icdl-epirob/KleesiekEWW11	paper	
+2011	conf/icdl-epirob/SequeiraMPP11	paper	
+2011	conf/icdl-epirob/SrivastavaKS11	paper	
+2011	conf/icdl-epirob/BaranesO11	paper	
+2011	conf/icdl-epirob/IaconoLMRD11	paper	
+2011	conf/icdl-epirob/hamme11	paper	
+2011	conf/icdl-epirob/ToutounjiRT11	paper	
+2011	conf/icdl-epirob/SheldonL11	paper	
+2011	conf/icdl-epirob/SaundersLSN11	paper	
+2011	conf/icdl-epirob/KirsteinW11	paper	
+2011	conf/icdl-epirob/LohanPRFSLNW11	paper	
+2011	conf/icdl-epirob/KawamotoNHS11	paper	
+2011	conf/icdl-epirob/CiancioZGCB11	paper	
+2011	conf/icdl-epirob/NagaiKA11	paper	
+2011	conf/icdl-epirob/Lange-Kuttner11	paper	
+2011	conf/icdl-epirob/WilkinsonMG11	paper	
+2011	conf/icdl-epirob/SasamotoYA11	paper	
+2011	conf/icdl-epirob/XuCS11	paper	
+2011	conf/icdl-epirob/RingSS11	paper	
+2011	conf/icdl-epirob/Baldassarre11	paper	
+2011	conf/icdl-epirob/ManiadakisTT11	paper	
+2011	conf/icdl-epirob/MorseBBSC11	paper	
+2011	conf/icdl-epirob/BakerHKF11	paper	
+2011	conf/icdl-epirob/GeorgeonMR11	paper	
+2011	conf/icdl-epirob/BoucennaGH11	paper	
+2011	conf/icdl-epirob/FrickerZY11	paper	
+2011	conf/icdl-epirob/RengerveHAQG11	paper	
+2011	conf/icdl-epirob/ChaoCT11	paper	
+2011	conf/icdl-epirob/NguyenBO11	paper	
+2012	conf/icdl-epirob/TakataHO12	paper	
+2012	conf/icdl-epirob/BeulsFK12	paper	
+2012	conf/icdl-epirob/RingS12	paper	
+2012	conf/icdl-epirob/RaudiesGKFA12	paper	
+2012	conf/icdl-epirob/ZhouDS12	paper	
+2012	conf/icdl-epirob/RibesCDM12	paper	
+2012	conf/icdl-epirob/TommasinoCMB12	paper	
+2012	conf/icdl-epirob/CalinonPC12	paper	
+2012	conf/icdl-epirob/KompellaLSPS12	paper	
+2012	conf/icdl-epirob/HosseiniE12	paper	
+2012	conf/icdl-epirob/BaxterGWB12	paper	
+2012	conf/icdl-epirob/WilesHBQC12	paper	
+2012	conf/icdl-epirob/VienE12	paper	
+2012	conf/icdl-epirob/KachergisYS12	paper	
+2012	conf/icdl-epirob/ChelianOZKB12	paper	
+2012	conf/icdl-epirob/ThomasB12	paper	
+2012	conf/icdl-epirob/LeitnerCHFSFTS12	paper	
+2012	conf/icdl-epirob/KaraouzeneGV12	paper	
+2012	conf/icdl-epirob/HasnainGM12	paper	
+2012	conf/icdl-epirob/BarbaroJFLD12	paper	
+2012	conf/icdl-epirob/WuCM12	paper	
+2012	conf/icdl-epirob/Wagner12	paper	
+2012	conf/icdl-epirob/FichtlAGJKK12	paper	
+2012	conf/icdl-epirob/LiCK12	paper	
+2012	conf/icdl-epirob/Gepperth12	paper	
+2012	conf/icdl-epirob/NiehausL12	paper	
+2012	conf/icdl-epirob/DuarteOC12	paper	
+2012	conf/icdl-epirob/ShamwellOBCOPP12	paper	
+2012	conf/icdl-epirob/HashemiSTEMPS12	paper	
+2012	conf/icdl-epirob/VikramTW12a	paper	
+2012	conf/icdl-epirob/Moulin-FrierO12	paper	
+2012	conf/icdl-epirob/HervouetB12	paper	
+2012	conf/icdl-epirob/Claveau12	paper	
+2012	conf/icdl-epirob/RosmanR12	paper	
+2012	conf/icdl-epirob/MavadatiM12	paper	
+2012	conf/icdl-epirob/SrivastavaSSS12	paper	
+2012	conf/icdl-epirob/JohnsonMFAM12	paper	
+2012	conf/icdl-epirob/OginoHFA12	paper	
+2012	conf/icdl-epirob/BaragliaNKA12	paper	
+2012	conf/icdl-epirob/Warlaumont12	paper	
+2012	conf/icdl-epirob/GreeffDB12	paper	
+2012	conf/icdl-epirob/HofreeRRBW12	paper	
+2012	conf/icdl-epirob/SakamotoK12	paper	
+2012	conf/icdl-epirob/NayakM12	paper	
+2012	conf/icdl-epirob/BhargavaCOOPPS12	paper	
+2012	conf/icdl-epirob/HesterS12	paper	
+2012	conf/icdl-epirob/OakesB12	paper	
+2012	conf/icdl-epirob/BonawitzUGT12	paper	
+2012	conf/icdl-epirob/MollahosseiniMS12	paper	
+2012	conf/icdl-epirob/YamadaK12	paper	
+2012	conf/icdl-epirob/OrosK12	paper	
+2012	conf/icdl-epirob/LopesO12	paper	
+2012	conf/icdl-epirob/GriffithsNMSKRW12	paper	
+2012	conf/icdl-epirob/GeorgeonMG12	paper	
+2012	conf/icdl-epirob/BoucennaDCG12	paper	
+2012	conf/icdl-epirob/PittiBCG12	paper	
+2012	conf/icdl-epirob/StulpO12	paper	
+2012	conf/icdl-epirob/NguyenO12	paper	
+2012	conf/icdl-epirob/NuovoM12	paper	
+2012	conf/icdl-epirob/RengerveBAG12	paper	
+2012	conf/icdl-epirob/NagaiNQFMA12	paper	
+2012	conf/icdl-epirob/MarraffaSCTB12	paper	
+2012	conf/icdl-epirob/SantucciBM12	paper	
+2012	conf/icdl-epirob/WangP12	paper	
+2012	conf/icdl-epirob/TakahashiNG12	paper	
+2012	conf/icdl-epirob/LeonceHH12	paper	
+2012	conf/icdl-epirob/WuM12	paper	
+2012	conf/icdl-epirob/ZhaoRTS12	paper	
+2012	conf/icdl-epirob/GaspersC12	paper	
+2012	conf/icdl-epirob/LohanRSNW12	paper	
+2012	conf/icdl-epirob/TalbottM12	paper	
+2012	conf/icdl-epirob/BergmannBB12	paper	
+2012	conf/icdl-epirob/ShibataK12	paper	
+2012	conf/icdl-epirob/ChattyGKLA12	paper	
+2012	conf/icdl-epirob/PalmerBF12	paper	
+2012	conf/icdl-epirob/ZhangSB12	paper	
+2012	conf/icdl-epirob/BrianSWRBAW12	paper	
+2012	conf/icdl-epirob/LeeLSS12	paper	
+2012	conf/icdl-epirob/BoydAK12	paper	
+2012	conf/icdl-epirob/VealeS12	paper	
+2012	conf/icdl-epirob/ZakerMMMC12	paper	
+2012	conf/icdl-epirob/JosephL12	paper	
+2012	conf/icdl-epirob/TalbottHM12	paper	
+2012	conf/icdl-epirob/SimsSC12	paper	
+2012	conf/icdl-epirob/WoehrerHSE12	paper	
+2012	conf/icdl-epirob/StoelenBBMC12	paper	
+2012	conf/icdl-epirob/SaundersLFN12	paper	
+2012	conf/icdl-epirob/SalamancaCLDWAWRB12	paper	
+2012	conf/icdl-epirob/VikramTW12	paper	
+2012	conf/icdl-epirob/BaillyAG12	paper	
+2012	conf/icdl-epirob/DykstraWSLCRB12	paper	
+2012	conf/icdl-epirob/RucinskiCB12	paper	
+2012	conf/icdl-epirob/HanouneQG12	paper	
+2012	conf/icdl-epirob/KuppuswamyHC12	paper	
+2012	conf/icdl-epirob/WhiteMS12	paper	
+2012	conf/icdl-epirob/MoriK12	paper	
+2012	conf/icdl-epirob/EskridgeH12	paper	
+2012	conf/icdl-epirob/WagleW12	paper	
+2012	conf/icdl-epirob/KazerounianLSRSS12	paper	
+2012	conf/icdl-epirob/LiuSLQ12	paper	
+2012	conf/icdl-epirob/MasuyamaYA12	paper	
+2012	conf/icdl-epirob/SchlesingerAJHG12	paper	
+2013	conf/icdl-epirob/ManginO13	paper	Poster Session 2
+2013	conf/icdl-epirob/GrandMHG13	paper	Poster Session 2
+2013	conf/icdl-epirob/ZgonnikovL13	paper	Poster Session 1
+2013	conf/icdl-epirob/BurlingYN13	paper	Poster Session 1
+2013	conf/icdl-epirob/HasnainMSMG13	paper	Poster Session 2
+2013	conf/icdl-epirob/YoshidaB13	paper	Poster Session 2
+2013	conf/icdl-epirob/SasakiYTK13	paper	Poster Session 2
+2013	conf/icdl-epirob/Ramirez-ContlaM13	paper	Poster Session 1
+2013	conf/icdl-epirob/RengerveHAQG13	paper	Poster Session 1
+2013	conf/icdl-epirob/KuppuswamyH13	paper	
+2013	conf/icdl-epirob/TheofilisLNDW13	paper	
+2013	conf/icdl-epirob/TakahashiNG13	paper	Poster Session 2
+2013	conf/icdl-epirob/Rolf13	paper	
+2013	conf/icdl-epirob/SowiskiG13	paper	Poster Session 2
+2013	conf/icdl-epirob/KaraouzeneGV13	paper	Poster Session 2
+2013	conf/icdl-epirob/ReinhartR13	paper	
+2013	conf/icdl-epirob/YamadaFK13	paper	
+2013	conf/icdl-epirob/HermansLRB13	paper	
+2013	conf/icdl-epirob/BenureauO13	paper	Poster Session 2
+2013	conf/icdl-epirob/SciuttiPNS13	paper	
+2013	conf/icdl-epirob/GeorgeonWG13	paper	Poster Session 1
+2013	conf/icdl-epirob/SoltoggioRLS13	paper	Poster Session 1
+2013	conf/icdl-epirob/PeniakMC13	paper	Poster Session 1
+2013	conf/icdl-epirob/PittiKQG13	paper	Poster Session 1
+2013	conf/icdl-epirob/StramandinoliMC13	paper	Poster Session 1
+2013	conf/icdl-epirob/BaragliaNA13	paper	Poster Session 2
+2013	conf/icdl-epirob/AksoyTVUGSW13	paper	
+2013	conf/icdl-epirob/VollmerWRC13	paper	
+2013	conf/icdl-epirob/JauffretBCGT13	paper	Poster Session 2
+2013	conf/icdl-epirob/Moulin-FrierO13	paper	
+2013	conf/icdl-epirob/LonesC13	paper	
+2013	conf/icdl-epirob/LoniniZCST13	paper	Poster Session 1
+2013	conf/icdl-epirob/FichtlAGMKK13	paper	Poster Session 2
+2013	conf/icdl-epirob/DawsonWRVFC13	paper	
+2013	conf/icdl-epirob/ShibataG13	paper	Poster Session 1
+2013	conf/icdl-epirob/Warlaumont13	paper	
+2013	conf/icdl-epirob/SuandaFSY13	paper	
+2013	conf/icdl-epirob/TalbottWM13	paper	
+2013	conf/icdl-epirob/Spranger13	paper	
+2013	conf/icdl-epirob/MurataNATS13	paper	Poster Session 1
+2013	conf/icdl-epirob/RebrovaPF13	paper	Poster Session 1
+2013	conf/icdl-epirob/Doncieux13	paper	
+2013	conf/icdl-epirob/VargasTM13	paper	Poster Session 1
+2013	conf/icdl-epirob/JeongPL13	paper	Poster Session 2
+2013	conf/icdl-epirob/BambachCY13	paper	
+2013	conf/icdl-epirob/OrhanOSK13	paper	
+2013	conf/icdl-epirob/OginoSA13	paper	Poster Session 1
+2013	conf/icdl-epirob/HoriiNA13	paper	Poster Session 2
+2013	conf/icdl-epirob/GrizouLO13	paper	
+2013	conf/icdl-epirob/HayesS13	paper	Poster Session 2
+2013	conf/icdl-epirob/NguyenILDGFPSO13	paper	Poster Session 1
+2013	conf/icdl-epirob/YoshidaUD13	paper	
+2013	conf/icdl-epirob/SasamotoNM13	paper	Poster Session 2
+2013	icdl2013-001	invited	Special Session 1: Constructive Developmental Science
+2013	icdl2013-002	invited	Special Session 1: Constructive Developmental Science
+2013	icdl2013-003	invited	Special Session 1: Constructive Developmental Science
+2013	icdl2013-004	invited	Special Session 1: Constructive Developmental Science
+2013	icdl2013-005	invited	Special Session 1: Constructive Developmental Science
+2013	icdl2013-006	invited	Special Session 2: Training in Robotics for Development of Cognition (RobotDoC)
+2013	icdl2013-007	invited	Special Session 2: Training in Robotics for Development of Cognition (RobotDoC)
+2013	icdl2013-008	invited	Special Session 2: Training in Robotics for Development of Cognition (RobotDoC)
+2013	icdl2013-009	invited	Special Session 2: Training in Robotics for Development of Cognition (RobotDoC)
+2013	icdl2013-010	invited	Special Session 3: Constructing Empathy
+2013	icdl2013-011	invited	Special Session 3: Constructing Empathy
+2013	icdl2013-012	invited	Special Session 3: Constructing Empathy
+2014	conf/icdl-epirob/GrzybCCF14	paper	Infant Development Studies
+2014	conf/icdl-epirob/MiardRGLGBO14	paper	Poster Session 2
+2014	conf/icdl-epirob/PengB14	paper	Poster Session 2
+2014	conf/icdl-epirob/WangHB14	paper	Affordances
+2014	conf/icdl-epirob/UgurP14	paper	Affordances
+2014	conf/icdl-epirob/MurataYAOTS14	paper	Neural Networks
+2014	conf/icdl-epirob/ShamsuddinYHM14	paper	Poster Session 2
+2014	conf/icdl-epirob/OubbatiRS14	paper	Poster Session 2
+2014	conf/icdl-epirob/KawaiAN14	paper	Neural Networks
+2014	conf/icdl-epirob/RolfA14	paper	Poster Session 1
+2014	conf/icdl-epirob/CostaSVSH14	paper	Poster Session 2
+2014	conf/icdl-epirob/HuAY14	paper	Poster Session 1
+2014	conf/icdl-epirob/HoriiGNNMA14	paper	Poster Session 1
+2014	conf/icdl-epirob/UgurSP14	paper	Affordances
+2014	conf/icdl-epirob/SchillaciHL14	paper	Poster Session 1
+2014	conf/icdl-epirob/BillingB14	paper	Dynamic Neural Fields
+2014	conf/icdl-epirob/OrtizB14	paper	Poster Session 2
+2014	conf/icdl-epirob/Rosman14	paper	Reinforcement Learning
+2014	conf/icdl-epirob/DebnathN14	paper	Poster Session 2
+2014	conf/icdl-epirob/SciuttiPPNS14	paper	Poster Session 2
+2014	conf/icdl-epirob/BenureauFO14	paper	Poster Session 2
+2014	conf/icdl-epirob/SequeiraMP14	paper	Poster Session 1
+2014	conf/icdl-epirob/KuppuswamyH14	paper	Poster Session 2
+2014	conf/icdl-epirob/KawaiOSNA14	paper	Poster Session 1
+2014	conf/icdl-epirob/SchlesingerJA14	paper	Infant Development Studies
+2014	conf/icdl-epirob/GayGW14	paper	Poster Session 1
+2014	conf/icdl-epirob/BrunoCC14	paper	Poster Session 1
+2014	conf/icdl-epirob/PratamaMC14	paper	Poster Session 1
+2014	conf/icdl-epirob/LapeyreRGNFDO14	paper	Poster Session 1
+2014	conf/icdl-epirob/IwakiTA14	paper	Poster Session 1
+2014	conf/icdl-epirob/CopeteNA14	paper	Poster Session 2
+2014	conf/icdl-epirob/LiHWK14	paper	Poster Session 1
+2014	conf/icdl-epirob/LuciwSKSS14	paper	Dynamic Neural Fields
+2014	conf/icdl-epirob/SprangerS14	paper	Language 1
+2014	conf/icdl-epirob/WieserC14	paper	Poster Session 1
+2014	conf/icdl-epirob/HervouetB14	paper	Poster Session 2
+2014	conf/icdl-epirob/PointeauPGD14	paper	Poster Session 1
+2014	conf/icdl-epirob/SantucciBM14	paper	Poster Session 2
+2014	conf/icdl-epirob/HayesGLRS14	paper	Poster Session 1
+2014	conf/icdl-epirob/FerreiraESLB14	paper	Poster Session 1
+2014	conf/icdl-epirob/SchrodtLNB14	paper	Poster Session 2
+2014	conf/icdl-epirob/TerekhovO14	paper	Poster Session 2
+2014	conf/icdl-epirob/GoncalvesASJB14	paper	Affordances
+2014	conf/icdl-epirob/SagarBEJKRW14	paper	Poster Session 1
+2014	conf/icdl-epirob/QinNKAA14	paper	Poster Session 1
+2014	conf/icdl-epirob/CelikkanatOPGSK14	paper	Language 2
+2014	conf/icdl-epirob/LonesLC14	paper	Poster Session 2
+2014	conf/icdl-epirob/UchibeD14	paper	Reinforcement Learning
+2014	conf/icdl-epirob/PriamikovT14	paper	Poster Session 2
+2014	conf/icdl-epirob/MoutinhoFGBS14	paper	Eye Movements and Attention
+2014	conf/icdl-epirob/BaragliaNA14	paper	Infant Development Studies
+2014	conf/icdl-epirob/SandamirskayaS14	paper	Dynamic Neural Fields
+2014	conf/icdl-epirob/VollmerGLRO14	paper	Language 2
+2014	conf/icdl-epirob/MartiIST14	paper	Poster Session 1
+2014	conf/icdl-epirob/CohenACB14	paper	Poster Session 1
+2014	conf/icdl-epirob/ClaudinoA14	paper	Infant Development Studies
+2014	conf/icdl-epirob/AksoySW14	paper	Poster Session 1
+2014	conf/icdl-epirob/LoweSB14	paper	Poster Session 2
+2014	conf/icdl-epirob/DrixH14	paper	Poster Session 2
+2014	conf/icdl-epirob/PhilippsenRW14	paper	Language 2
+2014	conf/icdl-epirob/McKennaLCBR14	paper	Poster Session 2
+2014	conf/icdl-epirob/LefortKG14	paper	Poster Session 2
+2014	conf/icdl-epirob/Saez-PonsLSD14	paper	Poster Session 1
+2014	conf/icdl-epirob/ZhongC14	paper	Poster Session 1
+2014	conf/icdl-epirob/DroniouIS14	paper	Reinforcement Learning
+2014	conf/icdl-epirob/KachergisY14	paper	Language 1
+2014	conf/icdl-epirob/HanouneGQ14	paper	Poster Session 2
+2014	conf/icdl-epirob/SperatiB14	paper	Eye Movements and Attention
+2014	conf/icdl-epirob/SantosFCB14	paper	Poster Session 2
+2014	conf/icdl-epirob/LohanR14	paper	Poster Session 1
+2014	conf/icdl-epirob/ClementROL14	paper	Poster Session 2
+2014	conf/icdl-epirob/VikramTZST14	paper	Eye Movements and Attention
+2014	conf/icdl-epirob/KnipsZRPS14	paper	Poster Session 2
+2014	conf/icdl-epirob/StrubWRS14	paper	Dynamic Neural Fields
+2014	conf/icdl-epirob/Warlaumont14	paper	Infant Development Studies
+2014	conf/icdl-epirob/BhatMRSM14	paper	Poster Session 2
+2014	conf/icdl-epirob/CruzMWW14	paper	Poster Session 1
+2014	conf/icdl-epirob/JungHT14	paper	Neural Networks
+2014	conf/icdl-epirob/VicenteFJB14	paper	Poster Session 1
+2014	conf/icdl-epirob/Moulin-FrierRO14	paper	Poster Session 1
+2014	conf/icdl-epirob/KachergisKBH14	paper	Poster Session 2
+2015	conf/icdl-epirob/NariokaS15	paper	Babybot Challenge
+2015	conf/icdl-epirob/ChenY15	paper	Oral Session 5
+2015	conf/icdl-epirob/LefortG15	paper	Oral Session 6
+2015	conf/icdl-epirob/WangSZM15	paper	Poster Session 1
+2015	conf/icdl-epirob/BarnaudDBS15	paper	Poster Session 2
+2015	conf/icdl-epirob/ChangBD15	paper	Poster Session 1
+2015	conf/icdl-epirob/Moulin-FrierSV15	paper	Oral Session 4
+2015	conf/icdl-epirob/YehWCSS15	paper	Poster Session 2
+2015	conf/icdl-epirob/ParkJH15	paper	Poster Session 1
+2015	conf/icdl-epirob/NuovoCC15	paper	Oral Session 8
+2015	conf/icdl-epirob/ContiNN15	paper	Poster Session 2
+2015	conf/icdl-epirob/ChenF15	paper	Poster Session 1
+2015	conf/icdl-epirob/SchlesingerJA15	paper	Oral Session 3
+2015	conf/icdl-epirob/RosmanHS15	paper	Oral Session 6
+2015	conf/icdl-epirob/BraudPG15	paper	Poster Session 2
+2015	conf/icdl-epirob/GilmoreRJ15	paper	Oral Session 2
+2015	conf/icdl-epirob/HechtG15	paper	Poster Session 2
+2015	conf/icdl-epirob/RenaudoGCK15	paper	Poster Session 2
+2015	conf/icdl-epirob/OvedNB15	paper	Poster Session 1
+2015	conf/icdl-epirob/ZaadnoordijkHMK15	paper	Poster Session 1
+2015	conf/icdl-epirob/StramandinoliTP15	paper	Poster Session 2
+2015	conf/icdl-epirob/PelzPK15	paper	Poster Session 2
+2015	conf/icdl-epirob/GuoWW15	paper	Poster Session 1
+2015	conf/icdl-epirob/TraftonHL15	paper	Babybot Challenge
+2015	conf/icdl-epirob/ClabaughRSM15	paper	Oral Session 7
+2015	conf/icdl-epirob/BenureauO15	paper	Poster Session 1
+2015	conf/icdl-epirob/PengB15	paper	Poster Session 1
+2015	conf/icdl-epirob/ParkT15	paper	Oral Session 4
+2015	conf/icdl-epirob/Deak15	paper	Oral Session 4
+2015	conf/icdl-epirob/OberlinT15	paper	Poster Session 2
+2015	conf/icdl-epirob/RekabdarNNK15	paper	Poster Session 2
+2015	conf/icdl-epirob/NariokaRS15	paper	Poster Session 1
+2015	conf/icdl-epirob/NakajoMAO15	paper	Oral Session 8
+2015	conf/icdl-epirob/ShawLL15	paper	Poster Session 1
+2015	conf/icdl-epirob/PriamikovNST15	paper	Oral Session 2
+2015	conf/icdl-epirob/UgurBSN15	paper	Poster Session 1
+2015	conf/icdl-epirob/ShawLGLKLS15	paper	Babybot Challenge
+2015	conf/icdl-epirob/CrayeFG15	paper	Oral Session 1
+2015	conf/icdl-epirob/SequeiraMMP15	paper	Oral Session 7
+2015	conf/icdl-epirob/FolgheraiterTN15	paper	Poster Session 2
+2015	conf/icdl-epirob/MurataTNYAOS15	paper	Oral Session 7
+2015	conf/icdl-epirob/ForestierO15	paper	Poster Session 2
+2015	conf/icdl-epirob/BaragliaCNA15	paper	Babybot Challenge
+2015	conf/icdl-epirob/RolfA15	paper	Oral Session 8
+2015	conf/icdl-epirob/TwomeyW15	paper	Oral Session 1
+2015	conf/icdl-epirob/MurakamiKBT15	paper	Oral Session 5
+2015	conf/icdl-epirob/BechtleSH15	paper	Poster Session 2
+2015	conf/icdl-epirob/SchuellerO15	paper	Oral Session 6
+2015	conf/icdl-epirob/MaestreCGD15	paper	Oral Session 1
+2015	conf/icdl-epirob/Spranger15	paper	Oral Session 5
+2015	conf/icdl-epirob/LaflaquiereH15	paper	Poster Session 2
+2015	conf/icdl-epirob/ZibnerTS15a	paper	Oral Session 3
+2015	conf/icdl-epirob/BalasO15	paper	Oral Session 2
+2015	conf/icdl-epirob/SchmerlingSH15	paper	Oral Session 3
+2015	conf/icdl-epirob/MahdiSAQ15	paper	Poster Session 1
+2015	conf/icdl-epirob/ChandrapalaST15	paper	Poster Session 1
+2015	conf/icdl-epirob/ChelianPPLB15	paper	Poster Session 1
+2015	conf/icdl-epirob/GepperthHLK15	paper	Poster Session 2
+2015	conf/icdl-epirob/ClaudinoCA15	paper	Poster Session 1
+2015	conf/icdl-epirob/ShultzLSY15	paper	Poster Session 2
+2015	conf/icdl-epirob/ZibnerTS15	paper	Babybot Challenge
+2016	conf/icdl-epirob/LittleBKLR16	paper	
+2016	conf/icdl-epirob/BarnaudSDB16	paper	
+2016	conf/icdl-epirob/WongG16	paper	
+2016	conf/icdl-epirob/StapelRH16	paper	
+2016	conf/icdl-epirob/Hameed16	paper	
+2016	conf/icdl-epirob/StramandinoliTP16	paper	
+2016	conf/icdl-epirob/ZaadnoordijkOKH16	paper	
+2016	conf/icdl-epirob/PhilippsenRW16	paper	
+2016	conf/icdl-epirob/HuangUD16	paper	
+2016	conf/icdl-epirob/Hemion16	paper	
+2016	conf/icdl-epirob/CarrereA16	paper	
+2016	conf/icdl-epirob/SarathyS16	paper	
+2016	conf/icdl-epirob/CarbajalDTD16	paper	
+2016	conf/icdl-epirob/BambachSCY16	paper	
+2016	conf/icdl-epirob/LuoHLW16	paper	
+2016	conf/icdl-epirob/NettleEL16	paper	
+2016	conf/icdl-epirob/CopeteNA16	paper	
+2016	conf/icdl-epirob/MatriconFO16	paper	
+2016	conf/icdl-epirob/TaniguchiNN16	paper	
+2016	conf/icdl-epirob/MahzoonYI16	paper	
+2016	conf/icdl-epirob/OkajimaSH16	paper	
+2016	conf/icdl-epirob/SalgadoPBD16	paper	
+2016	conf/icdl-epirob/DuminyND16	paper	
+2016	conf/icdl-epirob/TekulveZS16	paper	
+2016	conf/icdl-epirob/Strack16	paper	
+2016	conf/icdl-epirob/ChenMAOTS16	paper	
+2016	conf/icdl-epirob/GoffFD16	paper	
+2016	conf/icdl-epirob/ClerkinHRYS16	paper	
+2016	conf/icdl-epirob/LuoHDLW16	paper	
+2016	conf/icdl-epirob/LuckingRWS16	paper	
+2016	conf/icdl-epirob/LanillosDC16	paper	
+2016	conf/icdl-epirob/Rat-FischerKPB16	paper	
+2016	conf/icdl-epirob/HwangJKT16	paper	
+2016	conf/icdl-epirob/GuedjouBC16	paper	
+2016	conf/icdl-epirob/LewkowiczGSKLS16	paper	
+2016	conf/icdl-epirob/GuertelSH16	paper	
+2016	conf/icdl-epirob/ForestierO16	paper	
+2016	conf/icdl-epirob/OtworowskaZWKR16	paper	
+2016	conf/icdl-epirob/MurakamiBKKT16	paper	
+2016	conf/icdl-epirob/GepperthL16	paper	
+2016	conf/icdl-epirob/ReaMS16	paper	
+2016	conf/icdl-epirob/DerM16	paper	
+2016	conf/icdl-epirob/PatacchiolaC16	paper	
+2016	conf/icdl-epirob/PicoSHL16	paper	
+2016	conf/icdl-epirob/WieserC16	paper	
+2016	conf/icdl-epirob/LeonardiNRR16	paper	
+2016	conf/icdl-epirob/BunlonGCB16	paper	
+2016	conf/icdl-epirob/MahoorMM16	paper	
+2016	conf/icdl-epirob/BechtleSH16	paper	
+2016	conf/icdl-epirob/ChenBF16	paper	
+2016	conf/icdl-epirob/KumarSLGSL16	paper	
+2016	conf/icdl-epirob/VignoloNSROS16	paper	
+2016	conf/icdl-epirob/TakabuchiIK16	paper	
+2016	conf/icdl-epirob/PrucksakornJTLC16	paper	
+2016	conf/icdl-epirob/RombergZNTY16	paper	
+2016	conf/icdl-epirob/Laflaquiere16	paper	
+2016	conf/icdl-epirob/BraudPG16	paper	
+2016	conf/icdl-epirob/Sheya16	paper	
+2016	conf/icdl-epirob/GayMC16	paper	
+2016	conf/icdl-epirob/CrayeFG16	paper	
+2016	conf/icdl-epirob/HinautTW16	paper	
+2016	conf/icdl-epirob/SprangerB16	paper	
+2016	conf/icdl-epirob/Zeno16	paper	
+2016	conf/icdl-epirob/SridharanM16	paper	
+2017	conf/icdl-epirob/CamilleriP17	paper	Poster Session: Tuesday
+2017	conf/icdl-epirob/OliveiraONB17	paper	Poster Session: Tuesday
+2017	conf/icdl-epirob/BambachCSY17	paper	Visual object learning
+2017	conf/icdl-epirob/MadokoroSNS17	paper	Poster Session: Thursday
+2017	conf/icdl-epirob/MaestreMGD17	paper	Poster Session: Thursday
+2017	conf/icdl-epirob/0002WMFW17	paper	Poster Session: Wednesday
+2017	conf/icdl-epirob/BurgerWDC17	paper	Poster Session: Tuesday
+2017	conf/icdl-epirob/KlimmaschLLST17	paper	Sensorimotor learning and control 1
+2017	conf/icdl-epirob/AntunesSMJSC17	paper	Grounding of knowledge
+2017	conf/icdl-epirob/LanillosDC17	paper	Poster Session: Tuesday
+2017	conf/icdl-epirob/BarakaMV17	paper	Poster Session: Wednesday
+2017	conf/icdl-epirob/MeedenB17	paper	Poster Session: Wednesday
+2017	conf/icdl-epirob/Acevedo-ValleHA17	paper	Exploration
+2017	conf/icdl-epirob/GayMC17	paper	Poster Session: Thursday
+2017	conf/icdl-epirob/HwangKACT17	paper	Neural networks
+2017	conf/icdl-epirob/ElfwingS17	paper	Reward and value systems
+2017	conf/icdl-epirob/HoffmannCSHFLO17	paper	Poster Session: Tuesday
+2017	conf/icdl-epirob/HafezWW17	paper	Poster Session: Tuesday
+2017	conf/icdl-epirob/WojtakFLBE17	paper	Interaction
+2017	conf/icdl-epirob/LovikenH17	paper	Exploration
+2017	conf/icdl-epirob/AnserminGRMM17	paper	Poster Session: Thursday
+2017	conf/icdl-epirob/Sanchez-FiblaMV17	paper	Poster Session: Tuesday
+2017	conf/icdl-epirob/IdeiMCYTO17	paper	Developmental disorders
+2017	conf/icdl-epirob/KimWNG17	paper	Poster Session: Wednesday
+2017	conf/icdl-epirob/IchinosePKSAM17	paper	Poster Session: Wednesday
+2017	conf/icdl-epirob/BertholdH17	paper	Poster Session: Tuesday
+2017	conf/icdl-epirob/NguyenLKGC17	paper	Sensorimotor learning and control 1
+2017	conf/icdl-epirob/MiyukiHT17	paper	Language
+2017	conf/icdl-epirob/Moulin-FrierPAS17	paper	Poster Session: Thursday
+2017	conf/icdl-epirob/CaccavaleSFFLF17	paper	Poster Session: Tuesday
+2017	conf/icdl-epirob/PartL17	paper	Visual object learning
+2017	conf/icdl-epirob/PiccoloLBSI17	paper	Developmental disorders
+2017	conf/icdl-epirob/AlyD17	paper	Poster Session: Thursday
+2017	conf/icdl-epirob/ShamwellNP17	paper	Predictive models
+2017	conf/icdl-epirob/NevensS17	paper	Poster Session: Wednesday
+2017	conf/icdl-epirob/ParisiBKWYLLW17	paper	Sensorimotor learning and control 2
+2017	conf/icdl-epirob/BraudGSLS17	paper	Visual object learning
+2017	conf/icdl-epirob/OlierBRMR17	paper	Grounding of knowledge
+2017	conf/icdl-epirob/Navarro-Guerrero17	paper	Reward and value systems
+2017	conf/icdl-epirob/SaponaroVDJBS17	paper	Poster Session: Thursday
+2017	conf/icdl-epirob/PicoSHL17	paper	Predictive models
+2017	conf/icdl-epirob/KawaiTPA17	paper	Neural networks
+2017	conf/icdl-epirob/TakimotoKPA17	paper	Poster Session: Tuesday
+2017	conf/icdl-epirob/Kubisch17	paper	Poster Session: Wednesday
+2017	conf/icdl-epirob/TwiefelHW17	paper	Poster Session: Wednesday
+2017	conf/icdl-epirob/PanznerC17	paper	Poster Session: Thursday
+2017	conf/icdl-epirob/AlyTT17	paper	Poster Session: Thursday
+2017	conf/icdl-epirob/MartoM0G17	paper	Poster Session: Thursday
+2017	conf/icdl-epirob/WangPY17	paper	Poster Session: Tuesday
+2017	conf/icdl-epirob/ChongSKJRR17	paper	Interaction
+2017	conf/icdl-epirob/SeepanomwanSB17	paper	Poster Session: Thursday
+2017	conf/icdl-epirob/ZhongOCY17	paper	Poster Session: Wednesday
+2017	conf/icdl-epirob/FigueiredoDBSA17	paper	Poster Session: Tuesday
+2017	conf/icdl-epirob/TadaHT17	paper	Language
+2017	conf/icdl-epirob/ZhuTS17	paper	Sensorimotor learning and control 2
+2017	conf/icdl-epirob/SadeghiSK17	paper	Language
+2017	icdl2017-001	paper	Late-Breaking Results
+2017	icdl2017-002	paper	Late-Breaking Results
+2017	icdl2017-003	paper	Late-Breaking Results
+2017	icdl2017-004	paper	Late-Breaking Results
+2017	icdl2017-005	paper	Late-Breaking Results
+2017	icdl2017-006	paper	Late-Breaking Results
+2017	icdl2017-007	paper	Late-Breaking Results
+2017	icdl2017-008	paper	Late-Breaking Results
+2017	icdl2017-009	paper	Late-Breaking Results
+2017	icdl2017-010	paper	Late-Breaking Results
+2017	icdl2017-011	paper	Late-Breaking Results
+2017	icdl2017-012	paper	Late-Breaking Results
+2018	conf/icdl-epirob/TaniguchiFT18	paper	Language Learning
+2018	conf/icdl-epirob/GuoLZMAZX18	paper	Poster Session 1
+2018	conf/icdl-epirob/PagliariniHL18	paper	Poster Session 3
+2018	conf/icdl-epirob/RolfCS18	paper	Social Learning
+2018	conf/icdl-epirob/HinzLMC18	paper	Body Schema
+2018	conf/icdl-epirob/HieidaHN18	paper	Poster Session 1
+2018	conf/icdl-epirob/OrtizL18	paper	Neural Networks
+2018	conf/icdl-epirob/WuTYKMSO18	paper	Poster Session 2
+2018	conf/icdl-epirob/KhanKB18	paper	Architectures
+2018	conf/icdl-epirob/ZhuZTS18	paper	Poster Session 3
+2018	conf/icdl-epirob/CauliVKDBCS18	paper	Action Selection and Learning
+2018	conf/icdl-epirob/Raczaszek-Leonardi18	paper	Language Learning
+2018	conf/icdl-epirob/KawaiTPA18	paper	Babybot Challenge
+2018	conf/icdl-epirob/SaitoKMOS18	paper	Poster Session 1
+2018	conf/icdl-epirob/KaneroFOUKAKG18	paper	Social Learning
+2018	conf/icdl-epirob/TekdenUNO18	paper	Poster Session 2
+2018	conf/icdl-epirob/ZhangN18	paper	Body Schema
+2018	conf/icdl-epirob/KirtayVAFL18	paper	Poster Session 3
+2018	conf/icdl-epirob/AntunesLC18	paper	Neural Networks
+2018	conf/icdl-epirob/AbrossimoffPG18	paper	Babybot Challenge
+2018	conf/icdl-epirob/QueibetaerHIAS18	paper	Action Selection and Learning
+2018	conf/icdl-epirob/WangEU18	paper	Poster Session 2
+2018	conf/icdl-epirob/SchulzQIA18	paper	Poster Session 1
+2018	conf/icdl-epirob/LangSH18	paper	Poster Session 3
+2018	conf/icdl-epirob/Hinaut18	paper	Poster Session 3
+2018	conf/icdl-epirob/ZimmerBD18	paper	Action Selection and Learning
+2018	conf/icdl-epirob/PhilippsenN18	paper	Poster Session 1
+2018	conf/icdl-epirob/OzakiT18	paper	Language Learning
+2018	conf/icdl-epirob/BaldassarreMSSJ18	paper	Poster Session 1
+2018	conf/icdl-epirob/SenerU18	paper	Poster Session 1
+2018	conf/icdl-epirob/HirabayashiO18	paper	Poster Session 3
+2018	conf/icdl-epirob/KaiserLTSHRD18	paper	Poster Session 2
+2018	conf/icdl-epirob/HeinrichAW18	paper	Neural Networks
+2018	conf/icdl-epirob/DhakanMRS18	paper	Architectures
+2018	conf/icdl-epirob/MelicioFABS18	paper	Architectures
+2018	conf/icdl-epirob/LuoNZW18	paper	Poster Session 2
+2018	conf/icdl-epirob/CharisiLG18	paper	Social Learning
+2018	conf/icdl-epirob/AiWCCHFLZ18	paper	Poster Session 2
+2018	conf/icdl-epirob/ZenhaVJB18	paper	Body Schema
+2018	conf/icdl-epirob/PetitDWDC18	paper	Poster Session 2
+2018	conf/icdl-epirob/VillalpandoSH18	paper	Poster Session 3
+2018	conf/icdl-epirob/Laflaquiere18	paper	Poster Session 1
+2018	icdl2018-001	paper	Short Posters
+2018	icdl2018-002	paper	Short Posters
+2018	icdl2018-003	paper	Short Posters
+2018	icdl2018-004	paper	Short Posters
+2018	icdl2018-005	paper	Short Posters
+2019	conf/icdl-epirob/MurataSSO19	paper	
+2019	conf/icdl-epirob/BourdonnayeTCT19	paper	
+2019	conf/icdl-epirob/SmythKP19	paper	
+2019	conf/icdl-epirob/SciuttiS19	paper	
+2019	conf/icdl-epirob/GeorgieSH19	paper	
+2019	conf/icdl-epirob/KerzelEHAW19	paper	
+2019	conf/icdl-epirob/GoudzwaardSK19	paper	
+2019	conf/icdl-epirob/LaflaquiereH19	paper	
+2019	conf/icdl-epirob/FoglinoCL19	paper	
+2019	conf/icdl-epirob/NguyenLD19	paper	
+2019	conf/icdl-epirob/FujiiKK19	paper	
+2019	conf/icdl-epirob/CastelblancoDGG19	paper	
+2019	conf/icdl-epirob/PospichalFPM19	paper	
+2019	conf/icdl-epirob/ElmlingerSS019	paper	
+2019	conf/icdl-epirob/HiguchiKSFK19	paper	
+2019	conf/icdl-epirob/GizziCS19	paper	
+2019	conf/icdl-epirob/KobayashiAGDC19	paper	
+2019	conf/icdl-epirob/TeigenET19	paper	
+2019	conf/icdl-epirob/NieLLW19	paper	
+2019	conf/icdl-epirob/BrinckB19	paper	
+2019	conf/icdl-epirob/HinautS19	paper	
+2019	conf/icdl-epirob/TekulveS19	paper	
+2019	conf/icdl-epirob/SaplacanH19	paper	
+2019	conf/icdl-epirob/SilversteinWPT19	paper	
+2019	conf/icdl-epirob/HafezWKW19	paper	
+2019	conf/icdl-epirob/ElmlingerSG19	paper	
+2019	conf/icdl-epirob/PizzutoHCC19	paper	
+2019	conf/icdl-epirob/IchikawaMHIAKNO19	paper	
+2019	conf/icdl-epirob/JouaitiH19	paper	
+2019	conf/icdl-epirob/EppeMW19	paper	
+2019	conf/icdl-epirob/SantucciBC19	paper	
+2019	conf/icdl-epirob/OlivaPN19	paper	
+2019	conf/icdl-epirob/JegorovaDH19	paper	
+2019	conf/icdl-epirob/TanevskaRSCS19	paper	
+2019	conf/icdl-epirob/SerhanC19	paper	
+2019	conf/icdl-epirob/PhilippsenN19	paper	
+2019	conf/icdl-epirob/BizonGHORFVSSTW19	paper	
+2019	conf/icdl-epirob/SchroerSG19	paper	
+2019	conf/icdl-epirob/AlamriP19	paper	
+2019	conf/icdl-epirob/WeberMTS19	paper	
+2019	conf/icdl-epirob/DehbanCVBS19	paper	
+2019	conf/icdl-epirob/RohlfingG19	paper	
+2019	conf/icdl-epirob/TatiyaHHS19	paper	
+2019	conf/icdl-epirob/RayyesS19	paper	
+2019	conf/icdl-epirob/NooriUT19	paper	
+2019	conf/icdl-epirob/AuddyMW19	paper	
+2019	conf/icdl-epirob/DuranP19	paper	
+2019	conf/icdl-epirob/VinanziGC19	paper	
+2019	conf/icdl-epirob/JouaitiH19a	paper	
+2019	conf/icdl-epirob/deDMS19	paper	
+2019	conf/icdl-epirob/NguyenHPM19	paper	
+2020	conf/icdl-epirob/KatsumuraYNHT20	paper	
+2020	conf/icdl-epirob/DuarteCSB20	paper	Social Interaction: Posters
+2020	conf/icdl-epirob/ZhuTS20	paper	
+2020	conf/icdl-epirob/BrinckHSWJB20	paper	Social Interaction: Posters
+2020	conf/icdl-epirob/BertoRRCSGC20	paper	
+2020	conf/icdl-epirob/BhavnaniR20	paper	Social Interaction: Posters
+2020	conf/icdl-epirob/Gonzalez-Billandon20	paper	
+2020	conf/icdl-epirob/SmithR20	paper	
+2020	conf/icdl-epirob/MukhlishPB20	paper	
+2020	conf/icdl-epirob/AerdkerFS20	paper	
+2020	conf/icdl-epirob/SchillaciC020	paper	
+2020	conf/icdl-epirob/SandiniR20	paper	
+2020	conf/icdl-epirob/KocherSHYKG20	paper	Social Interaction: Posters
+2020	conf/icdl-epirob/DinhH20	paper	
+2020	conf/icdl-epirob/ChenLRZEHMSZK20	paper	
+2020	conf/icdl-epirob/KnollHHCTW20	paper	
+2020	conf/icdl-epirob/GamaSRH20	paper	Developmental Technology: Posters
+2020	conf/icdl-epirob/KirtayWPKRHH20	paper	
+2020	conf/icdl-epirob/PhilippsenTN20	paper	
+2020	conf/icdl-epirob/SancaktarGL20	paper	Developmental Technology: Posters
+2020	conf/icdl-epirob/PothulaMNIP20	paper	Developmental Technology: Posters
+2020	conf/icdl-epirob/Rolf20	paper	
+2020	conf/icdl-epirob/PapluMB20	paper	Social Interaction: Talks
+2020	conf/icdl-epirob/PetitD020	paper	
+2020	conf/icdl-epirob/LourencoVW20	paper	
+2020	conf/icdl-epirob/NairHVNNSRBOS20	paper	
+2020	conf/icdl-epirob/BarrosT0S20	paper	
+2020	conf/icdl-epirob/OzturkcuUO20	paper	
+2020	conf/icdl-epirob/Ayala0CRFD20	paper	
+2020	conf/icdl-epirob/MoriMO20	paper	Developmental Technology: Posters
+2020	conf/icdl-epirob/FerreiraJGBFF20	paper	
+2020	conf/icdl-epirob/GaoEC20	paper	
+2020	conf/icdl-epirob/WilmotST20	paper	
+2020	conf/icdl-epirob/Weng20	paper	
+2020	icdl2020-001	journal	Journal Track
+2020	icdl2020-002	journal	Journal Track
+2020	icdl2020-003	journal	Journal Track
+2020	icdl2020-004	journal	Journal Track
+2020	icdl2020-005	journal	Journal Track
+2020	icdl2020-006	journal	Journal Track
+2020	icdl2020-007	journal	Journal Track
+2020	icdl2020-008	journal	Journal Track
+2020	icdl2020-009	journal	Journal Track
+2020	icdl2020-010	journal	Journal Track
+2020	icdl2020-011	journal	Journal Track
+2020	icdl2020-012	journal	Journal Track
+2020	icdl2020-013	journal	Journal Track
+2021	conf/icdl/Weng21	paper	
+2021	conf/icdl/LeHOAFF21	paper	
+2021	conf/icdl/Gonzalez-Billandon21	paper	
+2021	conf/icdl/SadeghiSOB21	paper	
+2021	conf/icdl/OrbikAL21	paper	
+2021	conf/icdl/Maruyama21	paper	
+2021	conf/icdl/Al-HusainiR21	paper	
+2021	conf/icdl/RobertsM21	paper	
+2021	conf/icdl/ChenWH21	paper	
+2021	conf/icdl/OzkanGHHJ21	paper	
+2021	conf/icdl/LiWSLDZ21	paper	
+2021	conf/icdl/TakadaOK21	paper	
+2021	conf/icdl/Stegemann-Philipps21	paper	
+2021	conf/icdl/AlQallafA21	paper	
+2021	conf/icdl/LalSLQR21	paper	
+2021	conf/icdl/FangWLZLL21	paper	
+2021	conf/icdl/SloninaBBWFAJV21	paper	
+2021	conf/icdl/LiQZ21	paper	
+2021	conf/icdl/MassariBMK21	paper	
+2021	conf/icdl/MirKSW21	paper	
+2021	conf/icdl/ZhouGZW21	paper	
+2021	conf/icdl/PitsillosPJA21	paper	
+2021	conf/icdl/Lopez-PerezLRBK21	paper	
+2021	conf/icdl/GizziALRS21	paper	
+2021	conf/icdl/PagliariniLH21	paper	
+2021	conf/icdl/PapluAB21	paper	
+2021	conf/icdl/KirtayCLH21	paper	
+2021	conf/icdl/GarelloLRMNS21	paper	
+2021	conf/icdl/OzdemirKW21	paper	
+2021	conf/icdl/SchroerY21	paper	
+2021	conf/icdl/WeiFLZL21	paper	
+2021	conf/icdl/VealeCI21	paper	
+2021	conf/icdl/MotaS21	paper	
+2021	conf/icdl/KatoST21	paper	
+2021	conf/icdl/SagarMHMPNYCKJT21	paper	
+2021	conf/icdl/KirtayOAH21	paper	
+2021	conf/icdl/MatsumotoTK21	paper	
+2021	conf/icdl/LiuGLS21	paper	
+2021	conf/icdl/GullettaEB21	paper	
+2021	conf/icdl/BaldassarreMSC21	paper	
+2021	conf/icdl/MercierRRAV21	paper	
+2021	conf/icdl/BertoCSGC21	paper	
+2021	conf/icdl/KnollHCW21	paper	
+2021	conf/icdl/BayramUAO21	paper	
+2021	conf/icdl/GoriVCVC21	paper	
+2022	conf/icdl/AyubND22	paper	Poster Session 3
+2022	conf/icdl/Maroto-GomezMMG22	paper	Poster Session 3
+2022	conf/icdl/SejnovaS22	paper	Poster Session 2
+2022	conf/icdl/KirtayOKAH22	paper	Poster Session 3
+2022	conf/icdl/DoganK22	paper	Poster Session 2
+2022	conf/icdl/DiasSMB22	paper	Perception and Vision
+2022	conf/icdl/IshigeTK22	paper	
+2022	conf/icdl/BalaoDMS22	paper	Poster Session 2
+2022	conf/icdl/ZhangZLLWL22	paper	Poster Session 2
+2022	conf/icdl/KimKK22	paper	Early Sensorimotor Development
+2022	conf/icdl/LastricoGRNMSC22	paper	Autonomous Learning and Social Robots
+2022	conf/icdl/Al-HusainiR22	paper	Poster Session 2
+2022	conf/icdl/RoderEW22	paper	
+2022	conf/icdl/LiCTN22	paper	
+2022	conf/icdl/JouaitiD22	paper	Poster Session 1
+2022	conf/icdl/RaggioliC22	paper	
+2022	conf/icdl/KouvoutsakisKK22	paper	Autonomous Learning and Social Robots
+2022	conf/icdl/TaniguchiMYT22	paper	Poster Session 1
+2022	conf/icdl/BenureauT22	paper	
+2022	conf/icdl/SchydloSDJS22	paper	Poster Session 1
+2022	conf/icdl/LemhaouriCC22	paper	Poster Session 3
+2022	conf/icdl/ChenP22	paper	Poster Session 3
+2022	conf/icdl/BonziniSMCJ22	paper	Poster Session 1
+2022	conf/icdl/GoelSSSS22	paper	Predictive and Adaptive Behaviours
+2022	conf/icdl/TsutsuiWWZCY22	paper	Poster Session 3
+2022	conf/icdl/YoungquistSDG22	paper	Poster Session 1
+2022	conf/icdl/MarcelOH22	paper	Poster Session 3
+2022	conf/icdl/GayJG22	paper	Poster Session 1
+2022	conf/icdl/RamicicSB22	paper	Poster Session 2
+2022	conf/icdl/KaralusL22	paper	Poster Session 3
+2022	conf/icdl/RomeroBDS22	paper	Autonomous Learning and Social Robots
+2022	conf/icdl/BahMC22	paper	Poster Session 2
+2022	conf/icdl/DoctorGG22	paper	Predictive and Adaptive Behaviours
+2022	conf/icdl/GarelloRNS22	paper	Perception and Vision
+2022	conf/icdl/MatternLEAT22	paper	Cognition
+2022	conf/icdl/LuipersKCSRJ22	paper	Poster Session 2
+2022	conf/icdl/CardosoB22	paper	Poster Session 3
+2022	conf/icdl/TakadaSOK22	paper	Poster Session 1
+2022	conf/icdl/CoppolaJ22	paper	Poster Session 1
+2022	conf/icdl/DevillersCADL22	paper	Cognition
+2022	conf/icdl/DiMercurioSC22	paper	Early Sensorimotor Development
+2022	conf/icdl/Gamboa-MonteroB22	paper	Poster Session 1
+2022	conf/icdl/GumbschAEMB22	paper	Predictive and Adaptive Behaviours
+2022	conf/icdl/Marques-Villarroya22	paper	Poster Session 2
+2022	conf/icdl/StrandRWSTE22	paper	Poster Session 2
+2022	conf/icdl/ShimmyoOA22	paper	Poster Session 3
+2022	conf/icdl/FurukawaTHT22	paper	Poster Session 1
+2022	conf/icdl/MooreORM22	paper	Cognition
+2022	conf/icdl/KhouryPGMH22	paper	Early Sensorimotor Development
+2022	conf/icdl/SankarLR22	paper	
+2022	conf/icdl/AubretTT22	paper	Poster Session 1
+2022	conf/icdl/MalinovskaFHH22	paper	Poster Session 3
+2022	conf/icdl/MongileTRS22	paper	Poster Session 2
+2022	conf/icdl/KaltenbergerOB22	paper	Perception and Vision
+2023	conf/icdl/YanYFTSSS23	paper	Multimodal Perception, Haptic and Tactile Perception
+2023	conf/icdl/Isaka23	paper	Machine Learning Methods for Robot Development
+2023	conf/icdl/ZademMN23	paper	Grounding of Knowledge and Development of Representations, Multimodal Perception
+2023	conf/icdl/SchaumloffelART23	paper	Award Session 2
+2023	conf/icdl/LiLZN23	paper	Language, Concept, Active Learning
+2023	conf/icdl/XiPS23	paper	Human-human and Human-robot Interaction and Communication
+2023	conf/icdl/ChenLWB23	paper	Prediction, Planning and Problem Solving
+2023	conf/icdl/WangWCGY23	paper	Machine Learning Methods for Robot Development
+2023	conf/icdl/TanXCL23	paper	Human-human and Human-robot Interaction and Communication
+2023	conf/icdl/ZhangZ23	paper	Prediction, Planning and Problem Solving
+2023	conf/icdl/GuP23	paper	Cognitive Vision
+2023	conf/icdl/ChaiLLLKC23	paper	Machine Learning Methods for Robot Development
+2023	conf/icdl/LiuLB23	paper	Active Learning, Statistical Learning
+2023	conf/icdl/FengH23	paper	Robot Prototyping of Human and Animal Skills
+2023	conf/icdl/IshiiHNM23	paper	Development of Skills in Biological Systems and Robots
+2023	conf/icdl/HanLWS23	paper	Multimodal Perception, Haptic and Tactile Perception
+2023	conf/icdl/Ho23	paper	Human-human and Human-robot Interaction and Communication
+2023	conf/icdl/ZhangPCGZ23	paper	Machine Learning Methods for Robot Development
+2023	conf/icdl/RazaNLCLCL23	paper	Award Session 2
+2023	conf/icdl/FengG23	paper	Development of Skills in Biological Systems and Robots
+2023	conf/icdl/RaabeLYCYST23	paper	Cognitive Vision
+2023	conf/icdl/LiLHSSE23	paper	Machine Learning Methods for Robot Development
+2023	conf/icdl/HuangGYLLF23	paper	Robot Prototyping of Human and Animal Skills
+2023	conf/icdl/FujiiM23	paper	Prediction, Planning and Problem Solving
+2023	conf/icdl/WangZWL23	paper	Prediction, Planning and Problem Solving
+2023	conf/icdl/LiMMN23	paper	Human-human and Human-robot Interaction and Communication
+2023	conf/icdl/AbeOYKK23	paper	Development of Skills in Biological Systems and Robots
+2023	conf/icdl/QuWL23	paper	Machine Learning Methods for Robot Development
+2023	conf/icdl/WangLZDL23	paper	Language, Concept, Active Learning
+2023	conf/icdl/YanQFSTSJS23	paper	Multimodal Perception, Haptic and Tactile Perception
+2023	conf/icdl/SunGY23	paper	Active Learning, Statistical Learning
+2023	conf/icdl/CelikAUO23	paper	Language, Concept, Active Learning
+2023	conf/icdl/SpeckPKW23	paper	Cognitive Vision
+2023	conf/icdl/LuZMGLW23	paper	Grounding of Knowledge and Development of Representations, Multimodal Perception
+2023	conf/icdl/TanM23	paper	Award Session 1
+2023	conf/icdl/AnnabiN23	paper	Development of Skills in Biological Systems and Robots
+2023	conf/icdl/GaySGJ23	paper	Grounding of Knowledge and Development of Representations, Multimodal Perception
+2023	conf/icdl/ZhangZLZC23	paper	Robot Prototyping of Human and Animal Skills
+2023	conf/icdl/MatsuiTHT23	paper	Language, Concept, Active Learning
+2023	conf/icdl/KimKLL23	paper	Development of Skills in Biological Systems and Robots
+2023	conf/icdl/LiLLWZF23	paper	Prediction, Planning and Problem Solving
+2023	conf/icdl/LingLZZ23	paper	Active Learning, Statistical Learning
+2023	conf/icdl/QuLWL23	paper	Machine Learning Methods for Robot Development
+2023	conf/icdl/RasheedPV23	paper	Award Session 1
+2023	conf/icdl/XuX23	paper	Robot Prototyping of Human and Animal Skills
+2023	conf/icdl/Kalahasty23	paper	Machine Learning Methods for Robot Development
+2023	conf/icdl/SiGWYHY23	paper	Multimodal Perception, Haptic and Tactile Perception
+2023	conf/icdl/StoewerSMK23	paper	Language, Concept, Active Learning
+2023	conf/icdl/ZhangCX23	paper	Cognitive Vision
+2023	conf/icdl/SchakG23	paper	Robot Prototyping of Human and Animal Skills
+2023	conf/icdl/ChenWXHPDZZ23	paper	Human-human and Human-robot Interaction and Communication
+2023	conf/icdl/SuzukiIYO23	paper	Robot Prototyping of Human and Animal Skills
+2023	conf/icdl/XieLYGL23	paper	Cognitive Vision
+2023	conf/icdl/KitouniKP23	paper	Multimodal Perception, Haptic and Tactile Perception
+2023	conf/icdl/LiX23	paper	Award Session 2
+2023	conf/icdl/JiaDHLYH23	paper	Award Session 2
+2023	conf/icdl/NomuraM23	paper	Development of Skills in Biological Systems and Robots
+2023	conf/icdl/YinCMWGLF23	paper	Award Session 2
+2023	conf/icdl/ZhuZZL23	paper	Prediction, Planning and Problem Solving
+2023	conf/icdl/KomuraMTT23	paper	Award Session 1
+2023	conf/icdl/SunY23	paper	Cognitive Vision
+2023	conf/icdl/LiZXHHX23	paper	Award Session 2
+2023	conf/icdl/MaYCGC23	paper	Prediction, Planning and Problem Solving
+2023	conf/icdl/ZhouPLC23	paper	Multimodal Perception, Haptic and Tactile Perception
+2023	conf/icdl/CaoZYH23	paper	Prediction, Planning and Problem Solving
+2023	conf/icdl/Roh23	paper	Active Learning, Statistical Learning
+2023	conf/icdl/KusumotoM23	paper	Active Learning, Statistical Learning
+2023	conf/icdl/LopezST23	paper	Grounding of Knowledge and Development of Representations, Multimodal Perception
+2023	conf/icdl/KirtayHAO23	paper	Award Session 1
+2023	conf/icdl/MinWFYLH23	paper	Human-human and Human-robot Interaction and Communication
+2023	conf/icdl/MurtazaBAJ23	paper	Award Session 1
+2023	conf/icdl/FengY23	paper	Development of Skills in Biological Systems and Robots
+2023	conf/icdl/WangZZCCCLK23	paper	Human-human and Human-robot Interaction and Communication
+2023	conf/icdl/WangXWZS23	paper	Award Session 1
+2023	conf/icdl/HorieTHT23	paper	Language, Concept, Active Learning
+2023	conf/icdl/GongWLZJLG23	paper	Active Learning, Statistical Learning
+2023	conf/icdl/LiuHLZ23	paper	Human-human and Human-robot Interaction and Communication
+2023	conf/icdl/NoguchiIY23	paper	Robot Prototyping of Human and Animal Skills
+2023	conf/icdl/FengLL23	paper	Development of Skills in Biological Systems and Robots
+2023	conf/icdl/YangLGALP23	paper	Prediction, Planning and Problem Solving
+2023	conf/icdl/ZhangWP23	paper	Robot Prototyping of Human and Animal Skills
+2023	conf/icdl/CuiLMM23	paper	Grounding of Knowledge and Development of Representations, Multimodal Perception
+2023	conf/icdl/TakatsukiOK23	paper	Grounding of Knowledge and Development of Representations, Multimodal Perception
+2024	conf/icdl/KomatsuOK24	paper	Poster Session 1
+2024	conf/icdl/ChaixEichelVBR24	paper	Poster Session 1
+2024	conf/icdl/MichelsonSAFK24	paper	Oral Session 2: Social interactions
+2024	conf/icdl/KnabeKV24	paper	Oral Session 5: Language and Attention
+2024	conf/icdl/DuarteS24	paper	Poster Session 2
+2024	conf/icdl/HellouVC24	paper	Poster Session 1
+2024	conf/icdl/MeiN24	paper	Poster Session 2
+2024	conf/icdl/YurkovicHardingB24	paper	Oral Session 4: Applications of Machine Learning to Development
+2024	conf/icdl/KaplanY24	paper	Oral Session 2: Social interactions
+2024	conf/icdl/RossiBCGCS24	paper	Poster Session 2
+2024	conf/icdl/HoangMHTT24	paper	Poster Session 1
+2024	conf/icdl/OikonomouDKT24	paper	Poster Session 1
+2024	conf/icdl/TangD24	paper	Oral Session 5: Language and Attention
+2024	conf/icdl/SaitoNTTHZ24	paper	Oral Session 5: Language and Attention
+2024	conf/icdl/SpisakKW24	paper	Poster Session 1
+2024	conf/icdl/WarnerDM24	paper	Oral Session 6: Continual and Embodied Learning
+2024	conf/icdl/PanWMSK24	paper	Poster Session 1
+2024	conf/icdl/TarakliN24	paper	Oral Session 1: Developmentally-inspired Machine Learning and Machine Learning for Development
+2024	conf/icdl/AubretSRT24	paper	Poster Session 2
+2024	conf/icdl/LopezRST24	paper	Oral Session 4: Applications of Machine Learning to Development
+2024	conf/icdl/GurbuzMD24	paper	Oral Session 6: Continual and Embodied Learning
+2024	conf/icdl/ErnstLAFT24	paper	Oral Session 1: Developmentally-inspired Machine Learning and Machine Learning for Development
+2024	conf/icdl/MurrugarraG24	paper	Oral Session 6: Continual and Embodied Learning
+2024	conf/icdl/HanAWOKWSTA24	paper	Oral Session 1: Developmentally-inspired Machine Learning and Machine Learning for Development
+2024	conf/icdl/PerkovichY24	paper	Poster Session 2
+2024	conf/icdl/KouvoutsakisBOTAGHK24	paper	Oral Session 3: Robots and People
+2024	conf/icdl/GuedjouBCCC24	paper	Poster Session 1
+2024	conf/icdl/AregbedeAPLL24	paper	Oral Session 3: Robots and People
+2024	conf/icdl/MazzolaMPPLWNRS24	paper	Oral Session 3: Robots and People
+2024	conf/icdl/RomeroBDS24	paper	Oral Session 6: Continual and Embodied Learning
+2024	conf/icdl/ShangCC24	paper	Poster Session 1
+2024	conf/icdl/OchiaiNN24	paper	Poster Session 1
+2024	conf/icdl/SunLEELVVFPM24	paper	Oral Session 5: Language and Attention
+2024	conf/icdl/CherryCGO24	paper	Oral Session 1: Developmentally-inspired Machine Learning and Machine Learning for Development
+2024	conf/icdl/YouENTT24	paper	Poster Session 1
+2024	conf/icdl/NakanoNN24	paper	Poster Session 1
+2024	conf/icdl/YorkMOH24	paper	Oral Session 3: Robots and People
+2024	conf/icdl/SunY24	paper	Oral Session 2: Social interactions
+2024	conf/icdl/KrishnaKPTAO24	paper	Poster Session 1
+2024	conf/icdl/HospodarWETA24	paper	Oral Session 4: Applications of Machine Learning to Development
+2024	conf/icdl/PerkovichY24a	paper	Oral Session 2: Social interactions
+2024	icdl2024-001	invited	Symposium 1: Curiosity-Driven Learning and Predictive Models
+2024	icdl2024-002	invited	Symposium 1: Curiosity-Driven Learning and Predictive Models
+2024	icdl2024-003	invited	Symposium 1: Curiosity-Driven Learning and Predictive Models
+2024	icdl2024-004	invited	Symposium 1: Curiosity-Driven Learning and Predictive Models
+2024	icdl2024-005	paper	Poster Session 1
+2024	icdl2024-006	paper	Poster Session 1
+2024	icdl2024-007	paper	Poster Session 1
+2024	icdl2024-008	paper	Poster Session 1
+2024	icdl2024-009	paper	Poster Session 1
+2024	icdl2024-010	paper	Poster Session 1
+2024	icdl2024-011	paper	Poster Session 1
+2024	icdl2024-012	paper	Poster Session 1
+2024	icdl2024-013	paper	Poster Session 1
+2024	icdl2024-014	paper	Poster Session 1
+2024	icdl2024-015	paper	Poster Session 1
+2024	icdl2024-016	paper	Poster Session 1
+2024	icdl2024-017	paper	Poster Session 1
+2024	icdl2024-018	paper	Poster Session 1
+2024	icdl2024-019	paper	Poster Session 1
+2024	icdl2024-020	paper	Poster Session 1
+2024	icdl2024-021	paper	Poster Session 1
+2024	icdl2024-022	paper	Poster Session 1
+2024	icdl2024-023	paper	Poster Session 1
+2024	icdl2024-024	paper	Poster Session 1
+2024	icdl2024-025	paper	Poster Session 1
+2024	icdl2024-026	paper	Poster Session 1
+2024	icdl2024-027	paper	Poster Session 1
+2024	icdl2024-028	paper	Poster Session 1
+2024	icdl2024-029	paper	Poster Session 1
+2024	icdl2024-030	paper	Poster Session 1
+2024	icdl2024-031	paper	Poster Session 1
+2024	icdl2024-032	paper	Poster Session 1
+2024	icdl2024-033	paper	Poster Session 1
+2024	icdl2024-034	paper	Poster Session 1
+2024	icdl2024-035	paper	Poster Session 1
+2024	icdl2024-036	paper	Poster Session 1
+2024	icdl2024-037	paper	Poster Session 1
+2024	icdl2024-038	paper	Poster Session 1
+2024	icdl2024-039	invited	Symposium 2: Egocentric Vision and Attention
+2024	icdl2024-040	invited	Symposium 2: Egocentric Vision and Attention
+2024	icdl2024-041	invited	Symposium 2: Egocentric Vision and Attention
+2024	icdl2024-042	invited	Symposium 2: Egocentric Vision and Attention
+2024	icdl2024-043	invited	Symposium 3: Developmental Machine Learning and Everyday Inputs
+2024	icdl2024-044	invited	Symposium 3: Developmental Machine Learning and Everyday Inputs
+2024	icdl2024-045	invited	Symposium 3: Developmental Machine Learning and Everyday Inputs
+2024	icdl2024-046	journal	Journal Track
+2024	icdl2024-047	journal	Journal Track
+2024	icdl2024-048	journal	Journal Track
+2024	icdl2024-049	journal	Journal Track
+2024	icdl2024-050	journal	Journal Track
+2024	icdl2024-051	journal	Journal Track
+2024	icdl2024-052	journal	Journal Track
+2024	icdl2024-053	journal	Journal Track
+2024	icdl2024-054	journal	Journal Track
+2024	icdl2024-055	paper	Poster Session 2
+2024	icdl2024-056	paper	Poster Session 2
+2024	icdl2024-057	paper	Poster Session 2
+2024	icdl2024-058	paper	Poster Session 2
+2024	icdl2024-059	paper	Poster Session 2
+2024	icdl2024-060	paper	Poster Session 2
+2024	icdl2024-061	paper	Poster Session 2
+2024	icdl2024-062	paper	Poster Session 2
+2024	icdl2024-063	paper	Poster Session 2
+2024	icdl2024-064	paper	Poster Session 2
+2024	icdl2024-065	paper	Poster Session 2
+2024	icdl2024-066	paper	Poster Session 2
+2024	icdl2024-067	paper	Poster Session 2
+2024	icdl2024-068	paper	Poster Session 2
+2024	icdl2024-069	paper	Poster Session 2
+2024	icdl2024-070	paper	Poster Session 2
+2024	icdl2024-071	paper	Poster Session 2
+2024	icdl2024-072	paper	Poster Session 2
+2024	icdl2024-073	paper	Poster Session 2
+2024	icdl2024-074	paper	Poster Session 2
+2024	icdl2024-075	paper	Poster Session 2
+2024	icdl2024-076	paper	Poster Session 2
+2024	icdl2024-077	paper	Poster Session 2
+2024	icdl2024-078	paper	Poster Session 2
+2024	icdl2024-079	paper	Poster Session 2
+2024	icdl2024-080	paper	Poster Session 2
+2024	icdl2024-081	paper	Poster Session 2
+2024	icdl2024-082	paper	Poster Session 2
+2024	icdl2024-083	paper	Poster Session 2
+2024	icdl2024-084	paper	Poster Session 2
+2024	icdl2024-085	paper	Poster Session 2
+2024	icdl2024-086	paper	Poster Session 2
+2024	icdl2024-087	paper	Oral Session 4: Applications of Machine Learning to Development
+2024	icdl2024-088	invited	Symposium 4: Language Development in Humans and Machines
+2024	icdl2024-089	invited	Symposium 4: Language Development in Humans and Machines
+2024	icdl2024-090	invited	Symposium 4: Language Development in Humans and Machines
+2024	icdl2024-091	invited	Symposium 4: Language Development in Humans and Machines
+2024	icdl2024-092	invited	Symposium 5: Body Representation and Sensorimotor Organization
+2024	icdl2024-093	invited	Symposium 5: Body Representation and Sensorimotor Organization
+2024	icdl2024-094	invited	Symposium 5: Body Representation and Sensorimotor Organization
+2024	icdl2024-095	invited	Symposium 5: Body Representation and Sensorimotor Organization
+2025	conf/icdl/GiannakakisMFMR25	paper	Affordances
+2025	conf/icdl/YanLL25	paper	Methods
+2025	conf/icdl/ThompsonOZLD25	paper	Poster Session 1
+2025	conf/icdl/LopezLFAT25	paper	BabyBot
+2025	conf/icdl/PickettNMJ25	paper	Poster Session 2
+2025	conf/icdl/SunFGLXENPM25	paper	Poster Session 3
+2025	conf/icdl/GaySJ25	paper	Affordances
+2025	conf/icdl/JenkinsSMK25	paper	BabyBot
+2025	conf/icdl/JacksonKLSFQLC25	paper	Poster Session 3
+2025	conf/icdl/NishitsunoiOKK25	paper	Poster Session 3
+2025	conf/icdl/MuszynskaDSKPFO25	paper	BabyObserve
+2025	conf/icdl/HaderaCPH25	paper	Methods
+2025	conf/icdl/MorelliRCDS25	paper	Poster Session 1
+2025	conf/icdl/AregbedeSPLL25	paper	Poster Session 2
+2025	conf/icdl/WeiDWL25	paper	Poster Session 2
+2025	conf/icdl/KonstantaropoulosKMR25	paper	Poster Session 3
+2025	conf/icdl/KhanteMB25	paper	Symbols & Language
+2025	conf/icdl/CakmakR25	paper	Poster Session 1
+2025	conf/icdl/BiancoO25	paper	Poster Session 2
+2025	conf/icdl/PelegRTO25	paper	Poster Session 1
+2025	conf/icdl/PenaherreraLEGW25	paper	Poster Session 1
+2025	conf/icdl/YoshidaK25	paper	Methods
+2025	conf/icdl/MohammedA25	paper	Poster Session 3
+2025	conf/icdl/KnabePY25	paper	BabyObserve
+2025	conf/icdl/DUrsoBCP25	paper	Poster Session 3
+2025	conf/icdl/VenkatesanMM25	paper	Active Learning
+2025	conf/icdl/NomuraATH25	paper	BabyBot
+2025	conf/icdl/MassmannLL25	paper	Poster Session 1
+2025	conf/icdl/Lones25	paper	Poster Session 2
+2025	conf/icdl/KilicAU25	paper	Symbols & Language
+2025	conf/icdl/HamburgerSB25	paper	Poster Session 3
+2025	conf/icdl/KoziolDT25	paper	Poster Session 2
+2025	conf/icdl/HirumaIMO25	paper	BabyBot
+2025	conf/icdl/WangBKS25	paper	BabyObserve
+2025	conf/icdl/PagliucaV25	paper	Poster Session 1
+2025	conf/icdl/TangHLD25	paper	Poster Session 1
+2025	conf/icdl/AltunayAR25	paper	Poster Session 2
+2025	conf/icdl/MiyamotoHIS25	paper	Poster Session 2
+2025	conf/icdl/YuAYT25	paper	Poster Session 2
+2025	conf/icdl/ArditiNUAO25	paper	Poster Session 2
+2025	conf/icdl/NergardET25	paper	Poster Session 3
+2025	conf/icdl/DudaGolawskaLT25	paper	BabyBoth
+2025	conf/icdl/WeiK25	paper	Poster Session 2
+2025	conf/icdl/LangerGPHA25	paper	Poster Session 2
+2025	conf/icdl/GrimshawMK25	paper	Poster Session 3
+2025	conf/icdl/ErtleLS25	paper	Poster Session 1
+2025	conf/icdl/SivtsovSPMPZB25	paper	Active Learning
+2025	conf/icdl/SanyalMK25	paper	Poster Session 3
+2025	conf/icdl/ThieraufS25	paper	Poster Session 2
+2025	conf/icdl/GotoISO25	paper	Poster Session 2
+2025	conf/icdl/LiuTED25	paper	Interaction
+2025	conf/icdl/ZhangPEVE25	paper	BabyBoth
+2025	conf/icdl/MikeskaS25	paper	Methods
+2025	conf/icdl/KubotaK25	paper	Poster Session 3
+2025	conf/icdl/LedezmaMH25	paper	Symbols & Language
+2025	conf/icdl/KobayashiM25	paper	Poster Session 1
+2025	conf/icdl/SinghWRGR25	paper	Interaction
+2025	conf/icdl/SpisakBHVLLEWHP25	paper	Poster Session 2
+2025	conf/icdl/KarshalevaD25	paper	Interaction
+2025	conf/icdl/FedozziRSTS25	paper	Sensorimotor
+2025	conf/icdl/MongileTRS25	paper	Poster Session 1
+2025	conf/icdl/LaknerOM25	paper	Poster Session 3
+2025	conf/icdl/PasqualiGBELRMSS25	paper	Methods
+2025	conf/icdl/GrossRW25	paper	Poster Session 3
+2025	conf/icdl/KalinowskiSM25	paper	Poster Session 3
+2025	conf/icdl/ZamrazilovaVOSS25	paper	Poster Session 3
+2025	conf/icdl/Asada25	paper	Interaction
+2025	conf/icdl/BiancoPY25	paper	Poster Session 3
+2025	conf/icdl/PoliPMKH25	paper	BabyObserve
+2025	conf/icdl/SiaMM25	paper	Active Learning
+2025	conf/icdl/OssmyRSHDF25	paper	Sensorimotor
+2025	conf/icdl/KomatsuONK25	paper	Poster Session 2
+2025	conf/icdl/AmorochoH25	paper	Poster Session 2
+2025	conf/icdl/LiSEP25	paper	Poster Session 1
+2025	conf/icdl/HamiltonHolbrookL25	paper	BabyBot
+2025	conf/icdl/CrowleyCHSAF25	paper	Poster Session 1
+2025	conf/icdl/LiKNN25	paper	Poster Session 2
+2025	conf/icdl/WangKFCW25	paper	Poster Session 3
+2025	conf/icdl/TomazSASF25	paper	Poster Session 1
+2025	conf/icdl/PataniaALPFRRSO25	paper	BabyBoth
+2025	conf/icdl/TianVSPMH25	paper	Poster Session 3
+2025	conf/icdl/LuzioBM25	paper	Poster Session 1
+2025	conf/icdl/SebastianoICFGKBSPCHG25	paper	BabyBoth
+2025	conf/icdl/BarnechVLT25	paper	Sensorimotor
+2025	conf/icdl/GayGJ25	paper	Affordances
+2025	conf/icdl/ChenCVJ25	paper	BabyBoth
+2025	conf/icdl/ZhangZKY25	paper	BabyObserve
+2025	conf/icdl/SkovieraVSS25	paper	Symbols & Language
+2025	conf/icdl/GamaCHJ25	paper	Poster Session 2
+2025	icdl2025-001	paper	Poster Session 1
+2025	icdl2025-002	paper	Poster Session 1
+2025	icdl2025-003	paper	Poster Session 1
+2025	icdl2025-004	paper	Poster Session 1
+2025	icdl2025-005	paper	Poster Session 1
+2025	icdl2025-006	paper	Poster Session 1
+2025	icdl2025-007	paper	Poster Session 1
+2025	icdl2025-008	paper	Poster Session 1
+2025	icdl2025-009	paper	Poster Session 1
+2025	icdl2025-010	paper	Poster Session 1
+2025	icdl2025-011	paper	Poster Session 1
+2025	icdl2025-012	paper	Poster Session 1
+2025	icdl2025-013	paper	Poster Session 1
+2025	icdl2025-014	paper	Poster Session 1
+2025	icdl2025-015	paper	Poster Session 1
+2025	icdl2025-016	paper	Poster Session 1
+2025	icdl2025-017	paper	Poster Session 1
+2025	icdl2025-018	paper	Poster Session 1
+2025	icdl2025-019	paper	Poster Session 1
+2025	icdl2025-020	paper	Poster Session 1
+2025	icdl2025-021	paper	Poster Session 1
+2025	icdl2025-022	paper	Poster Session 1
+2025	icdl2025-023	paper	Poster Session 1
+2025	icdl2025-024	paper	Poster Session 1
+2025	icdl2025-025	paper	Poster Session 2
+2025	icdl2025-026	paper	Poster Session 2
+2025	icdl2025-027	paper	Poster Session 2
+2025	icdl2025-028	paper	Poster Session 2
+2025	icdl2025-029	paper	Poster Session 2
+2025	icdl2025-030	paper	Poster Session 2
+2025	icdl2025-031	paper	Poster Session 2
+2025	icdl2025-032	paper	Poster Session 2
+2025	icdl2025-033	paper	Poster Session 2
+2025	icdl2025-034	paper	Poster Session 2
+2025	icdl2025-035	paper	Poster Session 2
+2025	icdl2025-036	paper	Poster Session 2
+2025	icdl2025-037	paper	Poster Session 2
+2025	icdl2025-038	paper	Poster Session 2
+2025	icdl2025-039	paper	Poster Session 2
+2025	icdl2025-040	paper	Poster Session 2
+2025	icdl2025-041	paper	Poster Session 2
+2025	icdl2025-042	paper	Poster Session 2
+2025	icdl2025-043	paper	Poster Session 2
+2025	icdl2025-044	paper	Poster Session 2
+2025	icdl2025-045	paper	Poster Session 2
+2025	icdl2025-046	paper	Poster Session 3
+2025	icdl2025-047	paper	Poster Session 3
+2025	icdl2025-048	paper	Poster Session 3
+2025	icdl2025-049	paper	Poster Session 3
+2025	icdl2025-050	paper	Poster Session 3
+2025	icdl2025-051	paper	Poster Session 3
+2025	icdl2025-052	paper	Poster Session 3
+2025	icdl2025-053	paper	Poster Session 3
+2025	icdl2025-054	paper	Poster Session 3
+2025	icdl2025-055	paper	Poster Session 3
+2025	icdl2025-056	paper	Poster Session 3
+2025	icdl2025-057	paper	Poster Session 3
+2025	icdl2025-058	paper	Poster Session 3
+2025	icdl2025-059	paper	Poster Session 3
+2025	icdl2025-060	paper	Poster Session 3
+2025	icdl2025-061	paper	Poster Session 3
+2025	icdl2025-062	paper	Poster Session 3
+2025	icdl2025-063	paper	Poster Session 3
+2025	icdl2025-064	paper	Poster Session 3
+2025	icdl2025-065	paper	Poster Session 3
+2025	icdl2025-066	paper	Poster Session 3
+2026	conf/icdl/DongFM26	paper	Oral Session 3: World Models, Agency & Theory of Mind
+2026	conf/icdl/SekineS26	paper	Poster Session 3
+2026	conf/icdl/RossiCSCG26	paper	Oral Session 1: Computational Perception & Multimodal Learning
+2026	conf/icdl/VaculinovaH26	paper	Poster Session 1
+2026	conf/icdl/AkkasKUAO26	paper	Poster Session 1
+2026	conf/icdl/RazS26	paper	Poster Session 2
+2026	conf/icdl/ThompsonLD26	paper	Poster Session 1
+2026	conf/icdl/YurkovicHardingHOB26	paper	Poster Session 2
+2026	conf/icdl/LangeRMH26	paper	Oral Session 4: Embodied Sensorimotor Development: Infants, Models & Robots
+2026	conf/icdl/KenanBG26	paper	Poster Session 2
+2026	conf/icdl/KobayashiIYTT26	paper	Poster Session 3
+2026	conf/icdl/KobayashiITIMYAUK26	paper	Oral Session 2: Communication & Interaction in Human and Artificial Agents
+2026	conf/icdl/CebrecosOM26	paper	Poster Session 1
+2026	conf/icdl/RawalKC26	paper	Poster Session 2
+2026	conf/icdl/WeiTWL26	paper	Poster Session 1
+2026	conf/icdl/LiPSCY26	paper	Poster Session 1
+2026	conf/icdl/Ruvalcaba26	paper	Poster Session 3
+2026	conf/icdl/HoangTTN26	paper	Oral Session 2: Communication & Interaction in Human and Artificial Agents
+2026	conf/icdl/TykhonenkoWR26	paper	Poster Session 2
+2026	conf/icdl/JamesHBBH26	paper	Poster Session 2
+2026	conf/icdl/CychoszW26	paper	Poster Session 3
+2026	conf/icdl/IshikawaKM26	paper	Poster Session 3
+2026	conf/icdl/DardamanXSAHP26	paper	Oral Session 1: Computational Perception & Multimodal Learning
+2026	conf/icdl/ArikiN26	paper	Poster Session 2
+2026	conf/icdl/BarnechVTCL26	paper	Poster Session 2
+2026	conf/icdl/HorieNTT26	paper	Poster Session 2
+2026	conf/icdl/MichelsonSK26	paper	Oral Session 3: World Models, Agency & Theory of Mind
+2026	conf/icdl/NiksarliACK26	paper	Poster Session 2
+2026	conf/icdl/AbdullaMC26	paper	Poster Session 3
+2026	conf/icdl/WarashinaKM26	paper	Poster Session 3
+2026	conf/icdl/MoriMO26	paper	Poster Session 3
+2026	conf/icdl/CosentinoLPSY26	paper	Poster Session 3
+2026	conf/icdl/VealeK26	paper	Poster Session 3
+2026	conf/icdl/BaigLXCHOTC26	paper	Poster Session 1
+2026	conf/icdl/RomeroDMTS26	paper	Poster Session 3
+2026	conf/icdl/ShinobuOST26	paper	Poster Session 1
+2026	conf/icdl/WhittonWLTWYOJSTMWLYG26	paper	Oral Session 1: Computational Perception & Multimodal Learning
+2026	conf/icdl/DumasMS26	paper	Poster Session 1
+2026	conf/icdl/KikuchiHHYA26	paper	Poster Session 3
+2026	conf/icdl/SanyalMK26	paper	Poster Session 1
+2026	conf/icdl/LopezECHT26	paper	Poster Session 3
+2026	conf/icdl/ShinagawaIY26	paper	Poster Session 2
+2026	conf/icdl/LeeSTC26	paper	Poster Session 1
+2026	conf/icdl/Froese26	paper	Poster Session 1
+2026	conf/icdl/Sreedharan26	paper	Poster Session 1
+2026	conf/icdl/KaneroBAKY26	paper	Poster Session 3
+2026	conf/icdl/FarjamSK26	paper	Poster Session 1
+2026	conf/icdl/MestoC26	paper	Poster Session 3
+2026	conf/icdl/MatsunagaYKKK26	paper	Oral Session 5: Social Interaction, Sensorimotor Learning & Physiology
+2026	conf/icdl/SinghGWR26	paper	Poster Session 1
+2026	conf/icdl/KarshalevaD26	paper	Poster Session 1
+2026	conf/icdl/ThomasCYL26	paper	Oral Session 5: Social Interaction, Sensorimotor Learning & Physiology
+2026	conf/icdl/KraussY26	paper	Poster Session 1
+2026	conf/icdl/OtaFM26	paper	Oral Session 3: World Models, Agency & Theory of Mind
+2026	conf/icdl/ZichengYIK26	paper	Poster Session 3
+2026	conf/icdl/CoquetBLP26	paper	Oral Session 5: Social Interaction, Sensorimotor Learning & Physiology
+2026	conf/icdl/KomatsuOK26	paper	Poster Session 2
+2026	conf/icdl/MohammadMKVP26	paper	Poster Session 1
+2026	conf/icdl/MurataTYM26	paper	Poster Session 1
+2026	conf/icdl/LopezKFBMRLKKTH26	paper	Oral Session 4: Embodied Sensorimotor Development: Infants, Models & Robots
+2026	conf/icdl/SuarezRiveraFT26	paper	Oral Session 2: Communication & Interaction in Human and Artificial Agents
+2026	conf/icdl/PoyrazHW26	paper	Poster Session 3
+2026	conf/icdl/LabendzkiHHMRKBW26	paper	Poster Session 3
+2026	conf/icdl/FujiiM26	paper	Oral Session 3: World Models, Agency & Theory of Mind
+2026	conf/icdl/ImberyCKAKKKW26	paper	Poster Session 2
+2026	conf/icdl/RothenburgerSLTSR26	paper	Poster Session 2
+2026	conf/icdl/MaruyamaYN26	paper	Poster Session 2
+2026	conf/icdl/WoolfordS26	paper	Oral Session 5: Social Interaction, Sensorimotor Learning & Physiology
+2026	conf/icdl/YoshidaMI26	paper	Poster Session 3
+2026	conf/icdl/YakoubMJGCHB26	paper	Poster Session 3
+2026	conf/icdl/KaplanTMY26	paper	Oral Session 5: Social Interaction, Sensorimotor Learning & Physiology
+2026	conf/icdl/KimKK26	paper	Poster Session 2
+2026	conf/icdl/AydoganHMA26	paper	Poster Session 1
+2026	conf/icdl/WigginsAO26	paper	Poster Session 3
+2026	conf/icdl/RojasA26	paper	Poster Session 1
+2026	conf/icdl/RamanathanSRL26	paper	Poster Session 3
+2026	conf/icdl/Kanazawa26	paper	Oral Session 4: Embodied Sensorimotor Development: Infants, Models & Robots
+2026	conf/icdl/StreilingBTD26	paper	Oral Session 3: World Models, Agency & Theory of Mind
+2026	conf/icdl/WhiteMKCY26	paper	Oral Session 1: Computational Perception & Multimodal Learning
+2026	conf/icdl/KondapalliRPML26	paper	Poster Session 2
+2026	conf/icdl/HeLLLCHS26	paper	Poster Session 1
+2026	conf/icdl/KnabeZZPZY26	paper	Oral Session 2: Communication & Interaction in Human and Artificial Agents
+2026	conf/icdl/AnCL26	paper	Poster Session 1
+2026	conf/icdl/BellardieCLJ26	paper	Poster Session 3
+2026	conf/icdl/SchaferPTAQO26	paper	Oral Session 2: Communication & Interaction in Human and Artificial Agents
+2026	conf/icdl/Inamura26	paper	Poster Session 3
+2026	conf/icdl/PatelHMG26	paper	Poster Session 3
+2026	conf/icdl/KhouryGH26	paper	Oral Session 4: Embodied Sensorimotor Development: Infants, Models & Robots
+2026	conf/icdl/FedozziRSS26	paper	Poster Session 2
+2026	conf/icdl/SakakibaraMTT26	paper	Poster Session 2
+2026	conf/icdl/TerwilligerSR26	paper	Poster Session 2
+2026	conf/icdl/KaplanY26	paper	Oral Session 1: Computational Perception & Multimodal Learning
+2026	conf/icdl/GaySJ26	paper	Poster Session 1
+2026	conf/icdl/UnlutabakB26	paper	Poster Session 2
+2026	conf/icdl/ChenTVPL26	paper	Poster Session 2
+2026	conf/icdl/PhilippLT26	paper	Oral Session 4: Embodied Sensorimotor Development: Infants, Models & Robots
+2026	conf/icdl/LyngsetRSNTEL26	paper	Poster Session 1
+2026	conf/icdl/BergerSTH26	paper	Poster Session 3
+2026	conf/icdl/MaselliS26	paper	Poster Session 2
+2026	conf/icdl/DSouza26	paper	Poster Session 2
+2026	conf/icdl/OzdemirO26	paper	Poster Session 1
+2026	conf/icdl/ZhangTHMN26	paper	Poster Session 1
+2026	conf/icdl/PerkovichY26	paper	Poster Session 2
+2026	conf/icdl/AydoganHA26	paper	Poster Session 2

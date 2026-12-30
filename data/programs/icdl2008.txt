@@ -1,0 +1,61 @@
+# ICDL 2008
+# source: https://www.crossref.org/ (the publisher's records of the proceedings, read 2026-12-30)
+# 52 works that dblp lacks: data/sources/extra.tsv
+# GAP: no sessions (no programme with their names is open).
+# GAP: no session chairs.
+Parental action modification highlighting the goal versus the means | Yukie Nagai {Yukie Nagai Dblpacxgegf}; Katharina J. Rohlfing {Katharina J. Rohlfing Dblphjxgaej}
+Ockham’s razor as inductive bias in preschooler’s causal explanations | Elizabeth Baraff Bonawitz {Elizabeth Bonawitz Dblpbdexacfi}; Isabel Y. Chang; Catherine Clark; Tania Lombrozo {Tania Lombrozo Dblpdhxihad}
+Inferring narrative and intention from playground games | Christopher Crick {Christopher Crick Dblpcexbadb}; Brian Scassellati {Brian Scassellati Dblpdcxibi}
+Acquisition of lexical semantics through unsupervised discovery of associations between perceptual symbols | Tuna Oezer {Tuna Oezer Dblpbjcxcich}
+Modeling unsupervised perceptual category learning | Brenden M. Lake {Brenden M. Lake Dblpehxjfgh}; Gautam K. Vallabha {Gautam K. Vallabha Dblphcxhbfd}; James L. McClelland {James L. McClelland Dblpejxfidb}
+A self-referential childlike model to acquire phones, syllables and words from acoustic speech | Holger Brandl {Holger Brandl Dblpdcxcidi}; Britta Wrede {Britta Wrede Dblpcfxgaie}; Frank Joublin {Frank Joublin Dblpjhxdeef}; Christian Goerick {Christian Goerick Dblpdjxfdcj}
+Input affects uptake: How early language experience influences processing efficiency and vocabulary learning | Anne Fernald {Anne Fernald Dblpbhgxeehj}; Virginia A. Marchman {Virginia A. Marchman Dblpdjxdjhf}; Nereyda Hurtado
+Acquiring linguistic argument structure from multimodal input using attentive focus | G. Satish; Amitabha Mukerjee {Amitabha Mukerjee Dblpmxamitabhamukerjee}
+Caregiver’s sensorimotor magnets lead infant’s vowel acquisition through auto mirroring | Hisashi Ishihara {Hisashi Ishihara Dblpgbxjfgh}; Yuichiro Yoshikawa {Yuichiro Yoshikawa Dblpjfxfbg}; Katsushi Miura {Katsushi Miura Dblpgjxhbgb}; Minoru Asada {Minoru Asada Dblpabxbdja}
+What roles can attention play in recognition? | John K. Tsotsos {John K. Tsotsos Dblptxjohnktsotsos}
+Where-what network 1: “Where” and “what” assist each other through top-down connections | Zhengping Ji {Zhengping Ji Dblpcexhcd}; Juyang Weng {Juyang Weng Dblpwxjuyangweng}; Danil Prokhorov {Danil Prokhorov Dblphexfbeh}
+Motor system’s role in grounding, receptive field development, and shape recognition | Yoonsuck Choe {Yoonsuck Choe Dblpibxeddb}; Huei-Fang Yang {Huei-Fang Yang Dblpfgxhdhj}; Navendu Misra
+Autism, eye-tracking, entropy | Frederick Shic {Frederick Shic Dblpahxbbfb}; Katarzyna Chawarska {Katarzyna Chawarska Dblpdfxdaee}; Jessica Bradshaw {Jessica Bradshaw Dblpbgfxfdhh}; Brian Scassellati {Brian Scassellati Dblpdcxibi}
+Modeling the development of overselectivity in autism | Trenton E. Kriete {Trenton E. Kriete Dblpbegxacee}; David C. Noelle {David C. Noelle Dblpijxgaie}
+Adaptive temporal difference learning of spatial memory in the water maze task | Erik E. Stone {Erik E. Stone Dblpcbxhgbh}; Marjorie Skubic {Marjorie Skubic Dblpidxjf}; James M. Keller {James M. Keller Dblpbjxgbgc}
+Detecting the functional similarities between tools using a hierarchical representation of outcomes | Jivko Sinapov {Jivko Sinapov Dblpafxgjhd}; Alexadner Stoytchev {Alexander Stoytchev Dblpcgxdief}
+Embodied solution: The world from a toddler’s point of view | Chen Yu {Chen Yu Dblpjixeidjyb}; Linda B. Smith {Linda B. Smith Dblpicxgdbc}; Alfredo F. Pereira {Alfredo F. Pereira Dblpehxfdjd}
+From pixels to policies: A bootstrapping agent | Jeremy Stober {Jeremy Stober Dblpfbxjjcc}; Benjamin Kuipers {Benjamin Kuipers Dblpkxbenjaminkuipers}
+Internal state predictability as an evolutionary precursor of self-awareness and agency | Jaerock Kwon {Jaerock Kwon Dblpejxdhje}; Yoonsuck Choe {Yoonsuck Choe Dblpibxeddb}
+Motor initiated expectation through top-down connections as abstract context in a physical world | Matthew D. Luciw {Matthew D. Luciw Dblpdgxeceg}; Juyang Weng {Juyang Weng Dblpwxjuyangweng}; Shuqing Zeng {Shuqing Zeng Dblpbgxdfhj}
+Homeostatic development of dynamic neural fields | Claudius Glaser {Claudius Glaser Dblpgdxedji}; Frank Joublin {Frank Joublin Dblpjhxdeef}; Christian Goerick {Christian Goerick Dblpdjxfdcj}
+A sub-symbolic process underlying the usage-based acquisition of a compositional representation: Results of robotic learning experiments of goal-directed actions | Yuuya Sugita {Yuuya Sugita Dblpbexfafb}; Jun Tani {Jun Tani Dblpfjxffji}
+Dynamic field theory of sequential action: A model and its implementation on an embodied agent | Yulia Sandamirskaya {Yulia Sandamirskaya Dblphfxdeib}; Gregor Schoner {Gregor Schöner Dblpsxgregorschoner}
+I-POMDP: An infomax model of eye movement | Nicholas J. Butko {Nicholas J. Butko Dblpgexdejf}; Javier R. Movellan {Javier R. Movellan Dblpebxeefi}
+VIP neuron model: Head-centered cross-modal representation of the peri-personal space around the face | Sawa Fuke {Sawa Fuke Dblpbexcafd}; Masaki Ogino {Masaki Ogino Dblpdfxecbf}; Minoru Asada {Minoru Asada Dblpabxbdja}
+Sensorimotor abstraction selection for efficient, autonomous robot skill acquisition | George Konidaris {George Konidaris Dblpfgxghgc}; Andrew Barto {Andrew G. Barto Dblpaxandrewgbarto}
+Visual attention by saliency leads cross-modal body representation | Mai Hikita {Mai Hikita Dblphbxdhb}; Sawa Fuke {Sawa Fuke Dblpbexcafd}; Masaki Ogino {Masaki Ogino Dblpdfxecbf}; Takashi Minato {Takashi Minato Dblpigxdjib}; Minoru Asada {Minoru Asada Dblpabxbdja}
+Trait or situation? Cultural differences in judgments of emotion | Megumi Kuwabara {Megumi Kuwabara Dblpacxcacc}; Ji Y. Son {Ji Y. Son Dblpbhgxbdba}; Linda B. Smith {Linda B. Smith Dblpicxgdbc}
+Neuromodulation and time-dependent plasticity in a model of foraging behavior | Jeffrey L. Krichmar {Jeffrey L. Krichmar Dblpdexgacj}
+Modeling the development of causality and occlusion perception in infants | Arthur Franz {Arthur Franz Dblpbgexfjcd}; Jochen Triesch {Jochen Triesch Dblpcexcjbi}
+Analyzing composability in a sparse encoding model of memorization and association | Jacob Beal {Jacob Beal Dblpecxbjfd}; Thomas F. Knight {Thomas F. Knight Dblpcaxedje}
+Hierarchical voting experts: An unsupervised algorithm for hierarchical sequence segmentation | Matthew Miller {Matthew Miller Dblpbgxbfij}; Alexander Stoytchev {Alexander Stoytchev Dblpcgxdief}
+Dynamic systems modeling of pre-schoolers’ response to an emotionally stressful event | M. J. Plunkett; J. Szemraj; D. M. Tilbury; Twila Tardif {Twila Tardif Dblpbgfxdaig}; B. Felt; N. Kaciroti; R. Angulo-Barroso; T. Shafir; L. Wang
+The role of observational learning in perceiving pbject properties in infants (March 2008) | Jacqueline Fagard {Jacqueline Fagard Dblpadxdaji}; Rana Esseily {Rana Esseily Dblpcbxdchf}; Jacqueline Nadel {Jacqueline Nadel Dblpddxggeg}
+Automatic cry detection in early childhood education settings | Paul Ruvolo {Paul Ruvolo Dblpajxgbbh}; Javier Movellan {Javier R. Movellan Dblpebxeefi}
+Building a more effective teaching robot using apprenticeship learning | Paul Ruvolo {Paul Ruvolo Dblpajxgbbh}; Jacob Whitehill {Jacob Whitehill Dblpbhxcidd}; Marjo Virnes {Marjo Virnes Dblpgaxfijh}; Javier Movellan {Javier R. Movellan Dblpebxeefi}
+What does shaping mean for computational reinforcement learning? | Tom Erez {Tom Erez Dblpfixdfei}; William D. Smart {William D. Smart Dblpfexbded}
+Implicit learning of arithmetic principles | Richard W. Prather {Richard W. Prather Dblpidxigji}; Martha W. Alibali {Martha W. Alibali Dblpeaxdegf}
+Multimodal joint attention through cross facilitative learning based on μX principle | Yuichiro Yoshikawa {Yuichiro Yoshikawa Dblpjfxfbg}; T. Nakano; Minoru Asada {Minoru Asada Dblpabxbdja}; Hiroshi Ishiguro {Hiroshi Ishiguro Dblpjcxdgee}
+Early interactive emotional development | Daniel S. Messinger {Daniel S. Messinger Dblpeaxjfbe}; Mohammad H. Mahoor {Mohammad H. Mahoor Dblpdgxdafb}; Steven Cadavid {Steven Cadavid Dblpbjxdafb}; Sy-Miin Chow {Sy-Miin Chow Dblpbffxjcig}; Jeffrey F. Cohn {Jeffrey F. Cohn Dblpfexbbhb}
+A robotic model of the development of gaze following | Hyundo Kim {Hyundo Kim Dblphjxgfjg}; Hector Jasso {Hector Jasso Dblpcdxcjjj}; Gedeon Deak {Gedeon O. Deák Dblpbexeiff}; Jochen Triesch {Jochen Triesch Dblpcexcjbi}
+Detection and categorization of facial image through the interaction with caregiver | Masaki Ogino {Masaki Ogino Dblpdfxecbf}; Ayako Watanabe {Ayako Watanabe Dblpedxdgig}; Minoru Asada {Minoru Asada Dblpabxbdja}
+Autonomous segmentation of human action for behaviour analysis | Jonathan E. Hunter {Jonathan E. Hunter Dblpihxbjfd}; D. Mitchell Wilkes {D. Mitchell Wilkes Dblpafxgifa}; Daniel Levin {Daniel Levin Dblpedxidc}; C. Heaton; Megan M. Saylor {Megan M. Saylor Dblpbjxdfdb}
+Development of joint attention related actions based on reproducing interaction contingency | Hidenobu Sumioka {Hidenobu Sumioka Dblpggxbhie}; Yuichiro Yoshikawa {Yuichiro Yoshikawa Dblpjfxfbg}; Minoru Asada {Minoru Asada Dblpabxbdja}
+Realizing being imitated: Vowel mapping with clearer articulation | Katsushi Miura {Katsushi Miura Dblpgjxhbgb}; Yuichiro Yoshikawa {Yuichiro Yoshikawa Dblpjfxfbg}; Minoru Asada {Minoru Asada Dblpabxbdja}
+Body-part categories of early-learned verbs: Different granularities at different points in development | Josita Maouene {Josita Maouene Dblpbexigjj}; Shohei Hidaka {Shohei Hidaka Dblpdaxgjdh}; Linda B. Smith {Linda B. Smith Dblpicxgdbc}
+What prosody tells infants to believe | Elizabeth S. Kim {Elizabeth S. Kim Dblpbexghch}; Kevin Gold {Kevin Gold Dblpdjxgjja}; Brian Scassellati {Brian Scassellati Dblpdcxibi}
+Sound versus meaning: What matters most in early word learning? | Sarah Devi Sahni {Sarah Devi Sahni Dblpbdxichd}; Timothy T. Rogers {Timothy T. Rogers Dblpcfxhccj}
+A reinforcement learning model of social referencing | Hector Jasso {Hector Jasso Dblpcdxcjjj}; Jochen Triesch {Jochen Triesch Dblpcexcjbi}; Gedeon Deak {Gedeon O. Deák Dblpbexeiff}
+TAMER: Training an Agent Manually via Evaluative Reinforcement | W. Bradley Knox {W. Bradley Knox Dblpcjxifd}; Peter Stone {Peter Stone Dblpsxpeterstone}
+A robot rehearses internally and learns an affordance relation | Erdem Erdemir {Erdem Erdemir Dblpifxgfed}; Carl B. Frankel {Carl B. Frankel Dblpcgxbgfd}; Sean Thornton {Sean Thornton Dblpebxbdhh}; Baris Ulutas {Baris Ulutas Dblphhxcgbi}; Kazuhiko Kawamura {Kazuhiko Kawamura Dblpjaxfgj}
+How thinking in pictures can explain many characteristic behaviors of autism | Maithilee Kunda {Maithilee Kunda Dblpjbxdidj}; Ashok K. Goel {Ashok K. Goel Dblpgxashokkgoel}
+@session Keynotes |
+@keynote Plenary talk by Richard N. Aslin | Richard N. Aslin {Richard N. Aslin Dblpdjxegef}
+@keynote Plenary talk by Terry L. Jernigan | Terry L. Jernigan {Terry L. Jernigan Dblpgixjgia}
+@keynote Plenary talk by Andrew Y. Ng | Andrew Y. Ng {Andrew Y. Ng Dblpnxandrewyng}

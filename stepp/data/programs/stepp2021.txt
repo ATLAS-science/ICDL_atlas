@@ -1,0 +1,15 @@
+# StEPP 2021, held with ICDL 2021
+# source: https://icdl-2021.org/ (read 2026-12-30)
+Spatio-Temporal Priors in 3D Human Motion | Anna Deichler {Anna Deichler Dblpcgfxgcja}; Kiran Chhatre {Kiran Chhatre Dblpdcexccbf}; Jonas Beskow {Jonas Beskow Dblphjxgbej}; Christopher Peters {Christopher Peters Dblpigxfhgg}
+Simulating Atypical Development of Hierarchical and Probabilistic Representations | Takafumi Soda; Ahmadreza Ahmadi {Ahmadreza Ahmadi Dblpbecxiicg}; Jun Tani {Jun Tani Dblpfjxffji}; Manabu Honda {Manabu Honda Dblpfexfdga}; Takashi Hanakawa {Takashi Hanakawa Dblpgbxefie}; Yuichi Yamashita {Yuichi Yamashita Dblpacxgcbj}
+An Account of Sensory Attenuation by Free Energy Principle | Hayato Idei {Hayato Idei Dblpcbhxdiaa}; Wataru Ohata {Wataru Ohata Dblpcfixaiga}; Yuichi Yamashita {Yuichi Yamashita Dblpacxgcbj}; Tetsuya Ogata {Tetsuya Ogata Dblpdixbgfi}; Jun Tani {Jun Tani Dblpfjxffji}
+Prediction, Resilience to Change, and Evolution of Consciousness | Yoonsuck Choe {Yoonsuck Choe Dblpibxeddb}; Jaerock Kwon {Jaerock Kwon Dblpejxdhje}; Jaewook Yoo {Jaewook Yoo Dblpbdbxeice}
+Context Dependency in a Social Rehabilitation Scenario | Ilaria Bavazzano; Carlo Mazzola {Carlo Mazzola Dblpcgaxbdie}; Giulia Belgiovine {Giulia Belgiovine Dblpcfaxihcj}; Maura Casadio {Maura Casadio Dblpjbxgihh}; Alessandra Sciutti {Alessandra Sciutti Dblphjxfbd}
+Does Compositionality as a Prior in Generative RNNs Lead to Efficient Learning of Temporal Predictions? | Sarah Fabi {Sarah Fabi Dblpcgdxccag}; Sebastian Otte {Sebastian Otte Dblpjfxbabfb}; Martin V. Butz {Martin V. Butz Dblpbxmartinvbutz}
+@session Talks and panels |
+@invited Invited talk by Takamitsu Watanabe | Takamitsu Watanabe {Takamitsu Watanabe Dblpghxjaec}
+@invited Invited talk by Takuya Isomura | Takuya Isomura {Takuya Isomura Dblpbgbxbhhh}
+@invited Invited talk by Jun Tani | Jun Tani {Jun Tani Dblpfjxffji}
+@invited Invited talk by Marcel van Gerven | Marcel van Gerven {Marcel van Gerven Dblpbcxgfgf}
+@session Organizers |
+@talk Organizing committee | Stefan Heinrich {Stefan Heinrich Dblpdaxcbda} [organizer]; Shingo Murata {Shingo Murata Dblpbchxaiag} [organizer]; Yukie Nagai {Yukie Nagai Dblpacxgegf} [organizer]; Yuichi Yamashita {Yuichi Yamashita Dblpacxgcbj} [organizer]

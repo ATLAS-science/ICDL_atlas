@@ -1,0 +1,10 @@
+# Crossmodal Learning Models 2017, held with ICDL 2017
+# source: https://icdlepirob2017.wordpress.com/ (read 2026-12-30)
+# GAP: the page of the workshop names no papers.
+@session Talks and panels |
+@invited Keynote by Yulia Sandamirskaya | Yulia Sandamirskaya {Yulia Sandamirskaya Dblphfxdeib}
+@invited Keynote by Yukie Nagai | Yukie Nagai {Yukie Nagai Dblpacxgegf}
+@invited Keynote by Charles Spence | Charles Spence {Charles Spence Dblpigxejhf}
+@invited Keynote by Stefan Wermter | Stefan Wermter {Stefan Wermter Dblpadxdjbe}
+@session Organizers |
+@talk Organizing committee | Pablo V. A. Barros {Pablo V. A. Barros Dblpbcjxccig} [organizer]; German I. Parisi {German I. Parisi Dblpbdjxfidd} [organizer]; Doreen Jirak {Doreen Jirak Dblpbcfxajab} [organizer]; Bruno Fernandes {Bruno Fernandes Dblpbdjxihbe} [organizer]

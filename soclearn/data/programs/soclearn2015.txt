@@ -1,0 +1,5 @@
+# Learning in Social Contexts 2015, held with ICDL 2015
+# source: http://www.icdl-epirob.org/ (read 2026-12-30)
+# GAP: the page of the workshop names no papers.
+@session Organizers |
+@talk Organizing committee | Michael H. Goldstein {Michael H. Goldstein Dblpcejxigjb} [organizer]; Chen Yu {Chen Yu Dblpjixeidjyb} [organizer]

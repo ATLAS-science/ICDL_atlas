@@ -1,0 +1,29 @@
+# Settings of this atlas. The tools and the web page are the same in every conference atlas;
+# only this file and the data differ. See CONFERENCE-ATLAS.md for the shared format.
+id: icdl                       # short id, lower case; ids of papers start with it ("icdl2025:004")
+short: ICDL
+name: "IEEE International Conference on Development and Learning (ICDL)"
+edition_word: conference       # "workshop" or "symposium" or "conference"
+repo: https://github.com/ATLAS-science/ICDL_atlas
+site: https://atlas-science.github.io/ICDL_atlas/
+intro: >-
+  Every circle is a person who took part in ICDL (the IEEE International Conference on Development and Learning), held since 2000.
+  From 2011 to 2020 it was called ICDL-EpiRob, because it was held together with the meeting on Epigenetic Robotics.
+  People here study how a mind grows: how babies learn to see, to grasp and to speak, and how a robot could learn in the same way,
+  step by step, instead of being told everything. For example: a baby touches its own face many times before it knows where its hand is;
+  a robot with a sensitive skin can learn its own body by the same game.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  Circles that touch nothing are people who wrote alone at ICDL.
+  The papers and their authors come from dblp, the computer science bibliography, which gives every author an id of their own,
+  so two people with the same name stay two circles, and from the publisher and the programmes; the sessions, invited talks and
+  tutorials come from the programmes of the conferences.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Missing: the talks of 2000 and 2006 (no open list of them was found); the sessions of 2005, 2007-2009, 2011, 2012, 2016, 2019
+  and 2021, the oral sessions of 2013 and most sessions of 2020; the session chairs of 2002, 2010, 2017, 2020, 2022 and 2023;
+  the keynotes of 2005, 2009, 2012 and 2023, and the titles of the keynotes of 2007, 2008, 2011, 2016, 2019 and 2021.
+talks_note: >-
+  Keynotes, invited talks, panels and tutorials are shown with a label and counted apart from the papers; choose what to see
+  in the list “Show”. Papers of a poster session and short poster abstracts are both shown as posters.

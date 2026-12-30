@@ -1,0 +1,11 @@
+# WLL 2019, held with ICDL 2019
+# source: https://icdl-epirob2019.org/program/ (read 2026-12-30)
+# GAP: the page of the workshop names no papers.
+@session Talks and panels |
+@invited Pragmatic Frames: Collaborative and Multimodal Endeavor of Language Learning | Katharina J. Rohlfing {Katharina J. Rohlfing Dblphjxgaej}
+@invited Language as a Part of Action | Joanna Rączaszek-Leonardi {Joanna Rączaszek-Leonardi Dblpjhxbacga}
+@invited Language Grounding in Robot Behavior by Deep Learning | Tetsuya Ogata {Tetsuya Ogata Dblpdixbgfi}
+@invited How to Ground Sensorimotor Sequence of Symbols? From Robot Learning Languages to Songbirds | Xavier Hinaut {Xavier Hinaut Dblpbbixiccc}
+@invited Individual Differences in the Multimodal Effects of Parent Speech in Parent-Infant Interactions | Sara E. Schroer {Sara E. Schroer Dblpcejxigib}
+@session Organizers |
+@talk Organizing committee | Chen Yu {Chen Yu Dblpjixeidjyb} [organizer]; David J. Crandall {David J. Crandall Dblpcxdavidcrandall} [organizer]; Kaya de Barbaro {Kaya de Barbaro Dblpbcexacff} [organizer]; Malte Schilling {Malte Schilling Dblpjdxdbhi} [organizer]; Matthias Scheutz {Matthias Scheutz Dblpaaxcbjh} [organizer]; Michael Spranger {Michael Spranger Dblpdbxfidg} [organizer]; Tadahiro Taniguchi {Tadahiro Taniguchi Dblpcfxeghe} [organizer]; Xavier Hinaut {Xavier Hinaut Dblpbbixiccc} [organizer]

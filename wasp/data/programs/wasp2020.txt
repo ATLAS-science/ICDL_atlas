@@ -1,0 +1,9 @@
+# WASP 2020, held with ICDL 2020
+# source: https://cdstc.gitlab.io/icdl-2020/program/workshops (read 2026-12-30)
+# GAP: the page of the workshop names no papers.
+@session Talks and panels |
+@invited Invited talk by Ginevra Castellano | Ginevra Castellano {Ginevra Castellano Dblpacxdead}
+@invited Invited talk by Ellen Souza | Ellen Souza {Ellen Souza Dblpbfxefic}
+@invited Invited talk by Yukie Nagai | Yukie Nagai {Yukie Nagai Dblpacxgegf}
+@session Organizers |
+@talk Organizing committee | Pablo V. A. Barros {Pablo V. A. Barros Dblpbcjxccig} [organizer]; Alessandra Sciutti {Alessandra Sciutti Dblphjxfbd} [organizer]
